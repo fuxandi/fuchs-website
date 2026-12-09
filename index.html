@@ -2434,7 +2434,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       var name = val('inq-name'), email = val('inq-email');
       var date = val('inq-date'), goal = val('inq-goal'), msg = val('inq-msg');
       var format = formatDisplay();
-      var subject = (de ? 'Anfrage: ' : 'Enquiry: ') + (format || 'Keynote');
+      var subject = (de ? 'Neue Anfrage: ' : 'New enquiry: ') + [format || 'Keynote', name, goal || date].filter(Boolean).join(' · ');
       var lines = de
         ? ['Name: ' + name, 'E-Mail: ' + email, 'Format: ' + format]
             .concat(goal ? ['Ziel: ' + goal] : ['Datum & Ort: ' + date])
@@ -2470,8 +2470,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: subject + ' (Website)',
-          from_name: 'Website Prof. Fuchs',
+          subject: subject,
+          from_name: 'speaking.futureofmarketing.de',
           replyto: email,
           name: name, email: email, format: format,
           message: lines.join('\n')
