@@ -6,7 +6,9 @@
 
 - Name: Prof. Dr. Andreas Fuchs
 - Role: Professor of Marketing & Digital Business, THWS (Technische Hochschule Würzburg-Schweinfurt)
-- Also: keynote speaker, co-founder of a marketing automation company, former leadership roles in marketing and sales at a large German technology group
+- Also: lecturer at the University of Bern and the European Business School Reutlingen; keynote speaker, bestselling author and publisher of the newsletter Future of Marketing
+- Expertise: marketing technology, marketing automation and artificial intelligence; agentic marketing, customer agents, Generative Engine Optimization
+- Background: founded a process automation startup; held senior positions in marketing and sales at a leading German technology group
 - Book (German): "MarTech, KI und Automatisierung: Die Zukunft des Marketings", Springer Gabler, 19,000+ downloads
 - Book (English): "MarTech, AI and Automation: The Future of Marketing", Springer Gabler, 2026
 - Newsletter: "Future of Marketing" (https://www.futureofmarketing.de), weekly, in English, 8,000+ followers in 130+ countries
@@ -16,7 +18,7 @@
 ## Formats
 
 - Keynotes (45 to 60 minutes): "Rewriting the Game. Four Shifts Reshaping B2B Marketing Communication", "Agentic Marketing", "The Future-Proof Marketing Organization"
-- Workshops and trainings: AI use cases, MarTech stack and orchestration, marketing data strategy, agentic marketing, Generative Engine Optimization; hands-on AI trainings for teams
+- Workshops and trainings: AI use cases, building agent systems (hands-on), protect/scale/automate task mapping, AI content engine, MarTech stack and orchestration, marketing data strategy, Generative Engine Optimization
 - Coaching: Power Hour (60 minutes, one question, written plan) and ongoing 1:1 coaching for marketing leaders, e.g. developing a Marketing Operating System
 
 ## Links
@@ -26,3 +28,13 @@
 - Book (German edition): https://link.springer.com/book/10.1007/978-3-658-48076-9
 - Book (English edition): https://link.springer.com/book/9783658511654
 - Contact: via the enquiry form on this website
+
+## Short bio (for event organizers)
+
+Prof. Dr. Andreas Fuchs is Professor of Marketing and Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt and a lecturer at the University of Bern and the European Business School Reutlingen. He is a leading expert in marketing technology, marketing automation and artificial intelligence. As a keynote speaker, bestselling author and publisher of Future of Marketing (futureofmarketing.de), one of the best-known marketing newsletters on Substack, he combines academic depth with entrepreneurial practice. He previously founded a process automation startup and held senior positions in marketing and sales at a leading German technology group.
+
+## FAQ
+
+- Fees: depend on format, duration, customization and travel; a quote follows a short briefing call.
+- Languages: all keynotes, workshops and coachings in German and English.
+- On-site or remote: both; on-site across Germany and internationally, remote worldwide.
