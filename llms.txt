@@ -15,7 +15,7 @@
 
 ## Formats
 
-- Keynotes (45 to 60 minutes): "The Future of Marketing. Decoded.", "Agentic Marketing", "The Future-Proof Marketing Organization"
+- Keynotes (45 to 60 minutes): "Rewriting the Game" (3 shifts rewriting B2B marketing), "Agentic Marketing", "The Future-Proof Marketing Organization"
 - Workshops and trainings: AI use cases, MarTech stack and orchestration, marketing data strategy, agentic marketing, Generative Engine Optimization; hands-on AI trainings for teams
 - Coaching: Power Hour (60 minutes, one question, written plan) and ongoing 1:1 coaching for marketing leaders, e.g. developing a Marketing Operating System
 
