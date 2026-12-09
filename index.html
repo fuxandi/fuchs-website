@@ -16,6 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1D4E9C">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <link rel="preload" href="fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -1004,6 +1005,57 @@ img { max-width: 100%; }
 
 
 
+
+
+/* ---- Hero-Video --------------------------------------------------------- */
+.hero__video { object-fit: cover; }
+
+/* ---- Newsletter --------------------------------------------------------- */
+.nl { background: #fff; }
+.nl .wrap { padding-top: 96px; padding-bottom: 32px; }
+.nl__box { background: var(--blue); color: #fff; border-radius: 20px; padding: clamp(28px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px; align-items: start; }
+.nl__title { font-weight: 900; font-size: clamp(30px, 4.2vw, 44px); line-height: 1; margin: 16px 0 18px; }
+.nl__text { font-size: 17px; line-height: 1.6; color: var(--on-blue-1); margin: 0 0 26px; }
+.nl__trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 0; margin: 22px 0 0; font-size: 14px; color: var(--on-blue-2); }
+.nl__trust li::before { content: "✓"; color: var(--cyan); font-weight: 700; margin-right: 6px; }
+.nl__label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--on-blue-3); margin-bottom: 12px; }
+.posts { display: flex; flex-direction: column; gap: 12px; }
+.post { display: flex; flex-direction: column; gap: 4px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 14px; padding: 18px 20px; color: #fff; transition: background .15s ease, transform .15s ease; }
+.post:hover { background: rgba(255,255,255,.14); transform: translateY(-2px); }
+.post__date { font-size: 13px; color: var(--on-blue-2); }
+.post__title { font-weight: 700; font-size: 17px; line-height: 1.3; }
+.post__sub { font-size: 14.5px; line-height: 1.45; color: var(--on-blue-1); }
+.post__more { font-size: 13.5px; font-weight: 700; color: var(--cyan); margin-top: 4px; }
+
+/* ---- FAQ ---------------------------------------------------------------- */
+.faq-sec .wrap { padding-top: 64px; }
+.faq { max-width: 860px; border-top: 1px solid var(--hairline-strong); }
+.faq__item { border-bottom: 1px solid var(--hairline-strong); }
+.faq__item summary { cursor: pointer; list-style: none; padding: 22px 40px 22px 0; font-size: 18px; font-weight: 700; color: var(--ink); position: relative; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; position: absolute; right: 6px; top: 16px; font-size: 26px; font-weight: 400; color: var(--blue); transition: transform .2s ease; }
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item p { margin: 0 0 22px; font-size: 16px; line-height: 1.65; color: var(--muted); max-width: 720px; }
+
+/* ---- Formular: Einwilligung, Status ------------------------------------- */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.5; color: var(--muted); margin: 4px 0 14px; }
+.consent input { width: 18px; height: 18px; margin-top: 1px; flex: none; accent-color: var(--blue); }
+.consent a { color: var(--blue); font-weight: 600; }
+.form-status { font-size: 14px; border-radius: 10px; padding: 12px 14px; margin-top: 12px; line-height: 1.5; background: #E7EEF8; color: var(--ink); }
+.form-status a { color: var(--blue); font-weight: 700; }
+.form-status--ok { background: #E3F4EA; color: #14532D; }
+.form-status--err { background: #FDECEC; color: #7F1D1D; }
+.form-send:disabled { opacity: .6; cursor: wait; }
+/* ---- Live-Galerie ------------------------------------------------------- */
+.live { background: var(--ink-blue); color: #fff; }
+.live .wrap { padding-top: 72px; padding-bottom: 72px; }
+.live__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.live__cap { margin: 0; font-size: 14px; color: var(--on-blue-2); }
+.live__grid { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 12px; }
+.live__grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; display: block; }
+.live__a { grid-row: 1 / 3; }
+.live__b { grid-column: 2 / 4; }
 /* ---- Signature-Keynotes ------------------------------------------------- */
 .sig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .sig { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 10px 30px -22px rgba(15,46,94,.35); }
@@ -1179,7 +1231,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .mobile-menu .mobile-menu__cta { display: flex; }
   .split, .split--reverse { grid-template-columns: 1fr; gap: 40px; }
   .card-grid { grid-template-columns: 1fr; }
-  .sig-grid, .kit { grid-template-columns: 1fr; }
+  .sig-grid, .kit, .nl__box { grid-template-columns: 1fr; }
+  .live__grid { grid-template-columns: 1fr 1fr; grid-template-rows: 240px 140px 140px; }
+  .live__a { grid-row: auto; grid-column: 1 / 3; }
+  .live__b { grid-column: auto; }
+  .live__d { display: none; }
   .fmt-grid { grid-template-columns: 1fr 1fr; }
   .offer-grid { grid-template-columns: 1fr; }
   .books-grid { grid-template-columns: 1fr; gap: 40px; }
@@ -1233,7 +1289,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
     <!-- HERO -->
     <section class="hero">
-      <img class="hero__photo" src="img/hero.webp" alt="Prof. Dr. Andreas Fuchs auf der Bühne" width="1800" height="1200" fetchpriority="high">
+      <video class="hero__photo hero__video" autoplay muted loop playsinline preload="auto" poster="img/keynote-clip-poster.webp" aria-label="Ausschnitte aus der Keynote von Prof. Dr. Andreas Fuchs auf den B2B Communication Days 2026" data-motion-video>
+        <source src="img/keynote-clip.webm" type="video/webm">
+        <source src="img/keynote-clip.mp4" type="video/mp4">
+      </video>
       <div class="hero__edge"></div>
       <div class="hero__scrim"></div>
       <div class="wrap">
@@ -1279,7 +1338,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
             <a href="https://www.futureofmarketing.de/subscribe" target="_blank" rel="noopener" class="hero-tile hero-tile--dark anim d7">
               <span class="hero-tile__body">
                 <span class="hero-tile__title">Newsletter</span>
-                <span class="hero-tile__text"><span class="de-only">5.000+ Marketing-Entscheider folgen bereits jede Woche.</span><span class="en-only">5,000+ marketing decision-makers already follow every week.</span></span>
+                <span class="hero-tile__text"><span class="de-only">8.000+ Follower aus über 130 Ländern lesen jede Woche mit.</span><span class="en-only">8,000+ followers in 130+ countries read every week.</span></span>
               </span>
               <span aria-hidden="true" class="hero-tile__arrow">→</span>
             </a>
@@ -1287,7 +1346,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         </div>
         <div class="hero__badge">
           <div class="hero__badge-name">Prof. Dr. Andreas Fuchs</div>
-          <div class="hero__badge-sub"><span class="de-only">Live auf der CRM Experience</span><span class="en-only">Live at CRM Experience</span></div>
+          <div class="hero__badge-sub"><span class="de-only">Live auf den B2B Communication Days</span><span class="en-only">Live at B2B Communication Days</span></div>
         </div>
       </div>
     </section>
@@ -1304,8 +1363,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <div class="stat__label"><span class="de-only">Buch-Downloads</span><span class="en-only">Book downloads</span> <span class="arr">→</span></div>
         </a>
         <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener" class="stat stat--link">
-          <div class="stat__num">5.000+</div>
-          <div class="stat__label"><span class="de-only">Newsletter-Follower</span><span class="en-only">Newsletter followers</span> <span class="arr">↗</span></div>
+          <div class="stat__num">8.000+</div>
+          <div class="stat__label"><span class="de-only">Newsletter-Follower in 130+ Ländern</span><span class="en-only">Newsletter followers in 130+ countries</span> <span class="arr">↗</span></div>
         </a>
         <div class="stat">
           <div class="stat__num">15&nbsp;<span class="de-only">Jahre</span><span class="en-only">Years</span></div>
@@ -1351,6 +1410,22 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       </div>
     </section>
 
+    <!-- LIVE -->
+    <section class="live">
+      <div class="wrap">
+        <div class="live__head">
+          <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Live auf der Bühne</span><span class="en-only">Live on stage</span></div>
+          <p class="live__cap"><span class="de-only">B2B Communication Days 2026, Marketer Lab</span><span class="en-only">B2B Communication Days 2026, Marketer Lab</span></p>
+        </div>
+        <div class="live__grid">
+          <img class="live__a" src="img/live-marketer-lab.webp" alt="Prof. Dr. Andreas Fuchs vor vollem Saal im Marketer Lab der B2B Communication Days" width="1400" height="933" loading="lazy">
+          <img class="live__b" src="img/live-closeup.webp" alt="Prof. Dr. Andreas Fuchs während seiner Keynote" width="1400" height="933" loading="lazy">
+          <img class="live__c" src="img/live-audience.webp" alt="Publikum bei der Keynote" width="1400" height="933" loading="lazy">
+          <img class="live__d" src="img/live-portrait.webp" alt="Prof. Dr. Andreas Fuchs lacht auf der Bühne" width="1400" height="933" loading="lazy">
+        </div>
+      </div>
+    </section>
+
     <!-- FORMAT-WEGWEISER -->
     <section class="section section--paper">
       <div class="wrap">
@@ -1392,6 +1467,82 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       </div>
     </section>
 
+    <!-- NEWSLETTER -->
+    <section class="nl">
+      <div class="wrap">
+        <div class="nl__box">
+          <div class="nl__main">
+            <div class="eyebrow eyebrow-line eyebrow--on-blue">Newsletter</div>
+            <h2 class="display nl__title"><span class="de-only">8.000+ Follower in 130+ Ländern.</span><span class="en-only">8,000+ followers in 130+ countries.</span></h2>
+            <p class="nl__text"><span class="de-only">Jede Woche ein Essay zu KI, MarTech und der Zukunft des Marketings. Fundiert, praxisnah, in fünf Minuten gelesen. Auf Englisch.</span><span class="en-only">One essay a week on AI, MarTech and the future of marketing. Well-founded, practical, read in five minutes.</span></p>
+            <a class="btn btn--white btn--lg" href="https://www.futureofmarketing.de/subscribe" target="_blank" rel="noopener"><span class="de-only">Kostenlos abonnieren</span><span class="en-only">Subscribe for free</span> <span aria-hidden="true">→</span></a>
+            <ul class="nl__trust">
+              <li><span class="de-only">Kostenlos</span><span class="en-only">Free</span></li><li><span class="de-only">Wöchentlich</span><span class="en-only">Weekly</span></li><li><span class="de-only">Abmeldung mit einem Klick</span><span class="en-only">One-click unsubscribe</span></li>
+            </ul>
+          </div>
+          <div class="nl__posts">
+            <div class="nl__label"><span class="de-only">Neueste Ausgaben</span><span class="en-only">Latest issues</span></div>
+            <div class="posts" data-posts>
+            <a class="post" href="https://www.futureofmarketing.de/p/the-new-illiteracy-how-to-keep-learning" target="_blank" rel="noopener">
+              <time class="post__date" datetime="2026-12-07">7.12.2026</time>
+              <span class="post__title">The New Illiteracy: How to Keep Learning in the Age of AI</span>
+              <span class="post__sub">Whether people still need to learn when AI can do the work, and why knowledge and skills still matter.</span>
+              <span class="post__more"><span class="de-only">Lesen</span><span class="en-only">Read</span> ↗</span>
+            </a>
+            <a class="post" href="https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents" target="_blank" rel="noopener">
+              <time class="post__date" datetime="2026-11-24">24.11.2026</time>
+              <span class="post__title">How to Build Self-Improving AI Agents for Marketing</span>
+              <span class="post__sub">Principles and a 30-day plan for turning everyday team feedback into an agent that improves every week.</span>
+              <span class="post__more"><span class="de-only">Lesen</span><span class="en-only">Read</span> ↗</span>
+            </a>
+            <a class="post" href="https://www.futureofmarketing.de/p/what-is-an-ai-agent" target="_blank" rel="noopener">
+              <time class="post__date" datetime="2026-11-03">3.11.2026</time>
+              <span class="post__title">What Is an AI Agent, Really?</span>
+              <span class="post__sub">What an AI agent is made of, based on a source-code study of eleven agent systems, and what it means for marketing leaders.</span>
+              <span class="post__more"><span class="de-only">Lesen</span><span class="en-only">Read</span> ↗</span>
+            </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-sec">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow">FAQ</div>
+          <h2 class="display lead-block__title"><span class="de-only">Was Veranstalter vorher wissen wollen.</span><span class="en-only">What organizers want to know first.</span></h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary><span class="de-only">Was kostet eine Keynote oder ein Workshop?</span><span class="en-only">What does a keynote or workshop cost?</span></summary>
+            <p><span class="de-only">Das Honorar hängt von Format, Dauer, Anpassungsaufwand und Anreise ab. Nach einem kurzen Briefing bekommen Sie ein konkretes Angebot, in der Regel innerhalb von 48 Stunden.</span><span class="en-only">The fee depends on format, length, tailoring and travel. After a short briefing you receive a concrete offer, usually within 48 hours.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Halten Sie Vorträge auch auf Englisch?</span><span class="en-only">Do you also speak in English?</span></summary>
+            <p><span class="de-only">Ja. Alle Keynotes, Workshops und Coachings gibt es auf Deutsch und auf Englisch.</span><span class="en-only">Yes. All keynotes, workshops and coaching sessions are available in German and English.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Vor Ort oder remote?</span><span class="en-only">On site or remote?</span></summary>
+            <p><span class="de-only">Beides. Keynotes und Workshops halte ich deutschlandweit vor Ort und international auf Anfrage. Coachings und Power Hours finden meist remote statt.</span><span class="en-only">Both. I deliver keynotes and workshops on site across Germany and internationally on request. Coaching and Power Hours are usually remote.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Wird der Vortrag an unser Publikum angepasst?</span><span class="en-only">Is the talk tailored to our audience?</span></summary>
+            <p><span class="de-only">Immer. Vorab klären wir in einem kurzen Gespräch Branche, Anlass, Vorwissen und Ziel. Beispiele und Schwerpunkte richten sich danach.</span><span class="en-only">Always. In a short call beforehand we clarify industry, occasion, prior knowledge and goal. Examples and focus follow from that.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Wie viel Vorlauf brauchen Sie?</span><span class="en-only">How much lead time do you need?</span></summary>
+            <p><span class="de-only">Je früher, desto besser, denn gefragte Termine sind schnell vergeben. Kurzfristige Anfragen sind trotzdem willkommen, fragen Sie einfach.</span><span class="en-only">The earlier the better, as popular dates go quickly. Short-notice requests are still welcome, just ask.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Was ist der Unterschied zwischen Power Hour und Coaching?</span><span class="en-only">What is the difference between Power Hour and coaching?</span></summary>
+            <p><span class="de-only">Die Power Hour ist eine einzelne, fokussierte Session für eine konkrete Frage, mit schriftlichem Plan. Das Coaching begleitet Sie über Wochen oder Monate, bis eine Veränderung umgesetzt ist.</span><span class="en-only">The Power Hour is a single, focused session on one concrete question, with a written plan. Coaching accompanies you over weeks or months until a change is in place.</span></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- ÜBER MICH -->
     <section id="ueber-mich" class="about">
       <img class="about__photo" src="img/about.webp" alt="Prof. Dr. Andreas Fuchs" width="1024" height="1024" loading="lazy">
@@ -1426,7 +1577,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   <!-- ================== KEYNOTES ================== -->
   <div data-route="keynotes">
     <section class="subhero subhero--keynotes">
-      <img class="subhero__photo" src="img/keynotes.webp" alt="Keynote auf dem Lead Management Summit" width="1456" height="971" loading="lazy">
+      <img class="subhero__photo" src="img/live-stage-wide.webp" alt="Keynote von Prof. Dr. Andreas Fuchs auf den B2B Communication Days 2026" width="1800" height="1200">
       <div class="subhero__scrim"></div>
       <div class="wrap">
         <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 01 · Keynote</span><span class="en-only">Format 01 · Keynote</span></div>
@@ -1485,7 +1636,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         <div class="kit">
           <div class="kit__bio">
             <div class="kit__label"><span class="de-only">Kurzbio</span><span class="en-only">Short bio</span></div>
-            <p class="kit__text" id="kit-bio"><span class="de-only">Prof. Dr. Andreas Fuchs ist Professor für Marketing &amp; Digital Business an der Technischen Hochschule Würzburg-Schweinfurt, Keynote-Speaker, Unternehmer und Autor. Er hat ein Unternehmen für Marketing-Automatisierung mitgegründet und Führungsrollen in Marketing und Vertrieb bei einem der größten Technologiekonzerne Deutschlands verantwortet. Sein Buch „MarTech, KI und Automatisierung“ (Springer Gabler) wurde über 19.000-mal heruntergeladen. Mit dem Newsletter „Future of Marketing“ erreicht er jede Woche über 5.000 Marketing-Entscheider.</span><span class="en-only">Prof. Dr. Andreas Fuchs is Professor of Marketing &amp; Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt, a keynote speaker, entrepreneur and author. He co-founded a marketing automation company and held leadership roles in marketing and sales at one of Germany’s largest technology groups. His book “MarTech, AI and Automation” (Springer Gabler) has been downloaded more than 19,000 times. His newsletter “Future of Marketing” reaches more than 5,000 marketing decision-makers every week.</span></p>
+            <p class="kit__text" id="kit-bio"><span class="de-only">Prof. Dr. Andreas Fuchs ist Professor für Marketing &amp; Digital Business an der Technischen Hochschule Würzburg-Schweinfurt, Keynote-Speaker, Unternehmer und Autor. Er hat ein Unternehmen für Marketing-Automatisierung mitgegründet und Führungsrollen in Marketing und Vertrieb bei einem der größten Technologiekonzerne Deutschlands verantwortet. Sein Buch „MarTech, KI und Automatisierung“ (Springer Gabler) wurde über 19.000-mal heruntergeladen. Seinem Newsletter „Future of Marketing“ folgen über 8.000 Leserinnen und Leser in mehr als 130 Ländern.</span><span class="en-only">Prof. Dr. Andreas Fuchs is Professor of Marketing &amp; Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt, a keynote speaker, entrepreneur and author. He co-founded a marketing automation company and held leadership roles in marketing and sales at one of Germany’s largest technology groups. His book “MarTech, AI and Automation” (Springer Gabler) has been downloaded more than 19,000 times. His newsletter “Future of Marketing” has more than 8,000 followers in over 130 countries.</span></p>
             <button type="button" class="btn btn--blue btn--md" data-copy="kit-bio"><span class="de-only">Bio kopieren</span><span class="en-only">Copy bio</span></button>
             <span class="kit__copied" data-copied role="status"></span>
           </div>
@@ -1495,8 +1646,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
               <img src="img/about.webp" alt="Porträt Prof. Dr. Andreas Fuchs" loading="lazy" width="1024" height="1024">
               <span><span class="de-only">Porträt · JPG</span><span class="en-only">Portrait · JPG</span> ↓</span>
             </a>
-            <a class="kit__photo" href="presse/andreas-fuchs-buehne.jpg" download>
-              <img src="img/press-stage-thumb.webp" alt="Prof. Dr. Andreas Fuchs auf der Bühne der B2B Communication Days" loading="lazy" width="600" height="600">
+            <a class="kit__photo" href="presse/andreas-fuchs-buehne-portrait.jpg" download>
+              <img src="img/press-stage-thumb.webp" alt="Prof. Dr. Andreas Fuchs auf der Bühne" loading="lazy" width="600" height="600">
               <span><span class="de-only">Bühne · JPG</span><span class="en-only">On stage · JPG</span> ↓</span>
             </a>
           </div>
@@ -1722,11 +1873,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         <p>Diese Website wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit des Abrufs, abgerufene Datei und Browser-Informationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung). Eine Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework, dem GitHub angehört. Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
         <h2>3. Keine Cookies, kein Tracking</h2>
         <p>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Tools. Die Schriftarten werden lokal von diesem Server geladen, es findet kein Abruf bei Google statt.</p>
-        <h2>4. Kontaktaufnahme per E-Mail</h2>
-        <p>Das Anfrageformular speichert und versendet keine Daten selbst. Es öffnet Ihr E-Mail-Programm mit einer vorbereiteten Nachricht. Wenn Sie diese absenden oder mir direkt schreiben, verarbeite ich Ihre Angaben (z. B. Name, E-Mail-Adresse, Inhalt der Anfrage) zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. lit. f DSGVO. Die Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
-        <h2>5. Externe Links</h2>
+        <h2>4. Anfrageformular und Kontakt per E-Mail</h2>
+        <p>Wenn Sie das Anfrageformular nutzen, werden Ihre Angaben (Name, E-Mail-Adresse, gewähltes Format, Ihre Nachricht) über den Dienst Web3Forms an mich per E-Mail weitergeleitet. Web3Forms speichert die Inhalte nach eigenen Angaben nicht dauerhaft. Weitere Informationen: <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Datenschutzhinweise von Web3Forms</a>. Wenn Sie mir direkt schreiben, verarbeite ich Ihre Angaben ebenfalls nur zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen). Die Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+        <h2>5. Video</h2>
+        <p>Das Video auf der Startseite wird von diesem Server geladen. Es werden keine Daten an Videoplattformen übertragen.</p>
+        <h2>6. Externe Links</h2>
         <p>Diese Website verlinkt auf externe Angebote, etwa den Newsletter auf Substack, LinkedIn und Springer. Erst wenn Sie einen solchen Link anklicken, werden Daten an den jeweiligen Anbieter übertragen; dort gelten dessen Datenschutzbestimmungen.</p>
-        <h2>6. Ihre Rechte</h2>
+        <h2>7. Ihre Rechte</h2>
         <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Wenden Sie sich für Ihre Anliegen gern an die oben genannte E-Mail-Adresse.</p>
         <p>Stand: Dezember 2026</p>
       </div>
@@ -1784,15 +1937,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
             </div>
             <form data-inq-form>
               <div class="field-row">
-                <label class="field field--row"><span class="de-only">Ihr Name</span><span class="en-only">Your name</span><input id="inq-name" type="text" autocomplete="name"></label>
-                <label class="field field--row"><span class="de-only">Ihre E-Mail</span><span class="en-only">Your email</span><input id="inq-email" type="email" autocomplete="email"></label>
+                <label class="field field--row"><span class="de-only">Ihr Name</span><span class="en-only">Your name</span><input id="inq-name" type="text" autocomplete="name" required></label>
+                <label class="field field--row"><span class="de-only">Ihre E-Mail</span><span class="en-only">Your email</span><input id="inq-email" type="email" autocomplete="email" required></label>
               </div>
               <label class="field" data-field-date><span class="de-only">Datum &amp; Ort oder ein Zeitkorridor</span><span class="en-only">Date &amp; location or a time window</span><input id="inq-date" type="text"></label>
               <label class="field is-hidden" data-field-goal><span class="de-only">Welches Ziel wollen Sie erreichen?</span><span class="en-only">What goal do you want to achieve?</span><input id="inq-goal" type="text" placeholder="z. B. Marketing Operating System einführen"></label>
               <label class="field"><span class="de-only">Ihre Nachricht</span><span class="en-only">Your message</span><textarea id="inq-msg" rows="3"></textarea></label>
+              <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <label class="consent"><input type="checkbox" id="inq-consent" required> <span><span class="de-only">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Mehr in der <a href="#/datenschutz">Datenschutzerklärung</a>.</span><span class="en-only">I agree that my details are processed to handle this enquiry. See the <a href="#/datenschutz">privacy policy</a>.</span></span></label>
               <button type="submit" class="btn btn--blue form-send"><span class="de-only">Anfrage senden</span><span class="en-only">Send enquiry</span></button>
             </form>
-            <p class="form-fallback is-hidden" data-form-fallback role="status"><span class="de-only">Ihr E-Mail-Programm sollte sich jetzt mit der fertigen Anfrage öffnen. Falls nicht, schreiben Sie direkt an </span><span class="en-only">Your email app should now open with the enquiry ready to send. If it doesn't, write directly to </span><a href="mailto:andreas@futureofmarketing.de">andreas@futureofmarketing.de</a>.</p>
+            <p class="form-status is-hidden" data-form-status role="status" aria-live="polite"></p>
           </div>
         </div>
 
@@ -1822,6 +1977,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         <a href="https://www.linkedin.com/in/prof-andreas-fuchs/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="#/impressum"><span class="de-only">Impressum</span><span class="en-only">Legal notice</span></a>
         <a href="#/datenschutz"><span class="de-only">Datenschutz</span><span class="en-only">Privacy</span></a>
+        <a href="llms.txt">llms.txt</a>
         <span class="copy">© <span data-year>2026</span></span>
       </div>
     </div>
@@ -1835,7 +1991,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 (function () {
   'use strict';
 
-  var CONTACT_EMAIL = 'andreas@futureofmarketing.de';
+  var CONTACT_EMAIL = 'andreas.fuchs@thws.de';
+  // Web3Forms-Zugangsschlüssel (kostenlos auf web3forms.com mit der Ziel-Adresse anlegen).
+  // Solange er leer ist, öffnet das Formular das E-Mail-Programm (mailto).
+  var WEB3FORMS_KEY = '';
   var ROUTES = ['home', 'keynotes', 'workshops', 'coaching', 'buecher', 'impressum', 'datenschutz'];
   var body = document.body;
 
@@ -1935,7 +2094,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   }
 
   function setStep(step) {
-    var fbEl = document.querySelector('[data-form-fallback]');
+    var fbEl = document.querySelector('[data-form-status]');
     if (fbEl) fbEl.classList.add('is-hidden');
     step1.classList.toggle('is-hidden', step !== 1);
     step2.classList.toggle('is-hidden', step !== 2);
@@ -1982,11 +2141,47 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         : ['Name: ' + name, 'Email: ' + email, 'Format: ' + format]
             .concat(goal ? ['Goal: ' + goal] : ['Date & location: ' + date])
             .concat(['', msg]);
-      var fb = document.querySelector('[data-form-fallback]');
-      if (fb) fb.classList.remove('is-hidden');
-      window.location.href = 'mailto:' + CONTACT_EMAIL +
-        '?subject=' + encodeURIComponent(subject) +
-        '&body=' + encodeURIComponent(lines.join('\n'));
+      var status = document.querySelector('[data-form-status]');
+      var btn = inqForm.querySelector('.form-send');
+      function show(kind, text) {
+        if (!status) return;
+        status.className = 'form-status form-status--' + kind;
+        status.textContent = '';
+        status.appendChild(document.createTextNode(text + ' '));
+        if (kind !== 'ok') {
+          var a = document.createElement('a');
+          a.href = 'mailto:' + CONTACT_EMAIL; a.textContent = CONTACT_EMAIL;
+          status.appendChild(a);
+        }
+      }
+      function mailtoFallback() {
+        show('info', de ? 'Ihr E-Mail-Programm öffnet sich mit der fertigen Anfrage. Falls nicht, schreiben Sie direkt an' : 'Your email app opens with the enquiry ready. If not, write directly to');
+        window.location.href = 'mailto:' + CONTACT_EMAIL +
+          '?subject=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(lines.join('\n'));
+      }
+      if (inqForm.querySelector('.hp').checked) return;
+      if (!WEB3FORMS_KEY) { mailtoFallback(); return; }
+      btn.disabled = true;
+      show('info', de ? 'Wird gesendet …' : 'Sending …');
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: subject + ' (Website)',
+          from_name: 'Website Prof. Fuchs',
+          replyto: email,
+          name: name, email: email, format: format,
+          message: lines.join('\n')
+        })
+      }).then(function (r) { return r.json(); }).then(function (res) {
+        if (!res.success) throw new Error('send failed');
+        inqForm.reset();
+        show('ok', de ? 'Danke! Ihre Anfrage ist angekommen. Sie hören in der Regel innerhalb von 48 Stunden von mir.' : 'Thank you! Your enquiry has arrived. You will usually hear from me within 48 hours.');
+      }).catch(function () {
+        show('err', de ? 'Das hat leider nicht geklappt. Bitte schreiben Sie direkt an' : 'Sorry, that did not work. Please write directly to');
+      }).then(function () { btn.disabled = false; });
     });
   }
 
@@ -2006,6 +2201,33 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       } else { done(false); }
     });
   });
+
+  /* ---- motion: video respects reduced motion ---------------------------- */
+  var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  document.querySelectorAll('[data-motion-video]').forEach(function (v) {
+    if (mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); }
+  });
+
+  /* ---- latest newsletter issues (data/posts.json, updated weekly) ------- */
+  var postsEl = document.querySelector('[data-posts]');
+  if (postsEl && window.fetch) {
+    fetch('data/posts.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (list) {
+      if (!list || !list.length) return;
+      postsEl.textContent = '';
+      list.slice(0, 3).forEach(function (p) {
+        var a = document.createElement('a');
+        a.className = 'post'; a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
+        var d = p.date.split('-');
+        var time = document.createElement('time'); time.className = 'post__date'; time.dateTime = p.date;
+        time.textContent = (+d[2]) + '.' + (+d[1]) + '.' + d[0];
+        var ti = document.createElement('span'); ti.className = 'post__title'; ti.textContent = p.title;
+        var su = document.createElement('span'); su.className = 'post__sub'; su.textContent = p.subtitle || '';
+        var mo = document.createElement('span'); mo.className = 'post__more'; mo.textContent = (isDe() ? 'Lesen' : 'Read') + ' ↗';
+        a.appendChild(time); a.appendChild(ti); a.appendChild(su); a.appendChild(mo);
+        postsEl.appendChild(a);
+      });
+    }).catch(function () {});
+  }
 
   /* ---- init -------------------------------------------------------------- */
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
