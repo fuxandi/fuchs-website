@@ -1,5 +1,70 @@
-[
-  {"date": "2026-12-07", "title": "The New Illiteracy: How to Keep Learning in the Age of AI", "subtitle": "Whether people still need to learn when AI can do the work, and why knowledge and skills still matter.", "url": "https://www.futureofmarketing.de/p/the-new-illiteracy-how-to-keep-learning"},
-  {"date": "2026-11-24", "title": "How to Build Self-Improving AI Agents for Marketing", "subtitle": "Principles and a 30-day plan for turning everyday team feedback into an agent that improves every week.", "url": "https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents"},
-  {"date": "2026-11-03", "title": "What Is an AI Agent, Really?", "subtitle": "What an AI agent is made of, based on a source-code study of eleven agent systems, and what it means for marketing leaders.", "url": "https://www.futureofmarketing.de/p/what-is-an-ai-agent"}
-]
+{
+  "latest": [
+    {
+      "date": "2026-12-07",
+      "title": "The New Illiteracy: How to Keep Learning in the Age of AI",
+      "subtitle": "Do we still need to learn when AI can do the work? Why knowledge and skills still decide who succeeds, and how to keep building them.",
+      "url": "https://www.futureofmarketing.de/p/the-new-illiteracy-how-to-keep-learning",
+      "image": "img/posts/the-new-illiteracy-how-to-keep-learning.webp",
+      "paid": false
+    },
+    {
+      "date": "2026-11-24",
+      "title": "How to Build Self-Improving AI Agents for Marketing",
+      "subtitle": "Five principles and a 30-day plan to turn your team's everyday feedback into an AI agent that gets better every week.",
+      "url": "https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents",
+      "image": "img/posts/how-to-build-self-improving-ai-agents.webp",
+      "paid": true
+    },
+    {
+      "date": "2026-11-03",
+      "title": "What Is an AI Agent, Really?",
+      "subtitle": "What is an AI agent, and what is it made of? A new source-code study of eleven coding-agent systems gives the clearest answer yet.",
+      "url": "https://www.futureofmarketing.de/p/what-is-an-ai-agent",
+      "image": "img/posts/what-is-an-ai-agent.webp",
+      "paid": true
+    },
+    {
+      "date": "2026-10-20",
+      "title": "The AI Video Agent Playbook: Edit Videos and Add Motion Graphics with Claude Code",
+      "subtitle": "How can marketers turn one take into a polished video and Reel with motion graphics, without any video skills?",
+      "url": "https://www.futureofmarketing.de/p/ai-video-editing-playbook",
+      "image": "img/posts/ai-video-editing-playbook.webp",
+      "paid": false
+    }
+  ],
+  "top": [
+    {
+      "date": "2025-10-28",
+      "title": "Generative Engine Optimization (GEO)",
+      "subtitle": "The 5-Step GEO Playbook for the Age of AI Search",
+      "url": "https://www.futureofmarketing.de/p/generative-engine-optimization",
+      "image": "img/posts/generative-engine-optimization.webp",
+      "paid": false
+    },
+    {
+      "date": "2026-02-22",
+      "title": "20 Ways to Use AI as Your Marketing Co-Worker.",
+      "subtitle": "A Practical Guide to Claude Cowork for Marketers.",
+      "url": "https://www.futureofmarketing.de/p/claude-cowork-for-marketing",
+      "image": "img/posts/claude-cowork-for-marketing.webp",
+      "paid": false
+    },
+    {
+      "date": "2026-02-19",
+      "title": "How to Use LinkedIn to Boost your Substack",
+      "subtitle": "From 0 to 1,000 Subscribers: My 6-Step LinkedIn-to-Substack Playbook",
+      "url": "https://www.futureofmarketing.de/p/linkedin-to-substack-playbook",
+      "image": "img/posts/linkedin-to-substack-playbook.webp",
+      "paid": false
+    },
+    {
+      "date": "2026-04-26",
+      "title": "Claude Design for Marketing",
+      "subtitle": "Ultimate Guide: How to Build Your Marketing Assets in Minutes",
+      "url": "https://www.futureofmarketing.de/p/claude-design-for-marketing",
+      "image": "img/posts/claude-design-for-marketing.webp",
+      "paid": false
+    }
+  ]
+}

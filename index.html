@@ -1262,6 +1262,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width:520px){.nl__form{flex-direction:column;background:transparent;box-shadow:none;padding:0;gap:10px}.nl__form input{background:#fff;border-radius:10px;padding:14px 16px}.nl__form .btn{width:100%;justify-content:center;background:#fff;color:var(--blue)}}
 .live__credit{font-size:12px;color:var(--on-blue-3);margin:10px 0 0;text-align:right}
 .sig__dl{display:inline-block;margin-top:14px;font-weight:700;font-size:14px;color:var(--cyan);text-decoration:none}.sig__dl:hover{text-decoration:underline}.sig__dl-alt{font-size:14px;color:var(--on-blue-3)}.sig__dl-alt .sig__dl{margin-top:0}
+.nl__posts{background:#fff;border-radius:16px;padding:6px 22px 14px;color:var(--ink)}
+.stabs{display:flex;gap:22px;border-bottom:1px solid var(--hairline);margin:0 -22px;padding:0 22px}
+.stab{background:none;border:0;padding:16px 0 12px;font:inherit;font-weight:700;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.stab.is-active{color:var(--ink);border-bottom-color:var(--ink)}
+.spost{display:flex;gap:18px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--hairline);color:var(--ink);text-decoration:none}
+.spost:last-child{border-bottom:0}
+.spost:hover .spost__title{color:var(--blue)}
+.spost__body{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.spost__title{font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:17px;line-height:1.25;transition:color .15s ease}
+.spost__sub{font-size:14.5px;line-height:1.45;color:#4b5563;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.spost__meta{display:block;font-size:11.5px;letter-spacing:.08em;color:#6b7280;text-transform:uppercase}
+.spost__lock{width:13px;height:13px;vertical-align:-2px;margin-right:5px}.spost__meta time{white-space:nowrap}
+.spost__img{width:128px;height:85px;object-fit:cover;border-radius:6px;flex:none}
+.spanel__all{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--blue)}
+@media (max-width:520px){.spost__img{width:92px;height:62px}.spost__title{font-size:16px}}
 </style>
 <script type="application/ld+json">
 {
@@ -1742,27 +1757,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
             </ul>
           </div>
           <div class="nl__posts">
-            <div class="nl__label"><span class="de-only">Neueste Ausgaben</span><span class="en-only">Latest issues</span></div>
-            <div class="posts" data-posts>
-            <a class="post" href="https://www.futureofmarketing.de/p/the-new-illiteracy-how-to-keep-learning" target="_blank" rel="noopener">
-              <time class="post__date" datetime="2026-12-07">7.12.2026</time>
-              <span class="post__title">The New Illiteracy: How to Keep Learning in the Age of AI</span>
-              <span class="post__sub">Whether people still need to learn when AI can do the work, and why knowledge and skills still matter.</span>
-              <span class="post__more"><span class="de-only">Lesen</span><span class="en-only">Read</span> ↗</span>
-            </a>
-            <a class="post" href="https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents" target="_blank" rel="noopener">
-              <time class="post__date" datetime="2026-11-24">24.11.2026</time>
-              <span class="post__title">How to Build Self-Improving AI Agents for Marketing</span>
-              <span class="post__sub">Principles and a 30-day plan for turning everyday team feedback into an agent that improves every week.</span>
-              <span class="post__more"><span class="de-only">Lesen</span><span class="en-only">Read</span> ↗</span>
-            </a>
-            <a class="post" href="https://www.futureofmarketing.de/p/what-is-an-ai-agent" target="_blank" rel="noopener">
-              <time class="post__date" datetime="2026-11-03">3.11.2026</time>
-              <span class="post__title">What Is an AI Agent, Really?</span>
-              <span class="post__sub">What an AI agent is made of, based on a source-code study of eleven agent systems, and what it means for marketing leaders.</span>
-              <span class="post__more"><span class="de-only">Lesen</span><span class="en-only">Read</span> ↗</span>
-            </a>
-            </div>
+            <div class="stabs" role="tablist"><button type="button" role="tab" class="stab is-active" aria-selected="true" data-tab="latest"><span class="de-only">Neueste</span><span class="en-only">Latest</span></button><button type="button" role="tab" class="stab" aria-selected="false" data-tab="top">Top</button></div>
+            <div class="spanel" data-posts="latest"><a class="spost" href="https://www.futureofmarketing.de/p/the-new-illiteracy-how-to-keep-learning" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">The New Illiteracy: How to Keep Learning in the Age of AI</span><span class="spost__sub">Do we still need to learn when AI can do the work? Why knowledge and skills still decide who succeeds, and how to keep building them.</span><span class="spost__meta"><time datetime="2026-12-07">DEC 7</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/the-new-illiteracy-how-to-keep-learning.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">How to Build Self-Improving AI Agents for Marketing</span><span class="spost__sub">Five principles and a 30-day plan to turn your team&#x27;s everyday feedback into an AI agent that gets better every week.</span><span class="spost__meta"><svg class="spost__lock" viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg><time datetime="2026-11-24">NOV 24</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/how-to-build-self-improving-ai-agents.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/what-is-an-ai-agent" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">What Is an AI Agent, Really?</span><span class="spost__sub">What is an AI agent, and what is it made of? A new source-code study of eleven coding-agent systems gives the clearest answer yet.</span><span class="spost__meta"><svg class="spost__lock" viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg><time datetime="2026-11-03">NOV 3</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/what-is-an-ai-agent.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/ai-video-editing-playbook" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">The AI Video Agent Playbook: Edit Videos and Add Motion Graphics with Claude Code</span><span class="spost__sub">How can marketers turn one take into a polished video and Reel with motion graphics, without any video skills?</span><span class="spost__meta"><time datetime="2026-10-20">OCT 20</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/ai-video-editing-playbook.webp" alt="" width="480" height="320" loading="lazy"></a></div>
+            <div class="spanel" data-posts="top" hidden><a class="spost" href="https://www.futureofmarketing.de/p/generative-engine-optimization" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">Generative Engine Optimization (GEO)</span><span class="spost__sub">The 5-Step GEO Playbook for the Age of AI Search</span><span class="spost__meta"><time datetime="2025-10-28">OCT 28, 2025</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/generative-engine-optimization.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/claude-cowork-for-marketing" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">20 Ways to Use AI as Your Marketing Co-Worker.</span><span class="spost__sub">A Practical Guide to Claude Cowork for Marketers.</span><span class="spost__meta"><time datetime="2026-02-22">FEB 22</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/claude-cowork-for-marketing.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/linkedin-to-substack-playbook" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">How to Use LinkedIn to Boost your Substack</span><span class="spost__sub">From 0 to 1,000 Subscribers: My 6-Step LinkedIn-to-Substack Playbook</span><span class="spost__meta"><time datetime="2026-02-19">FEB 19</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/linkedin-to-substack-playbook.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/claude-design-for-marketing" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">Claude Design for Marketing</span><span class="spost__sub">Ultimate Guide: How to Build Your Marketing Assets in Minutes</span><span class="spost__meta"><time datetime="2026-04-26">APR 26</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="img/posts/claude-design-for-marketing.webp" alt="" width="480" height="320" loading="lazy"></a></div>
+            <a class="spanel__all" href="https://www.futureofmarketing.de/archive" target="_blank" rel="noopener"><span class="de-only">Alle Ausgaben ansehen</span><span class="en-only">See all issues</span> ↗</a>
           </div>
         </div>
       </div>
@@ -2475,24 +2473,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     if (mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); }
   });
 
-  /* ---- latest newsletter issues (data/posts.json, updated weekly) ------- */
-  var postsEl = document.querySelector('[data-posts]');
-  if (postsEl && window.fetch) {
-    fetch('data/posts.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (list) {
-      if (!list || !list.length) return;
-      postsEl.textContent = '';
-      list.slice(0, 3).forEach(function (p) {
-        var a = document.createElement('a');
-        a.className = 'post'; a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
-        var d = p.date.split('-');
-        var time = document.createElement('time'); time.className = 'post__date'; time.dateTime = p.date;
-        time.textContent = (+d[2]) + '.' + (+d[1]) + '.' + d[0];
-        var ti = document.createElement('span'); ti.className = 'post__title'; ti.textContent = p.title;
-        var su = document.createElement('span'); su.className = 'post__sub'; su.textContent = p.subtitle || '';
-        var mo = document.createElement('span'); mo.className = 'post__more'; mo.textContent = (isDe() ? 'Lesen' : 'Read') + ' ↗';
-        a.appendChild(time); a.appendChild(ti); a.appendChild(su); a.appendChild(mo);
-        postsEl.appendChild(a);
-      });
+  /* ---- newsletter issues: tabs + data/posts.json (updated weekly) ------ */
+  var MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  document.querySelectorAll('.stab').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.stab').forEach(function (x) { var on = x === b; x.classList.toggle('is-active', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      document.querySelectorAll('.spanel').forEach(function (pn) { pn.hidden = pn.getAttribute('data-posts') !== b.getAttribute('data-tab'); });
+    });
+  });
+  function renderPosts(panel, list) {
+    if (!panel || !list || !list.length) return;
+    var lock = panel.querySelector('.spost__lock');
+    panel.textContent = '';
+    list.forEach(function (p) {
+      var a = document.createElement('a'); a.className = 'spost'; a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
+      var body = document.createElement('span'); body.className = 'spost__body';
+      var ti = document.createElement('span'); ti.className = 'spost__title'; ti.textContent = p.title;
+      var su = document.createElement('span'); su.className = 'spost__sub'; su.textContent = p.subtitle || '';
+      var me = document.createElement('span'); me.className = 'spost__meta';
+      if (p.paid && lock) me.appendChild(lock.cloneNode(true));
+      var d = p.date.split('-'); var t = document.createElement('time'); t.dateTime = p.date;
+      t.textContent = MON[+d[1] - 1] + ' ' + (+d[2]) + (d[0] === String(new Date().getFullYear()) ? '' : ', ' + d[0]);
+      me.appendChild(t); me.appendChild(document.createTextNode(' · PROF. DR. ANDREAS FUCHS'));
+      body.appendChild(ti); body.appendChild(su); body.appendChild(me);
+      var img = document.createElement('img'); img.className = 'spost__img'; img.src = p.image; img.alt = ''; img.loading = 'lazy'; img.width = 480; img.height = 320;
+      a.appendChild(body); a.appendChild(img); panel.appendChild(a);
+    });
+  }
+  if (window.fetch && document.querySelector('.spanel')) {
+    fetch('data/posts.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.latest) return;
+      renderPosts(document.querySelector('[data-posts="latest"]'), d.latest);
+      renderPosts(document.querySelector('[data-posts="top"]'), d.top);
     }).catch(function () {});
   }
 
