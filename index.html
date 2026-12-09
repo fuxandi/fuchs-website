@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prof. Dr. Andreas Fuchs — Keynotes & Workshops zur Zukunft des Marketings</title>
-<meta name="description" content="Prof. Dr. Andreas Fuchs — Keynote-Speaker, Unternehmer und Autor. Klare Orientierung zu KI, MarTech und Automatisierung: Keynotes, Workshops und 1:1-Coaching.">
-<meta property="og:title" content="Prof. Dr. Andreas Fuchs — Future of Marketing. Decoded.">
-<meta property="og:description" content="Keynotes, Workshops und Coaching zur Zukunft des Marketings — wissenschaftlich fundiert, unternehmerisch erprobt, am Montag anwendbar.">
+<title>Prof. Dr. Andreas Fuchs | Keynotes & Workshops zur Zukunft des Marketings</title>
+<meta name="description" content="Prof. Dr. Andreas Fuchs: Keynote-Speaker, Unternehmer und Autor. Klare Orientierung zu KI, MarTech und Automatisierung: Keynotes, Workshops und 1:1-Coaching.">
+<meta property="og:title" content="Prof. Dr. Andreas Fuchs. Future of Marketing. Decoded.">
+<meta property="og:description" content="Keynotes, Workshops und Coaching zur Zukunft des Marketings: wissenschaftlich fundiert, unternehmerisch erprobt, am Montag anwendbar.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="en_US">
@@ -60,7 +60,7 @@
 }
 
 /* ==========================================================================
-   Future of Marketing — Prof. Dr. Andreas Fuchs
+   Future of Marketing - Prof. Dr. Andreas Fuchs
    Brand: FoM blue-flood · Libre Franklin (display) · Roboto (body)
    ========================================================================== */
 
@@ -1003,6 +1003,52 @@ img { max-width: 100%; }
 .is-hidden { display: none !important; }
 
 
+
+/* ---- Signature-Keynotes ------------------------------------------------- */
+.sig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.sig { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 10px 30px -22px rgba(15,46,94,.35); }
+.sig:first-child { background: var(--ink-blue); border-color: var(--ink-blue); color: #fff; }
+.sig__kicker { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: 12px; }
+.sig:first-child .sig__kicker { color: var(--cyan); }
+.sig__title { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 23px; line-height: 1.15; margin: 0 0 12px; color: var(--ink); }
+.sig:first-child .sig__title { color: #fff; }
+.sig__text { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin: 0 0 20px; }
+.sig:first-child .sig__text, .sig:first-child .sig__list, .sig:first-child .sig__for { color: var(--on-blue-1); }
+.sig__label { font-size: 13px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.sig:first-child .sig__label { color: #fff; }
+.sig__list { margin: 0 0 20px; padding-left: 18px; font-size: 15px; line-height: 1.5; color: var(--muted); flex: 1; }
+.sig__list li { margin-bottom: 6px; }
+.sig__for { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 0; padding-top: 14px; border-top: 1px solid var(--hairline); }
+.sig:first-child .sig__for { border-top-color: rgba(255,255,255,.2); }
+
+/* ---- Format-Wegweiser --------------------------------------------------- */
+.fmt-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.fmt { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; color: var(--ink); transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.fmt:hover { transform: translateY(-3px); border-color: var(--blue); box-shadow: 0 14px 30px -18px rgba(15,46,94,.4); }
+.fmt__name { font-family: 'Libre Franklin', sans-serif; font-weight: 900; font-size: 20px; text-transform: uppercase; color: var(--blue); }
+.fmt__q { font-size: 17px; font-weight: 700; line-height: 1.35; min-height: 2.7em; }
+.fmt__row { font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+.fmt__k { display: block; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); margin-bottom: 2px; }
+.fmt__more { margin-top: auto; font-size: 14px; font-weight: 700; color: var(--blue); }
+
+/* ---- Workshop-Liste ----------------------------------------------------- */
+.ws-list { list-style: none; margin: 0 0 24px; padding: 0; }
+.ws-list li { padding: 12px 0; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.45; color: var(--ink); }
+.ws-list li:last-child { border-bottom: 1px solid var(--hairline); }
+.ws__res { color: var(--muted); }
+
+/* ---- Speaker-Kit -------------------------------------------------------- */
+.kit { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.kit__label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: 12px; }
+.kit__bio { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 30px; }
+.kit__text { font-size: 16px; line-height: 1.65; color: var(--ink); margin: 0 0 20px; }
+.kit__copied { margin-left: 12px; font-size: 14px; color: var(--blue); font-weight: 600; }
+.kit__photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.kit__photos .kit__label { grid-column: 1 / -1; margin-bottom: 0; }
+.kit__photo { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700; color: var(--blue); }
+.kit__photo img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; border: 1px solid var(--hairline); }
+.kit__photo:hover img { border-color: var(--blue); }
+
 /* ---- Mobile-Menü --------------------------------------------------------- */
 .nav-toggle {
   display: none;
@@ -1110,6 +1156,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (min-width: 861px) {
   .mobile-menu { display: none !important; }
 }
+@media (max-width: 1080px) and (min-width: 861px) {
+  .sig-grid { grid-template-columns: 1fr 1fr; }
+}
 @media (max-width: 860px) {
   .wrap { padding-left: 20px; padding-right: 20px; }
   .stats .wrap { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
@@ -1124,10 +1173,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .site-header .wrap { gap: 12px; }
 }
 @media (max-width: 520px) {
+  .fmt-grid { grid-template-columns: 1fr; }
+  .fmt__q { min-height: 0; }
   .nav-cta { display: none; }
   .mobile-menu .mobile-menu__cta { display: flex; }
   .split, .split--reverse { grid-template-columns: 1fr; gap: 40px; }
   .card-grid { grid-template-columns: 1fr; }
+  .sig-grid, .kit { grid-template-columns: 1fr; }
+  .fmt-grid { grid-template-columns: 1fr 1fr; }
   .offer-grid { grid-template-columns: 1fr; }
   .books-grid { grid-template-columns: 1fr; gap: 40px; }
   .contact .wrap { grid-template-columns: 1fr; gap: 40px; }
@@ -1198,28 +1251,28 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
             </span>
           </h1>
           <p class="hero__lead">
-            <span class="de-only">Marketing erfindet sich gerade neu. Ich gebe Marketing-Verantwortlichen klare Orientierung zu KI, MarTech und Automatisierung — wissenschaftlich fundiert, unternehmerisch erprobt, am Montag anwendbar. In drei Formaten:</span>
-            <span class="en-only">Marketing is reinventing itself. I give marketing leaders clear direction on AI, MarTech and automation — scientifically grounded, entrepreneurially proven, applicable on Monday. In three formats:</span>
+            <span class="de-only">Marketing erfindet sich gerade neu. Ich gebe Marketing-Verantwortlichen klare Orientierung zu KI, MarTech und Automatisierung: wissenschaftlich fundiert, unternehmerisch erprobt, am Montag anwendbar. In drei Formaten:</span>
+            <span class="en-only">Marketing is reinventing itself. I give marketing leaders clear direction on AI, MarTech and automation: scientifically grounded, entrepreneurially proven, applicable on Monday. In three formats:</span>
           </p>
           <div class="hero__tiles">
             <a href="#/keynotes" class="hero-tile anim d4">
               <span class="hero-tile__body">
                 <span class="hero-tile__title">Keynotes</span>
-                <span class="hero-tile__text"><span class="de-only">Der Impuls für die große Bühne — 45–60 Minuten, die hängen bleiben.</span><span class="en-only">The impulse for the big stage — 45–60 minutes that stick.</span></span>
+                <span class="hero-tile__text"><span class="de-only">Der Impuls für die große Bühne. 45–60 Minuten, die hängen bleiben.</span><span class="en-only">The impulse for the big stage. 45–60 minutes that stick.</span></span>
               </span>
               <span aria-hidden="true" class="hero-tile__arrow">→</span>
             </a>
             <a href="#/workshops" class="hero-tile anim d5">
               <span class="hero-tile__body">
                 <span class="hero-tile__title">Workshops</span>
-                <span class="hero-tile__text"><span class="de-only">Strategie-Workshops und Trainings — mit Ihrem Team, an Ihren Use Cases.</span><span class="en-only">From impulse to roadmap — with your team, on your use cases.</span></span>
+                <span class="hero-tile__text"><span class="de-only">Strategie-Workshops und Trainings. Mit Ihrem Team, an Ihren Use Cases.</span><span class="en-only">From impulse to roadmap. With your team, on your use cases.</span></span>
               </span>
               <span aria-hidden="true" class="hero-tile__arrow">→</span>
             </a>
             <a href="#/coaching" class="hero-tile anim d6">
               <span class="hero-tile__body">
                 <span class="hero-tile__title">Coaching</span>
-                <span class="hero-tile__text"><span class="de-only">Power Hour oder begleitendes Coaching — 1:1 für Entscheider.</span><span class="en-only">Power Hour or ongoing coaching — 1:1 for decision-makers.</span></span>
+                <span class="hero-tile__text"><span class="de-only">Power Hour oder begleitendes Coaching. 1:1 für Entscheider.</span><span class="en-only">Power Hour or ongoing coaching. 1:1 for decision-makers.</span></span>
               </span>
               <span aria-hidden="true" class="hero-tile__arrow">→</span>
             </a>
@@ -1266,7 +1319,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="wrap">
         <div class="refs__head">
           <div class="eyebrow refs__eyebrow"><span class="de-only">Referenzen</span><span class="en-only">References</span></div>
-          <h2 class="display refs__title"><span class="de-only">Gefragt auf führenden Bühnen — und inhouse.</span><span class="en-only">In demand on leading stages — and in-house.</span></h2>
+          <h2 class="display refs__title"><span class="de-only">Gefragt auf führenden Bühnen. Und inhouse.</span><span class="en-only">In demand on leading stages. And in-house.</span></h2>
         </div>
         <div class="marquee">
           <div class="marquee__track">
@@ -1294,7 +1347,48 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <div class="marquee__fade marquee__fade--l"></div>
           <div class="marquee__fade marquee__fade--r"></div>
         </div>
-        <p class="refs__note"><span class="de-only">Auswahl an Konferenz-Bühnen und Inhouse-Kunden — zzgl. weiterer Formate bei Unternehmen &amp; Verbänden</span><span class="en-only">A selection of conference stages and in-house clients — plus further formats at companies &amp; associations</span></p>
+        <p class="refs__note"><span class="de-only">Auswahl an Konferenz-Bühnen und Inhouse-Kunden, zzgl. weiterer Formate bei Unternehmen &amp; Verbänden</span><span class="en-only">A selection of conference stages and in-house clients, plus further formats at companies &amp; associations</span></p>
+      </div>
+    </section>
+
+    <!-- FORMAT-WEGWEISER -->
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow"><span class="de-only">Welches Format passt?</span><span class="en-only">Which format fits?</span></div>
+          <h2 class="display lead-block__title"><span class="de-only">Vier Formate. Vier Fragen.</span><span class="en-only">Four formats. Four questions.</span></h2>
+          <p class="lead-block__text"><span class="de-only">Jedes Format beantwortet eine andere Frage. Nicht sicher? Schreiben Sie mir einfach, wir finden es gemeinsam heraus.</span><span class="en-only">Each format answers a different question. Not sure? Just write to me and we will figure it out together.</span></p>
+        </div>
+        <div class="fmt-grid">
+          <a class="fmt" href="#/keynotes">
+            <span class="fmt__name">Keynote</span>
+            <span class="fmt__q"><span class="de-only">Was verändert sich und was zählt davon?</span><span class="en-only">What is changing, and what of it matters?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Orientierung und Impuls für ein großes Publikum</span><span class="en-only">Orientation and impetus for a large audience</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">45–60 Min.</span><span class="en-only">45–60 min</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+          <a class="fmt" href="#/workshops">
+            <span class="fmt__name">Workshop</span>
+            <span class="fmt__q"><span class="de-only">Was heißt das konkret für uns?</span><span class="en-only">What does this mean for us specifically?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Eine Roadmap, die Ihr Team gemeinsam erarbeitet</span><span class="en-only">A roadmap your team builds together</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">½ oder 1 Tag</span><span class="en-only">½ or 1 day</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+          <a class="fmt" href="#/workshops">
+            <span class="fmt__name">Training</span>
+            <span class="fmt__q"><span class="de-only">Wie setzen wir KI selbst ein?</span><span class="en-only">How do we use AI ourselves?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Mitarbeitende, die KI im Alltag nutzen</span><span class="en-only">People who use AI in their daily work</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">½ Tag bis Bootcamp</span><span class="en-only">½ day to bootcamp</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+          <a class="fmt" href="#/coaching">
+            <span class="fmt__name">Coaching</span>
+            <span class="fmt__q"><span class="de-only">Wie bringe ich die Veränderung durch?</span><span class="en-only">How do I push the change through?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Umsetzung mit Sparringspartner, 1:1</span><span class="en-only">Execution with a sparring partner, 1:1</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">60 Min. bis mehrere Monate</span><span class="en-only">60 min to several months</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -1307,7 +1401,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <div class="eyebrow eyebrow-line about__eyebrow"><span class="de-only">Über mich</span><span class="en-only">About</span></div>
           <h2 class="display about__title"><span class="de-only">Wissenschaft trifft<br>unternehmerische Praxis.</span><span class="en-only">Science meets<br>entrepreneurial practice.</span></h2>
           <p class="about__p"><span class="de-only">Ich bin Professor für Marketing &amp; Digital Business an der Technischen Hochschule Würzburg-Schweinfurt, Keynote-Speaker, Unternehmer und Autor. Neben der Professur habe ich ein Unternehmen für Marketing-Automatisierung mitgegründet und Führungsrollen in Marketing und Vertrieb bei einem der größten Technologiekonzerne Deutschlands verantwortet.</span><span class="en-only">I'm a professor of Marketing &amp; Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt, keynote speaker, entrepreneur and author. Alongside my professorship, I co-founded a marketing automation company and have held leadership roles in marketing and sales at one of Germany's largest technology enterprises.</span></p>
-          <p class="about__p"><span class="de-only"><strong>Diese Kombination ist selten: Professor + Unternehmer + Bestseller-Autor.</strong> Sie erlaubt mir, Wissenschaft und Praxis zu verbinden und klare Orientierung zu geben, wie sich Marketing neu erfindet — auf der Bühne genauso wie im wöchentlichen Newsletter <a href="https://www.futureofmarketing.de" target="_blank" rel="noopener" class="about__link">Future of Marketing</a>.</span><span class="en-only"><strong>That combination is rare: professor + entrepreneur + bestselling author.</strong> It lets me bridge science and practice and give clear orientation on how marketing is reinventing itself — on stage just as in the weekly newsletter <a href="https://www.futureofmarketing.de" target="_blank" rel="noopener" class="about__link">Future of Marketing</a>.</span></p>
+          <p class="about__p"><span class="de-only"><strong>Diese Kombination ist selten: Professor + Unternehmer + Bestseller-Autor.</strong> Sie erlaubt mir, Wissenschaft und Praxis zu verbinden und klare Orientierung zu geben, wie sich Marketing neu erfindet: auf der Bühne genauso wie im wöchentlichen Newsletter <a href="https://www.futureofmarketing.de" target="_blank" rel="noopener" class="about__link">Future of Marketing</a>.</span><span class="en-only"><strong>That combination is rare: professor + entrepreneur + bestselling author.</strong> It lets me bridge science and practice and give clear orientation on how marketing is reinventing itself, on stage just as in the weekly newsletter <a href="https://www.futureofmarketing.de" target="_blank" rel="noopener" class="about__link">Future of Marketing</a>.</span></p>
           <a href="https://link.springer.com/book/10.1007/978-3-658-48076-9" target="_blank" rel="noopener" class="book-card">
             <img loading="lazy" src="img/book-martech-ki-de.webp" alt="Buch MarTech, KI und Automatisierung">
             <div>
@@ -1337,7 +1431,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="wrap">
         <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 01 · Keynote</span><span class="en-only">Format 01 · Keynote</span></div>
         <h1 class="display subhero__title"><span class="de-only">Der Impuls für die große Bühne.</span><span class="en-only">The impulse for the big stage.</span></h1>
-        <p class="subhero__lead"><span class="de-only">45–60 Minuten, die hängen bleiben: der Stand der Dinge bei KI und MarTech, was davon wirklich zählt — und was Ihr Publikum ab Montag anders machen sollte. Jede Keynote wird auf Branche, Anlass und Publikum zugeschnitten.</span><span class="en-only">45–60 minutes that stick: the state of AI and MarTech, what actually matters — and what your audience should do differently starting Monday. Every keynote is tailored to industry, occasion and audience.</span></p>
+        <p class="subhero__lead"><span class="de-only">45–60 Minuten, die hängen bleiben: der Stand der Dinge bei KI und MarTech, was davon wirklich zählt und was Ihr Publikum ab Montag anders machen sollte. Jede Keynote wird auf Branche, Anlass und Publikum zugeschnitten.</span><span class="en-only">45–60 minutes that stick: the state of AI and MarTech, what actually matters and what your audience should do differently starting Monday. Every keynote is tailored to industry, occasion and audience.</span></p>
         <a href="#kontakt" class="btn btn--white btn--lg" data-choose="Keynote"><span class="de-only">Keynote anfragen</span><span class="en-only">Request a keynote</span> <span aria-hidden="true">→</span></a>
       </div>
     </section>
@@ -1346,56 +1440,67 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="wrap">
         <div class="section-head">
           <div class="section-head__main">
-            <div class="eyebrow section-head__eyebrow"><span class="de-only">Vortragsthemen</span><span class="en-only">Talk topics</span></div>
-            <h2 class="display section-title"><span class="de-only">Themen, die Ihr Publikum weiterbringen.</span><span class="en-only">Topics that move your audience forward.</span></h2>
+            <div class="eyebrow section-head__eyebrow"><span class="de-only">Signature-Keynotes</span><span class="en-only">Signature keynotes</span></div>
+            <h2 class="display section-title"><span class="de-only">Drei Vorträge. Ein Ziel: Orientierung.</span><span class="en-only">Three talks. One goal: clarity.</span></h2>
           </div>
-          <p class="section-head__aside"><span class="de-only">Sechs gefragte Themen — jedes wird auf Branche, Anlass und Reifegrad zugeschnitten.</span><span class="en-only">Six requested topics — each tailored to industry, occasion and maturity.</span></p>
+          <p class="section-head__aside"><span class="de-only">Drei Keynotes, die sich bewährt haben. Jede wird auf Branche, Anlass und Publikum zugeschnitten. 45–60 Minuten, auf Deutsch oder Englisch.</span><span class="en-only">Three proven keynotes, each tailored to industry, occasion and audience. 45–60 minutes, in German or English.</span></p>
         </div>
-        <div class="topics">
-          <div class="topic">
-            <span class="topic__num">01</span>
-            <div>
-              <h3 class="topic__title"><span class="de-only">Zukunft des Marketings</span><span class="en-only">The Future of Marketing</span></h3>
-              <p class="topic__text"><span class="de-only">Wie KI, Technologie und verändertes Kundenverhalten das Marketing der nächsten Jahre prägen — fundiert, konkret und ohne Hype.</span><span class="en-only">How AI, technology and shifting customer behavior will shape marketing in the coming years — well-founded, concrete, hype-free.</span></p>
-            </div>
+        <div class="sig-grid">
+          <article class="sig">
+            <div class="sig__kicker">Keynote 01</div>
+            <h3 class="sig__title"><span class="de-only">Die Zukunft des Marketings. Decoded.</span><span class="en-only">The Future of Marketing. Decoded.</span></h3>
+            <p class="sig__text"><span class="de-only">Wie KI, Technologie und verändertes Kundenverhalten das Marketing der nächsten Jahre prägen. Fundiert, konkret und ohne Hype.</span><span class="en-only">How AI, technology and shifting customer behavior will shape marketing in the coming years. Well-founded, concrete, hype-free.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only">Welche Entwicklungen bei KI und MarTech wirklich zählen und welche Hype sind</span><span class="en-only">Which AI and MarTech developments really matter and which are hype</span></li><li><span class="de-only">Wie sich Kundenverhalten und Customer Journey verschieben</span><span class="en-only">How customer behavior and the customer journey are shifting</span></li><li><span class="de-only">Was Ihr Publikum ab Montag anders machen sollte</span><span class="en-only">What your audience should do differently starting Monday</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Konferenzen, Kick-offs und Kundenevents mit gemischtem Publikum</span><span class="en-only">Conferences, kick-offs and customer events with a mixed audience</span></p>
+          </article>
+          <article class="sig">
+            <div class="sig__kicker">Keynote 02</div>
+            <h3 class="sig__title">Agentic Marketing</h3>
+            <p class="sig__text"><span class="de-only">Autonome KI-Agenten im Marketing: was heute schon funktioniert, was als Nächstes kommt und wie Sie sich vorbereiten.</span><span class="en-only">Autonomous AI agents in marketing: what already works today, what comes next and how to prepare.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only">Was KI-Agenten heute im Marketing leisten, mit echten Beispielen</span><span class="en-only">What AI agents deliver in marketing today, with real examples</span></li><li><span class="de-only">Warum Orchestrierung wichtiger wird als das einzelne Tool</span><span class="en-only">Why orchestration matters more than any single tool</span></li><li><span class="de-only">Die ersten Schritte für das eigene Team</span><span class="en-only">The first steps for your own team</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Marketing-, Digital- und Vertriebsteams, Fachkonferenzen</span><span class="en-only">Marketing, digital and sales teams, industry conferences</span></p>
+          </article>
+          <article class="sig">
+            <div class="sig__kicker">Keynote 03</div>
+            <h3 class="sig__title"><span class="de-only">Future-Proof-Marketing-Organisation</span><span class="en-only">The Future-Proof Marketing Organization</span></h3>
+            <p class="sig__text"><span class="de-only">Teams, Prozesse und Tech-Stack so aufstellen, dass Ihre Marketing-Organisation der nächsten Marktphase standhält.</span><span class="en-only">Setting up teams, processes and tech stack so your marketing organization holds up in the next market phase.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only">Welche Rollen und Skills das Marketing der nächsten Jahre braucht</span><span class="en-only">Which roles and skills marketing will need in the coming years</span></li><li><span class="de-only">Wie Prozesse, Daten und MarTech-Stack zusammenspielen müssen</span><span class="en-only">How processes, data and the MarTech stack must work together</span></li><li><span class="de-only">Eine klare Reihenfolge für den Umbau</span><span class="en-only">A clear sequence for the transformation</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Führungskreise, CMO-Runden, Management-Tagungen</span><span class="en-only">Leadership teams, CMO circles, management meetings</span></p>
+          </article>
+        </div>
+        <p class="note note--topics"><span class="de-only">Weitere Themen auf Anfrage: Start-up-Marketing, From Zero to Customer Love, MarTech &amp; Marketing Automation, Generative Engine Optimization, Marketing-Datenstrategie.</span><span class="en-only">Further topics on request: start-up marketing, From Zero to Customer Love, MarTech &amp; marketing automation, Generative Engine Optimization, marketing data strategy.</span></p>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="speaker-kit">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow"><span class="de-only">Für Veranstalter</span><span class="en-only">For organizers</span></div>
+          <h2 class="display lead-block__title">Speaker-Kit.</h2>
+          <p class="lead-block__text"><span class="de-only">Alles für Programmheft, Website und Ankündigung. Zum Kopieren und Herunterladen.</span><span class="en-only">Everything for your program, website and announcement. Ready to copy and download.</span></p>
+        </div>
+        <div class="kit">
+          <div class="kit__bio">
+            <div class="kit__label"><span class="de-only">Kurzbio</span><span class="en-only">Short bio</span></div>
+            <p class="kit__text" id="kit-bio"><span class="de-only">Prof. Dr. Andreas Fuchs ist Professor für Marketing &amp; Digital Business an der Technischen Hochschule Würzburg-Schweinfurt, Keynote-Speaker, Unternehmer und Autor. Er hat ein Unternehmen für Marketing-Automatisierung mitgegründet und Führungsrollen in Marketing und Vertrieb bei einem der größten Technologiekonzerne Deutschlands verantwortet. Sein Buch „MarTech, KI und Automatisierung“ (Springer Gabler) wurde über 19.000-mal heruntergeladen. Mit dem Newsletter „Future of Marketing“ erreicht er jede Woche über 5.000 Marketing-Entscheider.</span><span class="en-only">Prof. Dr. Andreas Fuchs is Professor of Marketing &amp; Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt, a keynote speaker, entrepreneur and author. He co-founded a marketing automation company and held leadership roles in marketing and sales at one of Germany’s largest technology groups. His book “MarTech, AI and Automation” (Springer Gabler) has been downloaded more than 19,000 times. His newsletter “Future of Marketing” reaches more than 5,000 marketing decision-makers every week.</span></p>
+            <button type="button" class="btn btn--blue btn--md" data-copy="kit-bio"><span class="de-only">Bio kopieren</span><span class="en-only">Copy bio</span></button>
+            <span class="kit__copied" data-copied role="status"></span>
           </div>
-          <div class="topic">
-            <span class="topic__num">02</span>
-            <div>
-              <h3 class="topic__title"><span class="de-only">Future-Proof-Marketing-Organisation</span><span class="en-only">Future-Proof Marketing Organization</span></h3>
-              <p class="topic__text"><span class="de-only">Teams, Prozesse und Tech-Stack so aufstellen, dass Ihre Marketing-Organisation der nächsten Marktphase standhält.</span><span class="en-only">Setting up teams, processes and tech stack so your marketing organization holds up in the next market phase.</span></p>
-            </div>
-          </div>
-          <div class="topic">
-            <span class="topic__num">03</span>
-            <div>
-              <h3 class="topic__title">Agentic Marketing</h3>
-              <p class="topic__text"><span class="de-only">Autonome KI-Agenten im Marketing: Was heute schon funktioniert, was als Nächstes kommt — und wie Sie sich vorbereiten.</span><span class="en-only">Autonomous AI agents in marketing: what already works today, what comes next — and how to prepare.</span></p>
-            </div>
-          </div>
-          <div class="topic">
-            <span class="topic__num">04</span>
-            <div>
-              <h3 class="topic__title">Start-Up-Marketing</h3>
-              <p class="topic__text"><span class="de-only">Von der ersten Idee zu skalierbarem Wachstum — wie junge Unternehmen mit knappen Ressourcen Wirkung erzielen.</span><span class="en-only">From first idea to scalable growth — how young companies create impact with limited resources.</span></p>
-            </div>
-          </div>
-          <div class="topic">
-            <span class="topic__num">05</span>
-            <div>
-              <h3 class="topic__title">From Zero to Customer Love</h3>
-              <p class="topic__text"><span class="de-only">Wie aus ersten Kontakten loyale, begeisterte Kund:innen werden — entlang der gesamten Customer Journey.</span><span class="en-only">How first touchpoints turn into loyal, enthusiastic customers — across the entire customer journey.</span></p>
-            </div>
-          </div>
-          <div class="topic">
-            <span class="topic__num">06</span>
-            <div>
-              <h3 class="topic__title">MarTech &amp; Marketing Automation</h3>
-              <p class="topic__text"><span class="de-only">Den modernen Marketing-Tech-Stack aufbauen und orchestrieren — von der Lead-Generierung bis zur Automatisierung.</span><span class="en-only">Building and orchestrating the modern marketing tech stack — from lead generation to automation.</span></p>
-            </div>
+          <div class="kit__photos">
+            <div class="kit__label"><span class="de-only">Pressefotos</span><span class="en-only">Press photos</span></div>
+            <a class="kit__photo" href="presse/andreas-fuchs-portrait.jpg" download>
+              <img src="img/about.webp" alt="Porträt Prof. Dr. Andreas Fuchs" loading="lazy" width="1024" height="1024">
+              <span><span class="de-only">Porträt · JPG</span><span class="en-only">Portrait · JPG</span> ↓</span>
+            </a>
+            <a class="kit__photo" href="presse/andreas-fuchs-buehne.jpg" download>
+              <img src="img/press-stage-thumb.webp" alt="Prof. Dr. Andreas Fuchs auf der Bühne der B2B Communication Days" loading="lazy" width="600" height="600">
+              <span><span class="de-only">Bühne · JPG</span><span class="en-only">On stage · JPG</span> ↓</span>
+            </a>
           </div>
         </div>
-        <p class="note note--topics"><span class="de-only">Weitere Themen wie Generative Engine Optimization, Marketing-Datenstrategie oder die CMO-Agenda 2026 — auf Anfrage.</span><span class="en-only">Further topics such as Generative Engine Optimization, marketing data strategy or the CMO agenda 2026 — on request.</span></p>
       </div>
     </section>
   </div>
@@ -1407,8 +1512,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="subhero__scrim"></div>
       <div class="wrap">
         <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 02 · Workshops &amp; Trainings</span><span class="en-only">Format 02 · Workshops &amp; trainings</span></div>
-        <h1 class="display subhero__title"><span class="de-only">Vom Impuls zur Roadmap — im Team.</span><span class="en-only">From impulse to roadmap — as a team.</span></h1>
-        <p class="subhero__lead"><span class="de-only">Halb- oder ganztägig, inhouse oder remote, im kleinen Kreis an runden Tischen: Strategie-Workshops, die aus dem Impuls eine Roadmap machen — und Hands-on-Trainings, die Ihre Mitarbeitenden befähigen, KI selbst einzusetzen.</span><span class="en-only">Half- or full-day, in-house or remote, in small groups at round tables: strategy workshops that turn the impulse into a roadmap — and hands-on trainings that enable your people to use AI themselves.</span></p>
+        <h1 class="display subhero__title"><span class="de-only">Vom Impuls zur Roadmap. Im Team.</span><span class="en-only">From impulse to roadmap. As a team.</span></h1>
+        <p class="subhero__lead"><span class="de-only">Halb- oder ganztägig, inhouse oder remote, im kleinen Kreis an runden Tischen: Strategie-Workshops, die aus dem Impuls eine Roadmap machen, und Hands-on-Trainings, die Ihre Mitarbeitenden befähigen, KI selbst einzusetzen.</span><span class="en-only">Half- or full-day, in-house or remote, in small groups at round tables: strategy workshops that turn the impulse into a roadmap, and hands-on trainings that enable your people to use AI themselves.</span></p>
         <a href="#kontakt" class="btn btn--white btn--lg" data-choose="Workshop"><span class="de-only">Workshop anfragen</span><span class="en-only">Request a workshop</span> <span aria-hidden="true">→</span></a>
       </div>
     </section>
@@ -1419,15 +1524,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <img class="split__photo" src="img/workshop-tables.webp" alt="Workshop an runden Tischen mit Prof. Dr. Andreas Fuchs" width="1036" height="583" loading="lazy">
           <div>
             <h2 class="display block-title"><span class="de-only">Strategie-Workshops.</span><span class="en-only">Strategy workshops.</span></h2>
-            <div class="chips">
-              <span class="chip"><span class="de-only">Marketing-Datenstrategie</span><span class="en-only">Marketing data strategy</span></span>
-              <span class="chip"><span class="de-only">MarTech-Stack &amp; Orchestrierung</span><span class="en-only">MarTech stack &amp; orchestration</span></span>
-              <span class="chip"><span class="de-only">Agentisches Marketing</span><span class="en-only">Agentic marketing</span></span>
-              <span class="chip"><span class="de-only">Future-Proof-Marketing-Organisation</span><span class="en-only">Future-proof marketing organization</span></span>
-              <span class="chip"><span class="de-only">Marketing-Automatisierung</span><span class="en-only">Marketing automation</span></span>
-              <span class="chip">Generative Engine Optimization</span>
-            </div>
-            <p class="note"><span class="de-only">Inhalte werden auf Reifegrad und Branche Ihres Teams zugeschnitten — weitere Themen auf Anfrage.</span><span class="en-only">Content is tailored to your team's maturity and industry — further topics on request.</span></p>
+            <ul class="ws-list"><li><strong><span class="de-only">KI-Use-Case-Workshop</span><span class="en-only">AI use case workshop</span></strong> <span class="ws__res">→ <span class="de-only">priorisierte Use-Case-Roadmap</span><span class="en-only">prioritized use case roadmap</span></span></li><li><strong><span class="de-only">MarTech-Stack &amp; Orchestrierung</span><span class="en-only">MarTech stack &amp; orchestration</span></strong> <span class="ws__res">→ <span class="de-only">Zielbild für Stack und Prozesse</span><span class="en-only">target picture for stack and processes</span></span></li><li><strong><span class="de-only">Marketing-Datenstrategie</span><span class="en-only">Marketing data strategy</span></strong> <span class="ws__res">→ <span class="de-only">Datenmodell, Ownership, nächste Schritte</span><span class="en-only">data model, ownership, next steps</span></span></li><li><strong><span class="de-only">Agentic Marketing</span><span class="en-only">Agentic marketing</span></strong> <span class="ws__res">→ <span class="de-only">erste Agenten-Use-Cases mit Verantwortlichen</span><span class="en-only">first agent use cases with owners</span></span></li><li><strong>Generative Engine Optimization</strong> <span class="ws__res">→ <span class="de-only">Maßnahmen, damit KI-Suchen Ihre Marke finden</span><span class="en-only">actions so AI search finds your brand</span></span></li></ul>
+            <p class="note"><span class="de-only">Jeder Workshop endet mit einem greifbaren Ergebnis. Inhalte werden auf Reifegrad und Branche Ihres Teams zugeschnitten.</span><span class="en-only">Every workshop ends with a tangible outcome. Content is tailored to your team's maturity and industry.</span></p>
           </div>
         </div>
       </div>
@@ -1450,15 +1548,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
             <p class="card__text"><span class="de-only">Vom Pilotprojekt in den Arbeitsalltag: Prozesse, Guardrails und Rollen, damit KI-Einsatz im Team skaliert statt in Einzelinitiativen zu versanden.</span><span class="en-only">From pilot to daily practice: processes, guardrails and roles so AI adoption scales across the team instead of fizzling out in one-off initiatives.</span></p>
           </div>
           <div class="card">
-            <h3 class="card__title"><span class="de-only">KI-Agenten bauen — hands-on</span><span class="en-only">Building AI agents — hands-on</span></h3>
+            <h3 class="card__title"><span class="de-only">KI-Agenten bauen: hands-on</span><span class="en-only">Building AI agents: hands-on</span></h3>
             <p class="card__text"><span class="de-only">Schritt für Schritt zum ersten eigenen Agenten: Ihre Teams bauen im Training funktionierende Agenten für echte Marketing-Aufgaben.</span><span class="en-only">Step by step to your first agent: in the training, your teams build working agents for real marketing tasks.</span></p>
           </div>
           <div class="card">
             <h3 class="card__title"><span class="de-only">Claude &amp; Co. im Arbeitsalltag</span><span class="en-only">Claude &amp; co. in daily work</span></h3>
-            <p class="card__text"><span class="de-only">Praktischer Einsatz moderner KI-Tools — von wirksamem Prompting bis zu wiederverwendbaren Workflows für Content, Analyse und Kampagnen.</span><span class="en-only">Practical use of modern AI tools — from effective prompting to reusable workflows for content, analysis and campaigns.</span></p>
+            <p class="card__text"><span class="de-only">Praktischer Einsatz moderner KI-Tools: von wirksamem Prompting bis zu wiederverwendbaren Workflows für Content, Analyse und Kampagnen.</span><span class="en-only">Practical use of modern AI tools: from effective prompting to reusable workflows for content, analysis and campaigns.</span></p>
           </div>
         </div>
-        <p class="note" style="margin-top:24px;"><span class="de-only">Alle Trainings auch als Serie oder Bootcamp buchbar — Niveau von Einsteiger bis Power-User.</span><span class="en-only">All trainings can also be booked as a series or bootcamp — from beginner to power user.</span></p>
+        <p class="note" style="margin-top:24px;"><span class="de-only">Alle Trainings auch als Serie oder Bootcamp buchbar. Niveau von Einsteiger bis Power-User.</span><span class="en-only">All trainings can also be booked as a series or bootcamp, from beginner to power user.</span></p>
       </div>
     </section>
   </div>
@@ -1471,18 +1569,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="wrap">
         <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 03 · Coaching</span><span class="en-only">Format 03 · Coaching</span></div>
         <h1 class="display subhero__title"><span class="de-only">1:1-Coaching für<br>Marketing-Entscheider.</span><span class="en-only">1:1 coaching for<br>marketing decision-makers.</span></h1>
-        <p class="subhero__lead"><span class="de-only">Für CMOs, Marketing-Leader und Gründer:innen, die die Agenda verantworten — in zwei Formaten: die Power Hour für die eine konkrete Frage, das begleitende Coaching für den Weg dorthin.</span><span class="en-only">For CMOs, marketing leaders and founders who own the agenda — in two formats: the Power Hour for that one concrete question, ongoing coaching for the journey there.</span></p>
+        <p class="subhero__lead"><span class="de-only">Für CMOs, Marketing-Leader und Gründer:innen, die die Agenda verantworten. In zwei Formaten: die Power Hour für die eine konkrete Frage, das begleitende Coaching für den Weg dorthin.</span><span class="en-only">For CMOs, marketing leaders and founders who own the agenda. In two formats: the Power Hour for that one concrete question, ongoing coaching for the journey there.</span></p>
         <div class="offer-grid">
           <div class="offer offer--light">
             <div class="offer__kicker">Power Hour</div>
             <h3 class="offer__title"><span class="de-only">Eine Frage. 60 Minuten. Ein Plan.</span><span class="en-only">One question. 60 minutes. One plan.</span></h3>
-            <p class="offer__text"><span class="de-only">Die fokussierte, hochwirksame Einzelsession: Wir arbeiten direkt an Ihrer konkreten Frage — Tool-Entscheidung, Stack, Automatisierung, Organisation. Sie gehen mit einem schriftlichen Plan raus.</span><span class="en-only">The focused, high-impact single session: we work directly on your concrete question — tool decision, stack, automation, organization. You leave with a written plan.</span></p>
+            <p class="offer__text"><span class="de-only">Die fokussierte, hochwirksame Einzelsession: Wir arbeiten direkt an Ihrer konkreten Frage: Tool-Entscheidung, Stack, Automatisierung, Organisation. Sie gehen mit einem schriftlichen Plan raus.</span><span class="en-only">The focused, high-impact single session: we work directly on your concrete question: tool decision, stack, automation, organization. You leave with a written plan.</span></p>
             <a href="#kontakt" class="btn btn--blue btn--md" data-choose="Power Hour"><span class="de-only">Power Hour anfragen</span><span class="en-only">Request a Power Hour</span> <span aria-hidden="true">→</span></a>
           </div>
           <div class="offer offer--ghost">
             <div class="offer__kicker"><span class="de-only">Begleitendes Coaching</span><span class="en-only">Ongoing coaching</span></div>
             <h3 class="offer__title"><span class="de-only">Über Wochen und Monate an Ihrer Seite.</span><span class="en-only">At your side for weeks and months.</span></h3>
-            <p class="offer__text"><span class="de-only">Für Vorhaben, die ein Impuls allein nicht löst: regelmäßige 1:1-Sessions, Sparring zwischen den Terminen und ein neutraler Blick von außen — so lange, bis die Veränderung steht.</span><span class="en-only">For undertakings a single impulse won't solve: regular 1:1 sessions, sparring between meetings and a neutral outside view — for as long as it takes until the change sticks.</span></p>
+            <p class="offer__text"><span class="de-only">Für Vorhaben, die ein Impuls allein nicht löst: regelmäßige 1:1-Sessions, Sparring zwischen den Terminen und ein neutraler Blick von außen. So lange, bis die Veränderung steht.</span><span class="en-only">For undertakings a single impulse won't solve: regular 1:1 sessions, sparring between meetings and a neutral outside view, for as long as it takes until the change sticks.</span></p>
             <a href="#kontakt" class="btn btn--white btn--md" data-choose="Coaching"><span class="de-only">Coaching anfragen</span><span class="en-only">Enquire about coaching</span> <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -1494,33 +1592,33 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         <div class="lead-block">
           <div class="eyebrow lead-block__eyebrow"><span class="de-only">Begleitendes Coaching</span><span class="en-only">Ongoing coaching</span></div>
           <h2 class="display lead-block__title"><span class="de-only">Woran wir arbeiten.</span><span class="en-only">What we work on.</span></h2>
-          <p class="lead-block__text"><span class="de-only">Typische Anlässe, mit denen Entscheider ins Coaching kommen — Ihr Thema definieren wir im kostenlosen Erstgespräch.</span><span class="en-only">Typical reasons decision-makers come to coaching — we define your topic in a free initial conversation.</span></p>
+          <p class="lead-block__text"><span class="de-only">Typische Anlässe, mit denen Entscheider ins Coaching kommen. Ihr Thema definieren wir im kostenlosen Erstgespräch.</span><span class="en-only">Typical reasons decision-makers come to coaching. We define your topic in a free initial conversation.</span></p>
         </div>
         <div class="flagship">
           <div class="flagship__kicker"><span class="de-only">Schwerpunkt</span><span class="en-only">Flagship topic</span></div>
           <h3 class="flagship__title"><span class="de-only">Ein Marketing Operating System entwickeln und einführen</span><span class="en-only">Developing and introducing a Marketing Operating System</span></h3>
-          <p class="flagship__text"><span class="de-only">Das Betriebssystem für Ihr Marketing — von der Strategie über Governance &amp; Trust bis zur Orchestrierungsschicht über Agenten und Tools. Wir entwickeln es für Ihre Organisation und führen es gemeinsam ein, bis es trägt.</span><span class="en-only">The operating system for your marketing — from strategy through governance &amp; trust to the orchestration layer above agents and tools. We develop it for your organization and introduce it together until it holds.</span></p>
+          <p class="flagship__text"><span class="de-only">Das Betriebssystem für Ihr Marketing: von der Strategie über Governance &amp; Trust bis zur Orchestrierungsschicht über Agenten und Tools. Wir entwickeln es für Ihre Organisation und führen es gemeinsam ein, bis es trägt.</span><span class="en-only">The operating system for your marketing: from strategy through governance &amp; trust to the orchestration layer above agents and tools. We develop it for your organization and introduce it together until it holds.</span></p>
         </div>
         <div class="card-grid">
           <div class="card">
             <h3 class="card__title"><span class="de-only">Agenten-Orchestrierung</span><span class="en-only">Agent orchestration</span></h3>
-            <p class="card__text"><span class="de-only">Agenten sind Commodity — Orchestrierung ist die strategische Disziplin, die daraus Vorsprung macht. Wir klären: Was läuft, durch wen, in welcher Reihenfolge.</span><span class="en-only">Agents are commodity — orchestration is the strategic discipline that turns them into advantage. We clarify: what runs, by whom, in what order.</span></p>
+            <p class="card__text"><span class="de-only">Agenten sind Commodity. Orchestrierung ist die strategische Disziplin, die daraus Vorsprung macht. Wir klären: Was läuft, durch wen, in welcher Reihenfolge.</span><span class="en-only">Agents are commodity. Orchestration is the strategic discipline that turns them into advantage. We clarify: what runs, by whom, in what order.</span></p>
           </div>
           <div class="card">
-            <h3 class="card__title"><span class="de-only">Future-Proof-Marketing-Organisation</span><span class="en-only">Future-proof marketing organization</span></h3>
-            <p class="card__text"><span class="de-only">Rollen, Prozesse, Skills: Wir bauen Ihre Marketing-Organisation so um, dass sie der nächsten Marktphase standhält — von der Zielstruktur bis zur Befähigung des Teams.</span><span class="en-only">Roles, processes, skills: we rebuild your marketing organization to hold up in the next market phase — from target structure to enabling the team.</span></p>
+            <h3 class="card__title"><span class="de-only">Die Organisation umbauen</span><span class="en-only">Restructuring the organization</span></h3>
+            <p class="card__text"><span class="de-only">Rollen, Prozesse, Skills: Wir bauen Ihre Marketing-Organisation so um, dass sie der nächsten Marktphase standhält, von der Zielstruktur bis zur Befähigung des Teams.</span><span class="en-only">Roles, processes, skills: we rebuild your marketing organization to hold up in the next market phase, from target structure to enabling the team.</span></p>
           </div>
           <div class="card">
             <h3 class="card__title"><span class="de-only">Datenstrategie</span><span class="en-only">Data strategy</span></h3>
-            <p class="card__text"><span class="de-only">Wer die Organisation umbaut, braucht das Datenfundament dazu: Datenmodell, Ownership und Qualität — damit KI und Automatisierung auf verlässlicher Basis arbeiten.</span><span class="en-only">Rebuilding the organization needs the data foundation to match: data model, ownership and quality — so AI and automation work on a reliable base.</span></p>
+            <p class="card__text"><span class="de-only">Wer die Organisation umbaut, braucht das Datenfundament dazu: Datenmodell, Ownership und Qualität, damit KI und Automatisierung auf verlässlicher Basis arbeiten.</span><span class="en-only">Rebuilding the organization needs the data foundation to match: data model, ownership and quality, so AI and automation work on a reliable base.</span></p>
           </div>
           <div class="card">
             <h3 class="card__title"><span class="de-only">Systemarchitektur &amp; Technologieentscheidungen</span><span class="en-only">System architecture &amp; technology decisions</span></h3>
-            <p class="card__text"><span class="de-only">Den MarTech-Stack architektonisch sauber aufstellen und bei Tool- und Plattformentscheidungen sicher wählen — neutral, ohne Agentur- oder Anbieterinteressen.</span><span class="en-only">Getting the MarTech stack architecturally right and choosing tools and platforms with confidence — neutral, with no agency or vendor interests.</span></p>
+            <p class="card__text"><span class="de-only">Den MarTech-Stack architektonisch sauber aufstellen und bei Tool- und Plattformentscheidungen sicher wählen. Neutral, ohne Agentur- oder Anbieterinteressen.</span><span class="en-only">Getting the MarTech stack architecturally right and choosing tools and platforms with confidence. Neutral, with no agency or vendor interests.</span></p>
           </div>
           <div class="card">
             <h3 class="card__title"><span class="de-only">Die KI-Roadmap umsetzen</span><span class="en-only">Executing the AI roadmap</span></h3>
-            <p class="card__text"><span class="de-only">Von der Strategie zur messbaren Umsetzung: Wir priorisieren Quartal für Quartal, räumen Blockaden aus und halten das Tempo — auch wenn das Tagesgeschäft drückt.</span><span class="en-only">From strategy to measurable execution: we prioritize quarter by quarter, clear blockers and keep up the pace — even when daily business bites.</span></p>
+            <p class="card__text"><span class="de-only">Von der Strategie zur messbaren Umsetzung: Wir priorisieren Quartal für Quartal, räumen Blockaden aus und halten das Tempo, auch wenn das Tagesgeschäft drückt.</span><span class="en-only">From strategy to measurable execution: we prioritize quarter by quarter, clear blockers and keep up the pace, even when daily business bites.</span></p>
           </div>
           <div class="card">
             <h3 class="card__title"><span class="de-only">Als Marketing-Leader wachsen</span><span class="en-only">Growing as a marketing leader</span></h3>
@@ -1538,7 +1636,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <div class="step">
             <div class="step__num">01</div>
             <h3 class="step__title"><span class="de-only">Ihre Frage vorab</span><span class="en-only">Your question up front</span></h3>
-            <p class="step__text"><span class="de-only">Sie schicken mir vorab Ihre konkrete Fragestellung und den Kontext — so starten wir ohne Aufwärmphase.</span><span class="en-only">You send me your specific question and context in advance — so we start without a warm-up phase.</span></p>
+            <p class="step__text"><span class="de-only">Sie schicken mir vorab Ihre konkrete Fragestellung und den Kontext. So starten wir ohne Aufwärmphase.</span><span class="en-only">You send me your specific question and context in advance, so we start without a warm-up phase.</span></p>
           </div>
           <div class="step">
             <div class="step__num">02</div>
@@ -1548,7 +1646,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
           <div class="step">
             <div class="step__num">03</div>
             <h3 class="step__title"><span class="de-only">Ein klarer Plan</span><span class="en-only">One clear plan</span></h3>
-            <p class="step__text"><span class="de-only">Sie gehen mit konkreten nächsten Schritten für das kommende Quartal heraus — schriftlich zusammengefasst.</span><span class="en-only">You leave with concrete next steps for the coming quarter — summarized in writing.</span></p>
+            <p class="step__text"><span class="de-only">Sie gehen mit konkreten nächsten Schritten für das kommende Quartal heraus, schriftlich zusammengefasst.</span><span class="en-only">You leave with concrete next steps for the coming quarter, summarized in writing.</span></p>
           </div>
         </div>
       </div>
@@ -1560,8 +1658,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     <section class="subhero subhero--books">
       <div class="wrap">
         <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Bücher</span><span class="en-only">Books</span></div>
-        <h1 class="display subhero__title"><span class="de-only">Die Zukunft des Marketings — zum Nachlesen.</span><span class="en-only">The future of marketing — in writing.</span></h1>
-        <p class="subhero__lead"><span class="de-only">Das Fachbuch zu MarTech, KI und Automatisierung: über 19.000 Downloads der deutschen Ausgabe — und als englische Ausgabe „MarTech, AI and Automation“ bei Springer Gabler.</span><span class="en-only">The book on MarTech, AI and automation: over 19,000 downloads of the German edition — and in English as “MarTech, AI and Automation” with Springer Gabler.</span></p>
+        <h1 class="display subhero__title"><span class="de-only">Die Zukunft des Marketings. Zum Nachlesen.</span><span class="en-only">The future of marketing. In writing.</span></h1>
+        <p class="subhero__lead"><span class="de-only">Das Fachbuch zu MarTech, KI und Automatisierung: über 19.000 Downloads der deutschen Ausgabe, und als englische Ausgabe „MarTech, AI and Automation“ bei Springer Gabler.</span><span class="en-only">The book on MarTech, AI and automation: over 19,000 downloads of the German edition, and in English as “MarTech, AI and Automation” with Springer Gabler.</span></p>
       </div>
     </section>
 
@@ -1569,21 +1667,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="wrap">
         <div class="books-grid">
           <div class="book-panel">
-            <img loading="lazy" src="img/book-martech-ki-de.webp" alt="MarTech, KI und Automatisierung — Buchcover">
+            <img loading="lazy" src="img/book-martech-ki-de.webp" alt="MarTech, KI und Automatisierung, Buchcover">
             <div class="book-panel__body">
               <div class="book-panel__kicker"><span class="de-only">Deutsche Ausgabe</span><span class="en-only">German edition</span></div>
               <h2 class="book-panel__title">MarTech, KI und Automatisierung</h2>
-              <p class="book-panel__text"><span class="de-only">Die Zukunft des Marketings — Marketingtechnologie verstehen, anwenden und skalieren.</span><span class="en-only">The future of marketing — understanding, applying and scaling marketing technology.</span></p>
+              <p class="book-panel__text"><span class="de-only">Die Zukunft des Marketings: Marketingtechnologie verstehen, anwenden und skalieren.</span><span class="en-only">The future of marketing: understanding, applying and scaling marketing technology.</span></p>
               <div class="book-panel__meta">Springer Gabler · 19.000+ Downloads</div>
             </div>
             <a href="https://link.springer.com/book/10.1007/978-3-658-48076-9" target="_blank" rel="noopener" class="btn btn--blue"><span class="de-only">Bei Springer ansehen</span><span class="en-only">View on Springer</span> <span aria-hidden="true">↗</span></a>
           </div>
           <div class="book-panel">
-            <img loading="lazy" src="img/book-martech-ai-en.webp" alt="MarTech, AI and Automation — book cover">
+            <img loading="lazy" src="img/book-martech-ai-en.webp" alt="MarTech, AI and Automation, book cover">
             <div class="book-panel__body">
               <div class="book-panel__kicker"><span class="de-only">Englische Ausgabe</span><span class="en-only">English edition</span></div>
               <h2 class="book-panel__title">MarTech, AI and Automation</h2>
-              <p class="book-panel__text"><span class="de-only">The Future of Marketing — die internationale Ausgabe des Standardwerks.</span><span class="en-only">The Future of Marketing — the international edition.</span></p>
+              <p class="book-panel__text"><span class="de-only">The Future of Marketing: die internationale Ausgabe des Standardwerks.</span><span class="en-only">The Future of Marketing: the international edition.</span></p>
               <div class="book-panel__meta"><span class="de-only">Springer Gabler · 2026</span><span class="en-only">Springer Gabler · 2026</span></div>
             </div>
             <a href="https://link.springer.com/book/9783658511654" target="_blank" rel="noopener" class="btn btn--blue"><span class="de-only">Bei Springer ansehen</span><span class="en-only">View on Springer</span> <span aria-hidden="true">↗</span></a>
@@ -1641,7 +1739,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div>
         <div class="eyebrow contact__eyebrow"><span class="de-only">Kontakt</span><span class="en-only">Contact</span></div>
         <h2 class="display contact__title"><span class="de-only">Prof. Fuchs für Ihre<br>Veranstaltung anfragen.</span><span class="en-only">Book Prof. Fuchs<br>for your event.</span></h2>
-        <p class="contact__lead"><span class="de-only">Erzählen Sie mir kurz von Ihrem Event oder Ihrem Vorhaben — den Rest klären wir persönlich.</span><span class="en-only">Tell me briefly about your event or your plans — we'll sort out the rest personally.</span></p>
+        <p class="contact__lead"><span class="de-only">Erzählen Sie mir kurz von Ihrem Event oder Ihrem Vorhaben. Den Rest klären wir persönlich.</span><span class="en-only">Tell me briefly about your event or your plans. We'll sort out the rest personally.</span></p>
       </div>
       <div class="form-card">
         <div class="form-card__top">
@@ -1670,7 +1768,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
               <span aria-hidden="true" class="opt__arrow">→</span>
             </button>
             <button type="button" class="opt opt--other" data-choose="Other">
-              <span><span class="de-only">Etwas anderes — z. B. Panel oder Moderation</span><span class="en-only">Something else — e.g. a panel or moderation</span></span>
+              <span><span class="de-only">Etwas anderes, z. B. Panel oder Moderation</span><span class="en-only">Something else, e.g. a panel or moderation</span></span>
               <span aria-hidden="true" class="opt__arrow">→</span>
             </button>
           </div>
@@ -1689,7 +1787,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
                 <label class="field field--row"><span class="de-only">Ihr Name</span><span class="en-only">Your name</span><input id="inq-name" type="text" autocomplete="name"></label>
                 <label class="field field--row"><span class="de-only">Ihre E-Mail</span><span class="en-only">Your email</span><input id="inq-email" type="email" autocomplete="email"></label>
               </div>
-              <label class="field" data-field-date><span class="de-only">Datum &amp; Ort — oder ein Zeitkorridor</span><span class="en-only">Date &amp; location — or a time window</span><input id="inq-date" type="text"></label>
+              <label class="field" data-field-date><span class="de-only">Datum &amp; Ort oder ein Zeitkorridor</span><span class="en-only">Date &amp; location or a time window</span><input id="inq-date" type="text"></label>
               <label class="field is-hidden" data-field-goal><span class="de-only">Welches Ziel wollen Sie erreichen?</span><span class="en-only">What goal do you want to achieve?</span><input id="inq-goal" type="text" placeholder="z. B. Marketing Operating System einführen"></label>
               <label class="field"><span class="de-only">Ihre Nachricht</span><span class="en-only">Your message</span><textarea id="inq-msg" rows="3"></textarea></label>
               <button type="submit" class="btn btn--blue form-send"><span class="de-only">Anfrage senden</span><span class="en-only">Send enquiry</span></button>
@@ -1731,7 +1829,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
   <script>
 /* ==========================================================================
-   Future of Marketing — Prof. Dr. Andreas Fuchs
+   Future of Marketing - Prof. Dr. Andreas Fuchs
    Hash routing · DE/EN toggle · two-step enquiry form (mailto)
    ========================================================================== */
 (function () {
@@ -1774,7 +1872,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       showRoute(route);
       window.scrollTo(0, 0);
     } else if (isInitial) {
-      // non-route hash (e.g. #kontakt) or no hash — default to home
+      // non-route hash (e.g. #kontakt) or no hash - default to home
       showRoute('home');
     }
     // plain anchors like #kontakt fall through to the browser's default scroll
@@ -1891,6 +1989,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         '&body=' + encodeURIComponent(lines.join('\n'));
     });
   }
+
+  /* ---- speaker kit: copy bio -------------------------------------------- */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var src = document.getElementById(btn.getAttribute('data-copy'));
+      var out = btn.parentNode.querySelector('[data-copied]');
+      if (!src) return;
+      var span = src.querySelector(isDe() ? '.de-only' : '.en-only');
+      var text = (span || src).textContent.trim();
+      var done = function (ok) {
+        if (out) out.textContent = ok ? (isDe() ? 'Kopiert.' : 'Copied.') : (isDe() ? 'Bitte markieren und kopieren.' : 'Please select and copy.');
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      } else { done(false); }
+    });
+  });
 
   /* ---- init -------------------------------------------------------------- */
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
