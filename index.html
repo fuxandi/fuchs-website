@@ -996,6 +996,7 @@ img { max-width: 100%; }
   background: #fff;
 }
 .field textarea { resize: vertical; }
+.req{display:inline !important;color:#D42A7F;font-weight:700}.form-req{font-size:13px;color:var(--muted);margin:0 0 10px}
 .form-send { width: 100%; padding: 15px 24px; font-size: 16px; justify-content: center; }
 .form-foot {
   margin-top: 16px;
@@ -2238,14 +2239,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
             </div>
             <form data-inq-form>
               <div class="field-row">
-                <label class="field field--row"><span class="de-only">Ihr Name</span><span class="en-only">Your name</span><input id="inq-name" type="text" autocomplete="name" required></label>
-                <label class="field field--row"><span class="de-only">Ihre E-Mail</span><span class="en-only">Your email</span><input id="inq-email" type="email" autocomplete="email" required></label>
+                <label class="field field--row"><span class="de-only"><span>Ihr Name <span class="req" aria-hidden="true">*</span></span></span><span class="en-only"><span>Your name <span class="req" aria-hidden="true">*</span></span></span><input id="inq-name" type="text" autocomplete="name" required></label>
+                <label class="field field--row"><span class="de-only"><span>Ihre E-Mail <span class="req" aria-hidden="true">*</span></span></span><span class="en-only"><span>Your email <span class="req" aria-hidden="true">*</span></span></span><input id="inq-email" type="email" autocomplete="email" required></label>
               </div>
               <label class="field" data-field-date><span class="de-only">Datum &amp; Ort oder ein Zeitkorridor</span><span class="en-only">Date &amp; location or a time window</span><input id="inq-date" type="text"></label>
               <label class="field is-hidden" data-field-goal><span class="de-only">Welches Ziel wollen Sie erreichen?</span><span class="en-only">What goal do you want to achieve?</span><input id="inq-goal" type="text" placeholder="z. B. Marketing Operating System einführen"></label>
               <label class="field"><span class="de-only">Ihre Nachricht</span><span class="en-only">Your message</span><textarea id="inq-msg" rows="3"></textarea></label>
               <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
               <label class="consent"><input type="checkbox" id="inq-consent" required> <span><span class="de-only">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Mehr in der <a href="#/datenschutz">Datenschutzerklärung</a>.</span><span class="en-only">I agree that my details are processed to handle this enquiry. See the <a href="#/datenschutz">privacy policy</a>.</span></span></label>
+              <p class="form-req"><span class="req">*</span> <span class="de-only">Pflichtfeld</span><span class="en-only">Required</span></p>
               <button type="submit" class="btn btn--blue form-send"><span class="de-only">Anfrage senden</span><span class="en-only">Send enquiry</span></button>
             </form>
             <p class="form-status is-hidden" data-form-status role="status" aria-live="polite"></p>
