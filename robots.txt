@@ -31,3 +31,5 @@ Allow: /
 
 User-agent: CCBot
 Allow: /
+
+Sitemap: https://speaking.futureofmarketing.de/sitemap.xml
