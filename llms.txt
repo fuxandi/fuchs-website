@@ -17,7 +17,7 @@
 
 ## Formats
 
-- Keynotes (30 to 90 minutes): "Rewriting the Game. 3 Shifts Reshaping B2B Marketing Communication" (orchestration, every marketer is a builder, only humans create true difference), "Agentic Marketing", "The Future-Proof Marketing Organization"
+- Keynotes (30 to 90 minutes): "Rewriting the Game. 3 Shifts Reshaping B2B Marketing Communication" (orchestration, every marketer is a builder, only humans create true difference), "Agentic Marketing", "The Future-Proof Marketing Organization", "From Zero to Customer Love. Marketing in early-stage startups", "Automate Your Business Fast. Becoming an AI-first company"
 - Workshops and trainings: AI use cases, building agent systems (hands-on), protect/scale/automate task mapping, AI content engine, MarTech stack and orchestration, marketing data strategy, Generative Engine Optimization
 - Coaching: Power Hour (60 minutes, one question, written plan) and ongoing 1:1 coaching for marketing leaders, e.g. developing a Marketing Operating System
 
