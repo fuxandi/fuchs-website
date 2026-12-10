@@ -1807,9 +1807,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   }
   document.querySelectorAll('[data-lang-set]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      setLang(btn.getAttribute('data-lang-set'));
+      var l = btn.getAttribute('data-lang-set');
+      setLang(l);
+      try { localStorage.setItem('lang', l); } catch (e) {}
     });
   });
+  // Sprache: ?lang=en in der Adresse, sonst zuletzt gewählte Sprache
+  (function () {
+    var m = location.search.match(/[?&]lang=(de|en)/), l = m ? m[1] : null;
+    try { if (l) localStorage.setItem('lang', l); else l = localStorage.getItem('lang'); } catch (e) {}
+    if (l === 'en' || l === 'de') setLang(l);
+  })();
 
   function isDe() { return body.getAttribute('data-lang') !== 'en'; }
 
