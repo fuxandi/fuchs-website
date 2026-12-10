@@ -1,0 +1,19 @@
+name: Unterseiten bauen
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'scripts/build_pages.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_pages.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add keynotes workshops coaching buecher impressum datenschutz sitemap.xml
+          git diff --cached --quiet || (git commit -m "Unterseiten aus index.html neu gebaut" && git push)
