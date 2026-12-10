@@ -1,7 +1,8 @@
-"""Erzeugt echte Unterseiten (/keynotes/, /workshops/ ...) aus index.html.
+"""Erzeugt die Startseite und echte Unterseiten (/keynotes/, /workshops/ ...) aus site.html.
 
-Nach jeder Änderung an index.html ausführen: python3 scripts/build_pages.py
+Inhalte NUR in site.html bearbeiten, dann: python3 scripts/build_pages.py
 (läuft auch automatisch per GitHub Action bei jedem Push auf main).
+Jede erzeugte Seite enthält nur ihren eigenen Bereich (kein doppelter Inhalt für Google).
 """
 import re, pathlib
 
@@ -20,7 +21,29 @@ PAGES = {
     'datenschutz': ('Datenschutzerklärung | Prof. Dr. Andreas Fuchs', 'Datenschutzerklärung von speaking.futureofmarketing.de.'),
 }
 
-src = (ROOT / 'index.html').read_text(encoding='utf-8')
+src = (ROOT / 'site.html').read_text(encoding='utf-8')
+ROUTES = ['home'] + list(PAGES)
+
+
+def keep_only(html, keep):
+    for r in ROUTES:
+        if r == keep:
+            continue
+        start = html.find(f'<div data-route="{r}"')
+        if start < 0:
+            continue
+        depth, i = 0, start
+        tag = re.compile(r'<div\b|</div>')
+        for m in tag.finditer(html, start):
+            depth += 1 if m.group(0) == '<div' else -1
+            if depth == 0:
+                i = m.end()
+                break
+        html = html[:start] + html[i:].lstrip('\n')
+    return html
+
+
+(ROOT / 'index.html').write_text(keep_only(src, 'home'), encoding='utf-8')
 for route, (title, desc) in PAGES.items():
     url = f'{BASE}/{route}/'
     s = src
@@ -34,6 +57,7 @@ for route, (title, desc) in PAGES.items():
     s = s.replace(f'<div data-route="{route}">', f'<div data-route="{route}" class="is-active">', 1)
     if route in ('impressum', 'datenschutz'):
         s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, follow">', s, count=1)
+    s = keep_only(s, route)
     out = ROOT / route / 'index.html'
     out.parent.mkdir(exist_ok=True)
     out.write_text(s, encoding='utf-8')
