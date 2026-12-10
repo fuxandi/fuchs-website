@@ -1960,7 +1960,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       v.parentNode.insertBefore(still, v); v.style.visibility = 'hidden';
     };
     var hideStill = function () { if (still) { still.remove(); still = null; } v.style.visibility = ''; };
-    if (mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); showStill(); return; }
     var tryPlay = function () { var p = v.play(); if (p && p.then) p.then(hideStill, showStill); };
     tryPlay();
     var kick = function () { tryPlay(); document.removeEventListener('touchstart', kick); document.removeEventListener('scroll', kick); };
