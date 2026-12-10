@@ -1578,7 +1578,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         <a href="/keynotes/" class="nav-link">Keynotes</a>
         <a href="/workshops/" class="nav-link">Workshops</a>
         <a href="/coaching/" class="nav-link">Coaching</a>
-        <a href="/#/ueber" class="nav-link"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+        <a href="/ueber-mich/" class="nav-link"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
         <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener" class="nav-link">Newsletter</a>
         <div class="lang-toggle">
           <button type="button" class="lang-de" data-lang-set="de">DE</button>
@@ -1596,7 +1596,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <a href="/keynotes/">Keynotes</a>
       <a href="/workshops/">Workshops</a>
       <a href="/coaching/">Coaching</a>
-      <a href="/#/ueber"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+      <a href="/ueber-mich/"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
       <a href="/buecher/"><span class="de-only">Bücher</span><span class="en-only">Books</span></a>
       <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener">Newsletter</a>
       <a href="#kontakt" class="mobile-menu__cta"><span class="de-only">Anfragen</span><span class="en-only">Book now</span></a>
@@ -1604,6 +1604,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   </header>
 
   <!-- ================== HOME ================== -->
+    <!-- ================== UEBER MICH ================== -->
     <!-- ================== KEYNOTES ================== -->
     <!-- ================== WORKSHOPS ================== -->
     <!-- ================== COACHING ================== -->
@@ -1715,7 +1716,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         <a href="/keynotes/">Keynotes</a>
         <a href="/workshops/">Workshops</a>
         <a href="/coaching/">Coaching</a>
-        <a href="/#/ueber"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+        <a href="/ueber-mich/"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
         <a href="/buecher/"><span class="de-only">Bücher</span><span class="en-only">Books</span></a>
         <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener">Newsletter</a>
         <a href="https://www.linkedin.com/in/prof-andreas-fuchs/" target="_blank" rel="noopener">LinkedIn</a>
@@ -1739,7 +1740,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   // Web3Forms-Zugangsschlüssel (kostenlos auf web3forms.com mit der Ziel-Adresse anlegen).
   // Solange er leer ist, öffnet das Formular das E-Mail-Programm (mailto).
   var WEB3FORMS_KEY = 'f30f8841-0d56-4504-8032-b1dc2b5a6532';
-  var ROUTES = ['home', 'keynotes', 'workshops', 'coaching', 'buecher', 'impressum', 'datenschutz'];
+  var ROUTES = ['home', 'ueber-mich', 'keynotes', 'workshops', 'coaching', 'buecher', 'impressum', 'datenschutz'];
   var body = document.body;
 
   /* ---- routing ----------------------------------------------------------- */
@@ -1778,7 +1779,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     if (h.indexOf('#/') === 0) {
       var r0 = h.slice(2);
       if (r0 === 'sparring') r0 = 'coaching';
-      if (r0 && r0 !== 'home' && r0 !== 'ueber' && ROUTES.indexOf(r0) > -1) { location.replace(PREFIX + '/' + r0 + '/'); return; }
+      if (r0 === 'ueber') r0 = 'ueber-mich';
+      if (r0 && r0 !== 'home' && ROUTES.indexOf(r0) > -1) { location.replace(PREFIX + '/' + r0 + '/'); return; }
     }
     if (pathRoute() !== 'home') { showRoute(pathRoute()); return; }
     if (h.indexOf('#/') === 0) {
