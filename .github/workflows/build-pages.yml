@@ -15,5 +15,5 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html en keynotes workshops coaching buecher impressum datenschutz sitemap.xml
+          git add index.html en ueber-mich keynotes workshops coaching buecher impressum datenschutz sitemap.xml
           git diff --cached --quiet || (git commit -m "Unterseiten aus index.html neu gebaut" && git push)

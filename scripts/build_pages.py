@@ -9,6 +9,8 @@ import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = 'https://speaking.futureofmarketing.de'
 PAGES = {
+    'ueber-mich': ('Über mich: Prof. Dr. Andreas Fuchs | Keynote Speaker, Professor und Autor',
+                   'Prof. Dr. Andreas Fuchs: Professor für Marketing und Digitales Business an der THWS, Unternehmer und Autor. Vita, Bücher und Speaker-Kit mit Bio und Pressefotos.'),
     'keynotes': ('Keynotes zu KI, MarTech und der Zukunft des Marketings | Prof. Dr. Andreas Fuchs',
                  'Keynotes von Prof. Dr. Andreas Fuchs: Rewriting the Game, Agentic Marketing, die Future-Proof-Marketing-Organisation und mehr. 30 bis 90 Minuten, auf Deutsch oder Englisch.'),
     'workshops': ('Workshops zu KI im Marketing, MarTech und Automatisierung | Prof. Dr. Andreas Fuchs',
@@ -22,6 +24,8 @@ PAGES = {
 }
 
 PAGES_EN = {
+    'ueber-mich': ('About Prof. Dr. Andreas Fuchs | Keynote Speaker, Professor and Author',
+                   'Prof. Dr. Andreas Fuchs: Professor of Marketing and Digital Business at THWS, entrepreneur and author. Bio, books and speaker kit with press photos.'),
     'home': ('Prof. Dr. Andreas Fuchs | Keynote Speaker on AI and the Future of Marketing',
              'Prof. Dr. Andreas Fuchs: keynote speaker, entrepreneur and author. Clear orientation on AI, MarTech, automation and changing customer behavior: keynotes, workshops and coaching.'),
     'keynotes': ('Keynotes on AI, MarTech and the Future of Marketing | Prof. Dr. Andreas Fuchs',
@@ -35,7 +39,7 @@ PAGES_EN = {
     'impressum': ('Legal notice | Prof. Dr. Andreas Fuchs', 'Legal notice of speaking.futureofmarketing.de.'),
     'datenschutz': ('Privacy policy | Prof. Dr. Andreas Fuchs', 'Privacy policy of speaking.futureofmarketing.de.'),
 }
-INDEXED = ('home', 'keynotes', 'workshops', 'coaching', 'buecher')
+INDEXED = ('home', 'ueber-mich', 'keynotes', 'workshops', 'coaching', 'buecher')
 
 src = (ROOT / 'site.html').read_text(encoding='utf-8')
 ROUTES = ['home'] + list(PAGES)
@@ -85,7 +89,7 @@ def to_en(html, route):
     html = html.replace('<meta property="og:locale" content="de_DE">\n<meta property="og:locale:alternate" content="en_US">',
                         '<meta property="og:locale" content="en_US">\n<meta property="og:locale:alternate" content="de_DE">', 1)
     html = re.sub(r'href="/(#[^"]*)?"', lambda m: f'href="/en/{m.group(1) or ""}"', html)
-    html = re.sub(r'href="/(keynotes|workshops|coaching|buecher|impressum|datenschutz)/"', r'href="/en/\1/"', html)
+    html = re.sub(r'href="/(ueber-mich|keynotes|workshops|coaching|buecher|impressum|datenschutz)/"', r'href="/en/\1/"', html)
     return html
 
 
