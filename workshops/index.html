@@ -1,0 +1,2573 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://speaking.futureofmarketing.de/workshops/">
+<meta name="google-site-verification" content="5I2r203e3TZ-1wTHiQXOxt1abjKUnzDALdEObtVk-fM">
+<meta property="og:url" content="https://speaking.futureofmarketing.de/workshops/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshops zu KI im Marketing, MarTech und Automatisierung | Prof. Dr. Andreas Fuchs</title>
+<meta name="description" content="Praxis-Workshops für Marketing-Teams: KI-Use-Cases, MarTech-Stack, Datenstrategie, Agentensysteme und Generative Engine Optimization. Mit Prof. Dr. Andreas Fuchs.">
+<meta property="og:title" content="Workshops zu KI im Marketing, MarTech und Automatisierung | Prof. Dr. Andreas Fuchs">
+<meta property="og:description" content="Praxis-Workshops für Marketing-Teams: KI-Use-Cases, MarTech-Stack, Datenstrategie, Agentensysteme und Generative Engine Optimization. Mit Prof. Dr. Andreas Fuchs.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://speaking.futureofmarketing.de/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Prof. Dr. Andreas Fuchs">
+<link rel="me" href="https://www.linkedin.com/in/prof-andreas-fuchs/">
+<link rel="me" href="https://www.futureofmarketing.de">
+<meta name="theme-color" content="#1D4E9C">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* ---- Schriften lokal gehostet (kein Google-Fonts-Abruf, DSGVO) ---------- */
+/* Libre Franklin · latin-ext */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(/fonts/libre-franklin-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Libre Franklin · latin */
+@font-face {
+  font-family: 'Libre Franklin';
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(/fonts/libre-franklin-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Roboto · latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/roboto-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Roboto · latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/fonts/roboto-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ==========================================================================
+   Future of Marketing - Prof. Dr. Andreas Fuchs
+   Brand: FoM blue-flood · Libre Franklin (display) · Roboto (body)
+   ========================================================================== */
+
+:root {
+  --blue: #1D4E9C;        /* primary */
+  --blue-deep: #153C7A;   /* hover / deep */
+  --ink-blue: #0F2E5E;    /* dark sections, footer */
+  --cyan: #7BC4E8;        /* accent, used sparingly */
+  --paper: #F6F7F9;       /* light grey sections */
+  --ink: #111827;         /* body text */
+  --muted: #4B5563;       /* muted text */
+  --subtle: #A8AEB8;      /* subtle text */
+  --hairline: #E5E7EC;
+  --hairline-strong: #D6DBE3;
+  /* on-blue text tones */
+  --on-blue-1: #E3ECF8;
+  --on-blue-2: #B8C8E2;
+  --on-blue-3: #BCD4F1;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body {
+  font-family: 'Roboto', sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+::selection { background: var(--blue); color: #fff; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; }
+
+/* ---- bilingual toggle ---------------------------------------------------- */
+.de-only { display: contents; }
+.en-only { display: none; }
+[data-lang="en"] .de-only { display: none !important; }
+[data-lang="en"] .en-only { display: contents !important; }
+[data-lang="de"] .lang-de { background: var(--blue) !important; color: #fff !important; }
+[data-lang="en"] .lang-en { background: var(--blue) !important; color: #fff !important; }
+
+/* ---- routing ------------------------------------------------------------- */
+[data-route] { display: none; }
+[data-route].is-active { display: block; }
+
+/* ---- shared layout ------------------------------------------------------- */
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.display {
+  font-family: 'Libre Franklin', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.eyebrow--on-blue { color: var(--on-blue-3); }
+.eyebrow-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow-line::before {
+  content: "";
+  width: 26px;
+  height: 2px;
+  background: var(--cyan);
+  display: inline-block;
+}
+
+/* ==========================================================================
+   Header / navigation
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: saturate(140%) blur(8px);
+  border-bottom: 1px solid var(--hairline);
+}
+.site-header .wrap {
+  padding-top: 14px;
+  padding-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand { display: flex; flex-direction: column; gap: 2px; }
+.brand__name {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: 17px;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--blue);
+  line-height: 1;
+}
+.brand__sub {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--subtle);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 14px 22px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.nav-link {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color .15s ease;
+}
+.nav-link:hover { color: var(--blue); }
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 9999px;
+  overflow: hidden;
+  flex: none;
+  white-space: nowrap;
+}
+.lang-toggle button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  font-family: 'Roboto', sans-serif;
+}
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 22px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 10px;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.nav-cta:hover {
+  background: var(--blue-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -10px rgba(15,46,94,.4);
+}
+
+/* ==========================================================================
+   Buttons (shared)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  font-family: 'Roboto', sans-serif;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.btn--blue {
+  background: var(--blue);
+  color: #fff;
+}
+.btn--blue:hover {
+  background: var(--blue-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -10px rgba(15,46,94,.4);
+}
+.btn--white {
+  background: #fff;
+  color: var(--blue);
+}
+.btn--white:hover {
+  background: #E7EEF8;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -10px rgba(15,46,94,.4);
+}
+.btn--lg { padding: 15px 28px; font-size: 16px; }
+.btn--md { padding: 14px 24px; font-size: 15.5px; justify-content: center; }
+
+/* ==========================================================================
+   HOME · Hero
+   ========================================================================== */
+.hero {
+  position: relative;
+  background: var(--ink-blue);
+  color: #fff;
+  overflow: hidden;
+}
+.hero__photo {
+  position: absolute;
+  left: 16%;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+.hero__edge {
+  position: absolute;
+  left: 16%;
+  top: 0;
+  bottom: 0;
+  width: 12%;
+  background: linear-gradient(to right, var(--ink-blue), rgba(15,46,94,0));
+}
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(15,46,94,.95) 0%, rgba(15,46,94,.82) 40%, rgba(15,46,94,.3) 62%, rgba(15,46,94,.05) 80%);
+}
+.hero .wrap {
+  position: relative;
+  padding-top: 96px;
+  padding-bottom: 88px;
+}
+.hero__inner { max-width: 640px; }
+.hero__title {
+  font-weight: 900;
+  line-height: 0.95;
+  font-size: clamp(42px, 7.5vw, 72px);
+  margin: 0 0 24px;
+}
+.hero__title .anim { display: block; }
+.hero__title .accent { color: var(--cyan); }
+.hero__lead {
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--on-blue-1);
+  max-width: 540px;
+  margin: 0 0 40px;
+  animation: fomFade .55s ease both 1s;
+}
+.hero__tiles {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 560px;
+}
+.hero-tile {
+  min-height: 81px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 19px 26px;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 14px;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.hero-tile:hover {
+  background: #E7EEF8;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px -12px rgba(0,0,0,.45);
+}
+.hero-tile__title {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  color: var(--ink-blue);
+}
+.hero-tile__text { font-size: 14.5px; color: var(--muted); }
+.hero-tile__body { display: flex; flex-direction: column; gap: 3px; }
+.hero-tile__arrow { font-size: 20px; color: var(--blue); flex: none; }
+.hero-tile--dark {
+  padding: 18px 26px;
+  background: var(--ink-blue);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.18);
+}
+.hero-tile--dark:hover { background: var(--blue-deep); }
+.hero-tile--dark .hero-tile__title { color: #fff; }
+.hero-tile--dark .hero-tile__text { color: var(--on-blue-2); }
+.hero-tile--dark .hero-tile__arrow { color: var(--cyan); }
+.hero__badge {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  background: rgba(15,46,94,.78);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,.22);
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 14px;
+}
+.hero__badge-name {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 800;
+  font-size: 17px;
+}
+.hero__badge-sub { font-size: 13px; color: #C9D7EC; margin-top: 2px; }
+
+/* staggered hero animations */
+.anim { animation: fomFade .55s ease both; }
+.d1 { animation-delay: .1s; }
+.d2 { animation-delay: .35s; }
+.d3 { animation-delay: .6s; }
+.d4 { animation-delay: 1.35s; }
+.d5 { animation-delay: 1.55s; }
+.d6 { animation-delay: 1.75s; }
+.d7 { animation-delay: 1.95s; }
+
+/* ==========================================================================
+   HOME · Stats
+   ========================================================================== */
+.stats {
+  background: var(--ink-blue);
+  color: #fff;
+}
+.stats .wrap {
+  padding-top: 36px;
+  padding-bottom: 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+.stat {
+  text-align: center;
+  color: inherit;
+  display: block;
+}
+.stat + .stat { border-left: 1px solid rgba(255,255,255,.16); }
+.stat--link { transition: opacity .15s ease; }
+.stat--link:hover { opacity: .85; }
+.stat__num {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: clamp(26px, 4vw, 34px);
+  line-height: 1;
+}
+.stat__label { font-size: 14px; color: var(--on-blue-2); margin-top: 8px; }
+.stat__label .arr { opacity: .7; }
+
+/* ==========================================================================
+   HOME · References marquee
+   ========================================================================== */
+.refs { background: #fff; }
+.refs .wrap { padding-top: 96px; padding-bottom: 96px; }
+.refs__head { text-align: center; margin-bottom: 44px; }
+.refs__eyebrow { margin-bottom: 14px; }
+.refs__title {
+  font-weight: 800;
+  line-height: 1.0;
+  font-size: clamp(28px, 4.2vw, 40px);
+  margin: 0 auto;
+  color: var(--ink);
+  max-width: 720px;
+}
+.marquee { position: relative; overflow: hidden; padding: 26px 0; }
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: fomMarquee 38s linear infinite;
+}
+.marquee__group {
+  display: flex;
+  align-items: center;
+  gap: 96px;
+  padding-right: 96px;
+}
+.marquee__group img { width: auto; }
+.marquee__fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  pointer-events: none;
+}
+.marquee__fade--l { left: 0; background: linear-gradient(to right, #fff, rgba(255,255,255,0)); }
+.marquee__fade--r { right: 0; background: linear-gradient(to left, #fff, rgba(255,255,255,0)); }
+.refs__note {
+  text-align: center;
+  font-size: 14.5px;
+  color: var(--subtle);
+  margin: 26px 0 0;
+}
+/* per-logo optical sizing */
+.lg-omr   { height: 44px; }
+.lg-b2b   { height: 62px; }
+.lg-crm   { height: 60px; border-radius: 6px; }
+.lg-lead  { height: 54px; }
+.lg-bosch { height: 44px; }
+.lg-porsche { height: 68px; }
+.lg-richmond { height: 48px; }
+.lg-rewe  { height: 36px; }
+
+/* ==========================================================================
+   HOME · About
+   ========================================================================== */
+.about {
+  position: relative;
+  background: var(--ink-blue);
+  color: #fff;
+  overflow: hidden;
+  scroll-margin-top: 70px;
+}
+.about__photo {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 46%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 15%;
+}
+.about__photo-scrim {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 46%;
+  background: linear-gradient(to right, var(--ink-blue) 0%, rgba(15,46,94,.55) 35%, rgba(15,46,94,.08) 70%, rgba(15,46,94,.30) 100%);
+}
+.about .wrap { position: relative; padding-top: 100px; padding-bottom: 100px; }
+.about__inner { max-width: 600px; }
+.about__eyebrow { margin-bottom: 18px; color: var(--on-blue-3); }
+.about__title {
+  font-weight: 800;
+  line-height: 1.0;
+  font-size: clamp(30px, 4.4vw, 42px);
+  margin: 0 0 26px;
+  color: #fff;
+}
+.about__p { font-size: 18px; line-height: 1.6; color: var(--on-blue-1); margin: 0 0 20px; }
+.about__p strong { color: #fff; }
+.about__p:last-of-type { margin-bottom: 32px; }
+.about__link { color: var(--cyan); font-weight: 600; font-style: italic; }
+.about__link:hover { color: #A9D8F2; }
+.book-card {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  color: var(--ink);
+  transition: border-color .15s ease;
+}
+.book-card + .book-card { margin-top: 14px; }
+.book-card:hover { border-color: var(--blue); }
+.book-card img {
+  height: 96px;
+  width: auto;
+  border-radius: 4px;
+  border: 1px solid var(--hairline);
+}
+.book-card__kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 6px;
+}
+.book-card__title { font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--ink); }
+.book-card__title .arr { color: var(--blue); font-weight: 600; }
+.book-card__meta { font-size: 14px; color: var(--muted); margin-top: 4px; }
+
+/* ==========================================================================
+   Sub-page heroes (Keynotes / Workshops / Coaching / Books)
+   ========================================================================== */
+.subhero {
+  position: relative;
+  background: var(--ink-blue);
+  color: #fff;
+  overflow: hidden;
+}
+.subhero__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.subhero__scrim { position: absolute; inset: 0; }
+.subhero .wrap { position: relative; padding-top: 96px; padding-bottom: 96px; }
+.subhero__eyebrow { margin-bottom: 24px; color: var(--on-blue-3); }
+.subhero__title {
+  font-weight: 900;
+  line-height: 0.95;
+  font-size: clamp(38px, 6.5vw, 64px);
+  margin: 0 0 22px;
+  max-width: 900px;
+}
+.subhero__lead {
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--on-blue-1);
+  max-width: 640px;
+  margin: 0 0 34px;
+}
+/* keynotes */
+.subhero--keynotes .subhero__photo { object-position: 50% 30%; }
+.subhero--keynotes .subhero__scrim {
+  background: linear-gradient(to right, rgba(15,46,94,.95) 0%, rgba(15,46,94,.88) 40%, rgba(15,46,94,.55) 70%, rgba(15,46,94,.3) 100%);
+}
+/* workshops */
+.subhero--workshops .subhero__photo { object-position: 50% 45%; }
+.subhero--workshops .subhero__scrim {
+  background: linear-gradient(to right, rgba(15,46,94,.96) 0%, rgba(15,46,94,.88) 42%, rgba(15,46,94,.55) 70%, rgba(15,46,94,.32) 100%);
+}
+.subhero--workshops .subhero .wrap { padding-top: 88px; padding-bottom: 88px; }
+/* coaching (blue flood with portrait) */
+.subhero--coaching { background: var(--blue); }
+.subhero--coaching .subhero__photo {
+  inset: auto 0 0 auto;
+  right: 0; top: 0; bottom: 0;
+  width: 42%;
+  height: 100%;
+  object-position: 50% 18%;
+}
+.subhero--coaching .subhero__scrim {
+  right: 0; top: 0; bottom: 0; left: auto;
+  width: 42%;
+  background: linear-gradient(to right, var(--blue) 0%, rgba(29,78,156,.5) 35%, rgba(29,78,156,.06) 70%, rgba(29,78,156,.25) 100%);
+}
+.subhero--coaching .subhero__title { max-width: 900px; }
+.subhero--coaching .wrap { padding-top: 88px; padding-bottom: 88px; }
+/* books (flat blue) */
+.subhero--books { background: var(--blue); }
+.subhero--books .wrap { padding-top: 88px; padding-bottom: 88px; }
+.subhero--books .subhero__lead { margin-bottom: 0; }
+
+/* ==========================================================================
+   Keynotes · topics
+   ========================================================================== */
+.section { background: #fff; }
+.section--paper { background: var(--paper); }
+.section .wrap { padding-top: 96px; padding-bottom: 96px; }
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 52px;
+  flex-wrap: wrap;
+}
+.section-head__main { max-width: 660px; }
+.section-head__eyebrow { margin-bottom: 16px; }
+.section-title {
+  font-weight: 800;
+  line-height: 0.98;
+  font-size: clamp(30px, 4.6vw, 46px);
+  margin: 0;
+  color: var(--ink);
+}
+.section-head__aside {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 340px;
+  margin: 0 0 6px;
+}
+.topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 0 64px;
+}
+.topic {
+  border-top: 1px solid var(--hairline-strong);
+  padding: 26px 0;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 18px;
+}
+.topic__num {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  color: var(--blue);
+}
+.topic__title { font-size: 21px; font-weight: 700; line-height: 1.25; margin: 0 0 8px; color: var(--ink); }
+.topic__text { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin: 0; }
+.note { font-size: 15px; color: var(--subtle); }
+.note--topics { margin: 36px 0 0; }
+
+/* ==========================================================================
+   Workshops · content
+   ========================================================================== */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.split__photo {
+  width: 100%;
+  height: 420px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+.block-title {
+  font-weight: 800;
+  line-height: 1.0;
+  font-size: clamp(28px, 4.2vw, 40px);
+  margin: 0 0 22px;
+  color: var(--ink);
+}
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-blue);
+}
+
+/* trainings / coaching card grids */
+.lead-block { max-width: 680px; margin-bottom: 44px; }
+.lead-block__eyebrow { margin-bottom: 14px; }
+.lead-block__title {
+  font-weight: 800;
+  line-height: 1.0;
+  font-size: clamp(28px, 4.2vw, 40px);
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+.lead-block__text { font-size: 18px; line-height: 1.55; color: var(--muted); margin: 0; }
+.card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card {
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  padding: 30px;
+}
+.card__title { font-size: 19px; font-weight: 700; margin: 0 0 10px; color: var(--ink); }
+.card__text { font-size: 15px; line-height: 1.55; color: var(--muted); margin: 0; }
+
+/* ==========================================================================
+   Coaching
+   ========================================================================== */
+.offer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 980px;
+}
+.offer {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  padding: 32px;
+}
+.offer--light { background: #fff; color: var(--ink); }
+.offer--ghost { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.25); }
+.offer__kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.offer--light .offer__kicker { color: var(--blue); }
+.offer--ghost .offer__kicker { color: var(--cyan); }
+.offer__title {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 800;
+  font-size: 23px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+.offer--light .offer__title { color: var(--ink-blue); }
+.offer--ghost .offer__title { color: #fff; }
+.offer__text { font-size: 15.5px; line-height: 1.55; margin: 0 0 22px; flex: 1; }
+.offer--light .offer__text { color: var(--muted); }
+.offer--ghost .offer__text { color: var(--on-blue-1); }
+.offer .btn { width: auto; }
+
+.flagship {
+  background: var(--ink-blue);
+  border-radius: 16px;
+  padding: 34px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+.flagship__kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 12px;
+}
+.flagship__title {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+.flagship__text { font-size: 15.5px; line-height: 1.6; color: var(--on-blue-1); margin: 0; max-width: 820px; }
+
+/* Power Hour steps */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+.step { border-top: 2px solid var(--blue); padding: 26px 0 0; }
+.step__num {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  color: var(--blue);
+  margin-bottom: 12px;
+}
+.step__title { font-size: 20px; font-weight: 700; margin: 0 0 10px; color: var(--ink); }
+.step__text { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin: 0; }
+.section-title--mb { margin-bottom: 48px; }
+
+/* ==========================================================================
+   Books page
+   ========================================================================== */
+.books-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+.book-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 40px;
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  border-radius: 18px;
+}
+.book-panel img {
+  height: 280px;
+  width: auto;
+  align-self: flex-start;
+  border-radius: 8px;
+  box-shadow: 0 18px 40px -14px rgba(15,46,94,.3);
+}
+.book-panel__body { flex: 1; }
+.book-panel__kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+.book-panel__title {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.15;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+.book-panel__text { font-size: 16px; line-height: 1.55; color: var(--muted); margin: 0 0 14px; }
+.book-panel__meta { font-size: 14px; font-weight: 600; color: var(--blue); }
+.book-panel .btn { align-self: flex-start; padding: 14px 26px; font-size: 15px; }
+
+/* ==========================================================================
+   Contact
+   ========================================================================== */
+.contact {
+  background: var(--blue);
+  color: #fff;
+  scroll-margin-top: 70px;
+  border-top: 1px solid rgba(255,255,255,.14);
+}
+.contact .wrap {
+  padding-top: 96px;
+  padding-bottom: 96px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 56px;
+  align-items: center;
+}
+.contact__eyebrow { margin-bottom: 18px; color: var(--on-blue-3); }
+.contact__title {
+  font-weight: 900;
+  line-height: 0.98;
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 0 0 22px;
+}
+.contact__lead { font-size: 19px; line-height: 1.55; color: var(--on-blue-1); max-width: 480px; margin: 0; }
+.form-card { background: #fff; border-radius: 18px; padding: 34px; color: var(--ink); }
+.form-card__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.form-card__kicker {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.form-card__step { font-size: 12.5px; font-weight: 600; color: var(--subtle); }
+.form-card__q {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  color: var(--ink-blue);
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+.opt-list { display: flex; flex-direction: column; gap: 10px; }
+.opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  padding: 16px 18px;
+  background: var(--paper);
+  border: 1.5px solid var(--hairline);
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.opt:hover {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -10px rgba(15,46,94,.25);
+}
+.opt__body { display: flex; flex-direction: column; gap: 2px; }
+.opt__title { font-weight: 700; font-size: 16px; color: var(--ink-blue); }
+.opt__text { font-size: 13.5px; color: var(--muted); }
+.opt__arrow { color: var(--blue); font-size: 18px; flex: none; }
+.opt--other {
+  padding: 13px 18px;
+  background: #fff;
+  border: 1.5px dashed var(--hairline-strong);
+}
+.opt--other:hover { border-color: var(--blue); transform: none; box-shadow: none; }
+.opt--other span:first-child { font-weight: 600; font-size: 14.5px; color: var(--muted); }
+
+.form-step2__q {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  color: var(--ink-blue);
+  margin-bottom: 6px;
+  line-height: 1.1;
+}
+.form-chip-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.form-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  background: #E7EEF8;
+  border-radius: 9999px;
+  font-weight: 700;
+  color: var(--blue);
+}
+.link-change {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: underline;
+  font-family: 'Roboto', sans-serif;
+}
+.link-change:hover { color: var(--blue); }
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.field--row { margin-bottom: 0; }
+.field input, .field textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: 'Roboto', sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+.field textarea { resize: vertical; }
+.req{display:inline !important;color:#D42A7F;font-weight:700}.form-req{font-size:13px;color:var(--muted);margin:0 0 10px}
+.form-send { width: 100%; padding: 15px 24px; font-size: 16px; justify-content: center; }
+.form-foot {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hairline);
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form-foot a { color: var(--blue); font-weight: 600; }
+.is-hidden { display: none !important; }
+
+
+
+
+
+/* ---- Hero-Video --------------------------------------------------------- */
+.hero__video { object-fit: cover; }
+
+/* ---- Newsletter --------------------------------------------------------- */
+.nl { background: #fff; }
+.nl .wrap { padding-top: 96px; padding-bottom: 32px; }
+.nl__box { background: var(--blue); color: #fff; border-radius: 20px; padding: clamp(28px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px; align-items: start; }
+.nl__title { font-weight: 900; font-size: clamp(30px, 4.2vw, 44px); line-height: 1; margin: 16px 0 18px; }
+.nl__text { font-size: 17px; line-height: 1.6; color: var(--on-blue-1); margin: 0 0 26px; }
+.nl__trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 0; margin: 22px 0 0; font-size: 14px; color: var(--on-blue-2); }
+.nl__trust li::before { content: "✓"; color: var(--cyan); font-weight: 700; margin-right: 6px; }
+.nl__label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--on-blue-3); margin-bottom: 12px; }
+.posts { display: flex; flex-direction: column; gap: 12px; }
+.post { display: flex; flex-direction: column; gap: 4px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 14px; padding: 18px 20px; color: #fff; transition: background .15s ease, transform .15s ease; }
+.post:hover { background: rgba(255,255,255,.14); transform: translateY(-2px); }
+.post__date { font-size: 13px; color: var(--on-blue-2); }
+.post__title { font-weight: 700; font-size: 17px; line-height: 1.3; }
+.post__sub { font-size: 14.5px; line-height: 1.45; color: var(--on-blue-1); }
+.post__more { font-size: 13.5px; font-weight: 700; color: var(--cyan); margin-top: 4px; }
+
+/* ---- FAQ ---------------------------------------------------------------- */
+.faq-sec .wrap { padding-top: 64px; }
+.faq { max-width: 860px; border-top: 1px solid var(--hairline-strong); }
+.faq__item { border-bottom: 1px solid var(--hairline-strong); }
+.faq__item summary { cursor: pointer; list-style: none; padding: 22px 40px 22px 0; font-size: 18px; font-weight: 700; color: var(--ink); position: relative; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; position: absolute; right: 6px; top: 16px; font-size: 26px; font-weight: 400; color: var(--blue); transition: transform .2s ease; }
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item p { margin: 0 0 22px; font-size: 16px; line-height: 1.65; color: var(--muted); max-width: 720px; }
+
+/* ---- Formular: Einwilligung, Status ------------------------------------- */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.5; color: var(--muted); margin: 4px 0 14px; }
+.consent input { width: 18px; height: 18px; margin-top: 1px; flex: none; accent-color: var(--blue); }
+.consent a { color: var(--blue); font-weight: 600; }
+.form-status { font-size: 14px; border-radius: 10px; padding: 12px 14px; margin-top: 12px; line-height: 1.5; background: #E7EEF8; color: var(--ink); }
+.form-status a { color: var(--blue); font-weight: 700; }
+.form-status--ok { background: #E3F4EA; color: #14532D; }
+.form-status--err { background: #FDECEC; color: #7F1D1D; }
+.form-send:disabled { opacity: .6; cursor: wait; }
+/* ---- Live-Galerie ------------------------------------------------------- */
+.live { background: var(--ink-blue); color: #fff; }
+.live .wrap { padding-top: 72px; padding-bottom: 72px; }
+.live__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.live__cap { margin: 0; font-size: 14px; color: var(--on-blue-2); }
+.live__grid { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 12px; }
+.live__grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; display: block; }
+.live__a { grid-row: 1 / 3; }
+.live__b { grid-column: 2 / 4; }
+/* ---- Signature-Keynotes ------------------------------------------------- */
+.sig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.sig { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 10px 30px -22px rgba(15,46,94,.35); }
+.sig:first-child { background: var(--ink-blue); border-color: var(--ink-blue); color: #fff; }
+.sig__kicker { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: 12px; }
+.sig:first-child .sig__kicker { color: var(--cyan); }
+.sig__title { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 23px; line-height: 1.15; margin: 0 0 12px; color: var(--ink); }
+.sig:first-child .sig__title { color: #fff; }
+.sig__text { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin: 0 0 20px; }
+.sig:first-child .sig__text, .sig:first-child .sig__list, .sig:first-child .sig__for { color: var(--on-blue-1); }
+.sig__label { font-size: 13px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.sig:first-child .sig__label { color: #fff; }
+.sig__list { margin: 0 0 20px; padding-left: 18px; font-size: 15px; line-height: 1.5; color: var(--muted); flex: 1; }
+.sig__list li { margin-bottom: 6px; }
+.sig__for { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 0; padding-top: 14px; border-top: 1px solid var(--hairline); }
+.sig:first-child .sig__for { border-top-color: rgba(255,255,255,.2); }
+
+/* ---- Format-Wegweiser --------------------------------------------------- */
+.fmt-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.fmt { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; color: var(--ink); transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.fmt:hover { transform: translateY(-3px); border-color: var(--blue); box-shadow: 0 14px 30px -18px rgba(15,46,94,.4); }
+.fmt__name { font-family: 'Libre Franklin', sans-serif; font-weight: 900; font-size: 20px; text-transform: uppercase; color: var(--blue); }
+.fmt__q { font-size: 17px; font-weight: 700; line-height: 1.35; min-height: 2.7em; }
+.fmt__row { font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+.fmt__k { display: block; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); margin-bottom: 2px; }
+.fmt__more { margin-top: auto; font-size: 14px; font-weight: 700; color: var(--blue); }
+
+/* ---- Workshop-Liste ----------------------------------------------------- */
+.ws-list { list-style: none; margin: 0 0 24px; padding: 0; }
+.ws-list li { padding: 12px 0; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.45; color: var(--ink); }
+.ws-list li:last-child { border-bottom: 1px solid var(--hairline); }
+.ws__res { color: var(--muted); }
+
+/* ---- Speaker-Kit -------------------------------------------------------- */
+.kit { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.kit__label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: 12px; }
+.kit__bio { background: #fff; border: 1px solid var(--hairline); border-radius: 16px; padding: 30px; }
+.kit__text { font-size: 16px; line-height: 1.65; color: var(--ink); margin: 0 0 20px; }
+.kit__copied { margin-left: 12px; font-size: 14px; color: var(--blue); font-weight: 600; }
+.kit__photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.kit__photos .kit__label { grid-column: 1 / -1; margin-bottom: 0; }
+.kit__photo { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700; color: var(--blue); }
+.kit__photo img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; border: 1px solid var(--hairline); }
+.kit__photo:hover img { border-color: var(--blue); }
+
+/* ---- Mobile-Menü --------------------------------------------------------- */
+.nav-toggle {
+  display: none;
+  width: 44px; height: 44px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0;
+}
+.nav-toggle__bar { display: block; width: 20px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .2s ease, opacity .2s ease; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobile-menu {
+  border-top: 1px solid var(--hairline);
+  background: #fff;
+  padding: 8px 20px 16px;
+  display: flex;
+  flex-direction: column;
+}
+.mobile-menu[hidden] { display: none; }
+.mobile-menu a {
+  padding: 14px 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline);
+}
+.mobile-menu a:last-child { border-bottom: none; }
+.mobile-menu .mobile-menu__cta { display: none; justify-content: center; margin-top: 12px; padding: 14px 22px; background: var(--blue); color: #fff; border-radius: 10px; border-bottom: none; font-weight: 700; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* ---- Rechtstexte (Impressum, Datenschutz) -------------------------------- */
+.legal .wrap { max-width: 820px; padding-top: 72px; padding-bottom: 96px; }
+.legal h1 { font-family: 'Libre Franklin', sans-serif; font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em; font-size: clamp(32px, 5vw, 48px); line-height: 1; margin: 0 0 32px; color: var(--ink); }
+.legal h2 { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 20px; margin: 36px 0 10px; color: var(--ink); }
+.legal p, .legal li { font-size: 16px; line-height: 1.65; color: var(--muted); }
+.legal a { color: var(--blue); font-weight: 600; }
+.legal__note { font-size: 14px; color: var(--muted); background: var(--paper); border-radius: 10px; padding: 12px 16px; }
+.form-fallback { font-size: 14px; color: var(--ink); background: #E7EEF8; border-radius: 10px; padding: 12px 14px; margin-top: 12px; line-height: 1.5; }
+.form-fallback a { color: var(--blue); font-weight: 700; }
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer { background: var(--ink-blue); color: #fff; }
+.site-footer .wrap {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-brand { display: flex; flex-direction: column; gap: 3px; }
+.footer-brand__name {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 900;
+  font-size: 17px;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1;
+}
+.footer-brand__sub {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--on-blue-2);
+}
+.footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 26px; font-size: 14px; }
+.footer-links a { color: #C9D7EC; }
+.footer-links a:hover { color: #fff; }
+.footer-links .copy { color: #6E86AE; }
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+@keyframes fomFade {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fomMarquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .anim, .hero__lead { animation: none !important; }
+  .marquee__track { animation: none !important; }
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (min-width: 861px) {
+  .mobile-menu { display: none !important; }
+}
+@media (max-width: 1080px) and (min-width: 861px) {
+  .sig-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .stats .wrap { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
+  .stats .wrap > * { border-left: none; }
+  .about__photo, .about__photo-scrim { width: 100%; }
+  .about__photo { opacity: .16; }
+  .hero__badge { display: none; }
+  .nav-link { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .nav { gap: 10px; flex-wrap: nowrap; }
+  .nav-cta { padding: 11px 16px; }
+  .site-header .wrap { gap: 12px; }
+}
+@media (max-width: 520px) {
+  .fmt-grid { grid-template-columns: 1fr; }
+  .fmt__q { min-height: 0; }
+  .nav-cta { display: none; }
+  .mobile-menu .mobile-menu__cta { display: flex; }
+  .split, .split--reverse { grid-template-columns: 1fr; gap: 40px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .sig-grid, .kit, .nl__box { grid-template-columns: 1fr; }
+  .live__grid { grid-template-columns: 1fr 1fr; grid-template-rows: 240px 140px 140px; }
+  .live__a { grid-row: auto; grid-column: 1 / 3; }
+  .live__b { grid-column: auto; }
+  .live__d { display: none; }
+  .fmt-grid { grid-template-columns: 1fr 1fr; }
+  .offer-grid { grid-template-columns: 1fr; }
+  .books-grid { grid-template-columns: 1fr; gap: 40px; }
+  .contact .wrap { grid-template-columns: 1fr; gap: 40px; }
+  .subhero--coaching .subhero__photo,
+  .subhero--coaching .subhero__scrim { width: 100%; opacity: .5; }
+}
+
+.sig__sub{font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:.95rem;line-height:1.35;margin:-.25rem 0 .75rem;opacity:.75}
+.stat__logo{width:.62em;height:.62em;margin-right:.32em;vertical-align:baseline;position:relative;top:.02em}
+.nl__form{display:flex;gap:0;max-width:520px;background:#fff;border-radius:12px;padding:5px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.nl__form input{flex:1;min-width:0;border:0;background:transparent;padding:0 16px;font:inherit;font-size:16px;color:var(--ink);outline:none}
+.nl__form .btn{background:var(--blue);color:#fff;white-space:nowrap}
+.nl__form .btn:hover{filter:brightness(1.1)}
+.nl__fine{font-size:12.5px;line-height:1.5;color:var(--on-blue-3);margin:12px 0 0;max-width:520px}
+.nl__fine a{color:inherit;text-decoration:underline}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:520px){.nl__form{flex-direction:column;background:transparent;box-shadow:none;padding:0;gap:10px}.nl__form input{background:#fff;border-radius:10px;padding:14px 16px}.nl__form .btn{width:100%;justify-content:center;background:#fff;color:var(--blue)}}
+.live__credit{font-size:12px;color:var(--on-blue-3);margin:10px 0 0;text-align:right}
+.sig__dl{display:inline-block;margin-top:14px;font-weight:700;font-size:14px;color:var(--cyan);text-decoration:none}.sig__dl:hover{text-decoration:underline}.sig__dl-alt{font-size:14px;color:var(--on-blue-3)}.sig__dl-alt .sig__dl{margin-top:0}
+.nl__posts{background:#fff;border-radius:16px;padding:6px 22px 14px;color:var(--ink)}
+.stabs{display:flex;gap:22px;border-bottom:1px solid var(--hairline);margin:0 -22px;padding:0 22px}
+.stab{background:none;border:0;padding:16px 0 12px;font:inherit;font-weight:700;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.stab.is-active{color:var(--ink);border-bottom-color:var(--ink)}
+.spost{display:flex;gap:18px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--hairline);color:var(--ink);text-decoration:none}
+.spost:last-child{border-bottom:0}
+.spost:hover .spost__title{color:var(--blue)}
+.spost__body{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.spost__title{font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:17px;line-height:1.25;transition:color .15s ease}
+.spost__sub{font-size:14.5px;line-height:1.45;color:#4b5563;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.spost__meta{display:block;font-size:11.5px;letter-spacing:.08em;color:#6b7280;text-transform:uppercase}
+.spost__lock{width:13px;height:13px;vertical-align:-2px;margin-right:5px}.spost__meta time{white-space:nowrap}
+.spost__img{width:128px;height:85px;object-fit:cover;border-radius:6px;flex:none}
+.spanel__all{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--blue)}
+@media (max-width:520px){.spost__img{width:92px;height:62px}.spost__title{font-size:16px}}
+.nl__brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.nl__substack{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border-radius:9999px;padding:6px 14px 6px 10px;font-size:13px;font-weight:700}.nl__substack svg{width:16px;height:16px}
+.sig--custom{background:#E3F0FA;border-color:#BCD4F1;box-shadow:none}.sig--custom .sig__text{flex:1}.sig--custom .sig__cta{align-self:flex-start}
+.nl__plans{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}.nl__plans li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 16px;font-size:14.5px;line-height:1.45;color:var(--on-blue-1)}.nl__plans strong{display:block;color:#fff;font-size:15px;margin-bottom:2px}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ProfilePage",
+   "@id": "https://speaking.futureofmarketing.de/#page",
+   "url": "https://speaking.futureofmarketing.de/",
+   "name": "Prof. Dr. Andreas Fuchs | Keynotes, Workshops und Coaching zur Zukunft des Marketings",
+   "inLanguage": [
+    "de",
+    "en"
+   ],
+   "mainEntity": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://speaking.futureofmarketing.de/#person",
+   "name": "Prof. Dr. Andreas Fuchs",
+   "givenName": "Andreas",
+   "familyName": "Fuchs",
+   "honorificPrefix": "Prof. Dr.",
+   "jobTitle": "Professor für Marketing und Digitales Business",
+   "description": "Professor für Marketing und Digitales Business an der THWS, Keynote Speaker, Bestsellerautor und Herausgeber des Newsletters Future of Marketing. Experte für Marketing-Technologie, Marketing-Automatisierung und Künstliche Intelligenz.",
+   "image": "https://speaking.futureofmarketing.de/img/about.webp",
+   "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Technische Hochschule Würzburg-Schweinfurt (THWS)",
+    "url": "https://www.thws.de"
+   },
+   "affiliation": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Universität Bern"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "European Business School Reutlingen"
+    }
+   ],
+   "knowsAbout": [
+    "Marketing-Technologie",
+    "MarTech",
+    "Marketing-Automatisierung",
+    "Künstliche Intelligenz im Marketing",
+    "Agentic Marketing",
+    "KI-Agenten",
+    "Generative Engine Optimization",
+    "B2B-Marketing",
+    "Marketingkommunikation",
+    "Marketing Operating System",
+    "Customer Experience"
+   ],
+   "knowsLanguage": [
+    "de",
+    "en"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/prof-andreas-fuchs/",
+    "https://www.futureofmarketing.de"
+   ],
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Keynote Speaker"
+   }
+  },
+  {
+   "@type": "Book",
+   "name": "MarTech, KI und Automatisierung: Die Zukunft des Marketings",
+   "author": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Springer Gabler"
+   },
+   "inLanguage": "de",
+   "url": "https://link.springer.com/book/10.1007/978-3-658-48076-9",
+   "image": "https://speaking.futureofmarketing.de/img/book-martech-ki-de.webp"
+  },
+  {
+   "@type": "Book",
+   "name": "MarTech, AI and Automation: The Future of Marketing",
+   "author": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Springer Gabler"
+   },
+   "inLanguage": "en",
+   "datePublished": "2026",
+   "url": "https://link.springer.com/book/9783658511654",
+   "image": "https://speaking.futureofmarketing.de/img/book-martech-ai-en.webp"
+  },
+  {
+   "@type": "Service",
+   "name": "Keynote: Rewriting the Game. 3 Shifts Reshaping B2B Marketing Communication",
+   "description": "Keynote zu drei Shifts im B2B-Marketing: Orchestrierung als strategische Disziplin, jeder Marketer als Builder, Marke und menschliche Arbeit als echter Unterschied.",
+   "provider": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "areaServed": [
+    "DE",
+    "AT",
+    "CH",
+    "Europe"
+   ],
+   "availableLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "Service",
+   "name": "Keynote: Agentic Marketing",
+   "description": "Autonome KI-Agenten im Marketing: was heute funktioniert, was als Nächstes kommt.",
+   "provider": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "areaServed": [
+    "DE",
+    "AT",
+    "CH",
+    "Europe"
+   ],
+   "availableLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "Service",
+   "name": "Keynote: Future-Proof-Marketing-Organisation",
+   "description": "Teams, Prozesse und Tech-Stack für die nächste Marktphase aufstellen.",
+   "provider": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "areaServed": [
+    "DE",
+    "AT",
+    "CH",
+    "Europe"
+   ],
+   "availableLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "Service",
+   "name": "Strategie-Workshops und KI-Trainings",
+   "description": "Workshops zu KI-Use-Cases, Agentensystemen, MarTech-Stack, Datenstrategie, KI-Content-Engine und Generative Engine Optimization.",
+   "provider": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "areaServed": [
+    "DE",
+    "AT",
+    "CH",
+    "Europe"
+   ],
+   "availableLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "Service",
+   "name": "Coaching für Marketing-Verantwortliche",
+   "description": "Power Hour und begleitendes 1:1-Coaching, z. B. zum Aufbau eines Marketing Operating Systems.",
+   "provider": {
+    "@id": "https://speaking.futureofmarketing.de/#person"
+   },
+   "areaServed": [
+    "DE",
+    "AT",
+    "CH",
+    "Europe"
+   ],
+   "availableLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Was kostet eine Keynote oder ein Workshop?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Am besten setzen wir uns zuerst in einem persönlichen Gespräch zusammen. Gemeinsam überlegen wir uns ein individuelles, maßgeschneidertes Format für Ihren Anlass, und dabei finden wir sicher einen guten Weg."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Halten Sie Vorträge auch auf Englisch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Alle Keynotes, Workshops und Coachings gibt es auf Deutsch und auf Englisch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vor Ort oder remote?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Beides. Keynotes und Workshops halte ich deutschlandweit vor Ort und international auf Anfrage. Coachings und Power Hours finden meist remote statt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wird der Vortrag an unser Publikum angepasst?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Immer. Vorab klären wir in einem kurzen Gespräch Branche, Anlass, Vorwissen und Ziel. Beispiele und Schwerpunkte richten sich danach."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie viel Vorlauf brauchen Sie?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Je früher, desto besser, denn gefragte Termine sind schnell vergeben. Kurzfristige Anfragen sind trotzdem willkommen, fragen Sie einfach."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was ist der Unterschied zwischen Power Hour und Coaching?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Die Power Hour ist eine einzelne, fokussierte Session für eine konkrete Frage, mit schriftlichem Plan. Das Coaching begleitet Sie über Wochen oder Monate, bis eine Veränderung umgesetzt ist."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-lang="de">
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="brand">
+        <span class="brand__name">Future of Marketing</span>
+        <span class="brand__sub">Prof. Dr. Andreas Fuchs</span>
+      </a>
+      <nav class="nav">
+        <a href="/keynotes/" class="nav-link">Keynotes</a>
+        <a href="/workshops/" class="nav-link">Workshops</a>
+        <a href="/coaching/" class="nav-link">Coaching</a>
+        <a href="/#/ueber" class="nav-link"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+        <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener" class="nav-link">Newsletter</a>
+        <div class="lang-toggle">
+          <button type="button" class="lang-de" data-lang-set="de">DE</button>
+          <button type="button" class="lang-en" data-lang-set="en">EN</button>
+        </div>
+        <a href="#kontakt" class="nav-cta"><span class="de-only">Anfragen</span><span class="en-only">Book&nbsp;now</span></a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü öffnen">
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="/keynotes/">Keynotes</a>
+      <a href="/workshops/">Workshops</a>
+      <a href="/coaching/">Coaching</a>
+      <a href="/#/ueber"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+      <a href="/buecher/"><span class="de-only">Bücher</span><span class="en-only">Books</span></a>
+      <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener">Newsletter ↗</a>
+      <a href="#kontakt" class="mobile-menu__cta"><span class="de-only">Anfragen</span><span class="en-only">Book now</span></a>
+    </div>
+  </header>
+
+  <!-- ================== HOME ================== -->
+  <div data-route="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <video class="hero__photo hero__video" autoplay muted loop playsinline preload="auto" poster="/img/keynote-clip-poster.webp" aria-label="Ausschnitte aus der Keynote von Prof. Dr. Andreas Fuchs auf den B2B Communication Days 2026" data-motion-video>
+        <source src="/img/keynote-clip-hd.webm" type="video/webm" media="(min-width: 900px)">
+        <source src="/img/keynote-clip-hd.mp4" type="video/mp4" media="(min-width: 900px)">
+        <source src="/img/keynote-clip.webm" type="video/webm">
+        <source src="/img/keynote-clip.mp4" type="video/mp4">
+      </video>
+      <div class="hero__edge"></div>
+      <div class="hero__scrim"></div>
+      <div class="wrap">
+        <div class="hero__inner">
+          <h1 class="display hero__title">
+            <span class="de-only">
+              <span class="anim d1">Die Zukunft</span>
+              <span class="anim d2">des Marketings.</span>
+              <span class="accent anim d3">Decoded.</span>
+            </span>
+            <span class="en-only">
+              <span class="anim d1">The Future</span>
+              <span class="anim d2">of Marketing.</span>
+              <span class="accent anim d3">Decoded.</span>
+            </span>
+          </h1>
+          <p class="hero__lead">
+            <span class="de-only">Marketing wird gerade neu geschrieben. KI, MarTech, Automatisierung und Kunden, die heute anders entscheiden als gestern. Ich mache daraus Orientierung für Marketing-Verantwortliche: wissenschaftlich fundiert, unternehmerisch erprobt, am Montag anwendbar. In drei Formaten:</span>
+            <span class="en-only">Marketing is being rewritten. AI, MarTech, automation and customers who decide differently today than they did yesterday. I turn that into orientation for marketing leaders: scientifically grounded, proven in business, applicable on Monday. In three formats:</span>
+          </p>
+          <div class="hero__tiles">
+            <a href="/keynotes/" class="hero-tile anim d4">
+              <span class="hero-tile__body">
+                <span class="hero-tile__title">Keynotes</span>
+                <span class="hero-tile__text"><span class="de-only">Der Impuls für die große Bühne. 30 bis 90 Minuten, die hängen bleiben.</span><span class="en-only">The impulse for the big stage. 30 to 90 minutes that stick.</span></span>
+              </span>
+              <span aria-hidden="true" class="hero-tile__arrow">→</span>
+            </a>
+            <a href="/workshops/" class="hero-tile anim d5">
+              <span class="hero-tile__body">
+                <span class="hero-tile__title">Workshops</span>
+                <span class="hero-tile__text"><span class="de-only">Strategie-Workshops und Trainings. Mit Ihrem Team, an Ihren Use Cases.</span><span class="en-only">From impulse to roadmap. With your team, on your use cases.</span></span>
+              </span>
+              <span aria-hidden="true" class="hero-tile__arrow">→</span>
+            </a>
+            <a href="/coaching/" class="hero-tile anim d6">
+              <span class="hero-tile__body">
+                <span class="hero-tile__title">Coaching</span>
+                <span class="hero-tile__text"><span class="de-only">Power Hour oder begleitendes Coaching. 1:1 für Entscheider.</span><span class="en-only">Power Hour or ongoing coaching. 1:1 for decision-makers.</span></span>
+              </span>
+              <span aria-hidden="true" class="hero-tile__arrow">→</span>
+            </a>
+            <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener" class="hero-tile hero-tile--dark anim d7">
+              <span class="hero-tile__body">
+                <span class="hero-tile__title">Newsletter</span>
+                <span class="hero-tile__text"><span class="de-only">8.000+ Follower aus über 130 Ländern lesen jede Woche mit.</span><span class="en-only">8,000+ followers in 130+ countries read every week.</span></span>
+              </span>
+              <span aria-hidden="true" class="hero-tile__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="wrap">
+        <a href="/#/ueber" class="stat stat--link">
+          <div class="stat__num">Professor</div>
+          <div class="stat__label"><span class="de-only">Keynote-Speaker · Unternehmer · Autor</span><span class="en-only">Keynote speaker · entrepreneur · author</span> <span class="arr">→</span></div>
+        </a>
+        <a href="/buecher/" class="stat stat--link">
+          <div class="stat__num">20.000+</div>
+          <div class="stat__label"><span class="de-only">Buch-Downloads</span><span class="en-only">Book downloads</span> <span class="arr">→</span></div>
+        </a>
+        <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener" class="stat stat--link">
+          <div class="stat__num"><svg class="stat__logo" viewBox="0 0 24 24" role="img" aria-label="Substack"><path fill="#fff" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>8.000+</div>
+          <div class="stat__label"><span class="de-only">Newsletter-Follower in 130+ Ländern</span><span class="en-only">Newsletter followers in 130+ countries</span> <span class="arr">↗</span></div>
+        </a>
+        <div class="stat">
+          <div class="stat__num">20&nbsp;<span class="de-only">Jahre</span><span class="en-only">Years</span></div>
+          <div class="stat__label"><span class="de-only">Praxis in Marketing &amp; Digital Business</span><span class="en-only">Practice in marketing &amp; digital business</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFERENZEN -->
+    <section class="refs">
+      <div class="wrap">
+        <div class="refs__head">
+          <div class="eyebrow refs__eyebrow"><span class="de-only">Referenzen</span><span class="en-only">References</span></div>
+          <h2 class="display refs__title"><span class="de-only">Gefragt auf führenden Bühnen. Und inhouse.</span><span class="en-only">In demand on leading stages. And in-house.</span></h2>
+        </div>
+        <div class="marquee">
+          <div class="marquee__track">
+            <div class="marquee__group">
+              <img class="lg-omr" src="/img/logo-omr.webp" alt="OMR">
+              <img class="lg-b2b" src="/img/logo-b2b.webp" alt="B2B Communication Days">
+              <img class="lg-crm" src="/img/logo-crm.webp" alt="CRM Experience">
+              <img class="lg-lead" src="/img/logo-lead.webp" alt="Lead Management Summit">
+              <img class="lg-bosch" src="/img/logo-bosch.webp" alt="Bosch">
+              <img class="lg-porsche" src="/img/logo-porsche.webp" alt="Porsche">
+              <img class="lg-richmond" src="/img/logo-richmond.webp" alt="Richmond Marketing Forum">
+              <img class="lg-rewe" src="/img/logo-rewe.webp" alt="REWE">
+            </div>
+            <div class="marquee__group" aria-hidden="true">
+              <img class="lg-omr" src="/img/logo-omr.webp" alt="">
+              <img class="lg-b2b" src="/img/logo-b2b.webp" alt="">
+              <img class="lg-crm" src="/img/logo-crm.webp" alt="">
+              <img class="lg-lead" src="/img/logo-lead.webp" alt="">
+              <img class="lg-bosch" src="/img/logo-bosch.webp" alt="">
+              <img class="lg-porsche" src="/img/logo-porsche.webp" alt="">
+              <img class="lg-richmond" src="/img/logo-richmond.webp" alt="">
+              <img class="lg-rewe" src="/img/logo-rewe.webp" alt="">
+            </div>
+          </div>
+          <div class="marquee__fade marquee__fade--l"></div>
+          <div class="marquee__fade marquee__fade--r"></div>
+        </div>
+        <p class="refs__note"><span class="de-only">Auswahl an Konferenz-Bühnen und Inhouse-Kunden, zzgl. weiterer Formate bei Unternehmen &amp; Verbänden</span><span class="en-only">A selection of conference stages and in-house clients, plus further formats at companies &amp; associations</span></p>
+      </div>
+    </section>
+
+    <!-- LIVE -->
+    <section class="live">
+      <div class="wrap">
+        <div class="live__head">
+          <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Live auf der Bühne</span><span class="en-only">Live on stage</span></div>
+        </div>
+        <div class="live__grid">
+          <img class="live__a" src="/img/live-marketer-lab.webp" alt="Prof. Dr. Andreas Fuchs vor vollem Saal im Marketer Lab der B2B Communication Days" width="1400" height="933" loading="lazy">
+          <img class="live__b" src="/img/live-closeup.webp" alt="Prof. Dr. Andreas Fuchs während seiner Keynote" width="1400" height="933" loading="lazy">
+          <img class="live__c" src="/img/live-audience.webp" alt="Publikum bei der Keynote" width="1400" height="933" loading="lazy">
+          <img class="live__d" src="/img/live-portrait.webp" alt="Prof. Dr. Andreas Fuchs lacht auf der Bühne" width="1400" height="933" loading="lazy">
+        </div>
+        <p class="live__credit"><span class="de-only">Fotos: Stefan Bausewein</span><span class="en-only">Photos: Stefan Bausewein</span></p>
+      </div>
+    </section>
+
+    <!-- FORMAT-WEGWEISER -->
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow"><span class="de-only">Welches Format passt?</span><span class="en-only">Which format fits?</span></div>
+          <h2 class="display lead-block__title"><span class="de-only">Vier Formate. Vier Fragen.</span><span class="en-only">Four formats. Four questions.</span></h2>
+          <p class="lead-block__text"><span class="de-only">Jedes Format beantwortet eine andere Frage. Nicht sicher? Schreiben Sie mir einfach, wir finden es gemeinsam heraus.</span><span class="en-only">Each format answers a different question. Not sure? Just write to me and we will figure it out together.</span></p>
+        </div>
+        <div class="fmt-grid">
+          <a class="fmt" href="/keynotes/">
+            <span class="fmt__name">Keynote</span>
+            <span class="fmt__q"><span class="de-only">Was sind die großen Veränderungen im Marketing?</span><span class="en-only">What are the big shifts in marketing?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Orientierung und Impuls für ein großes Publikum</span><span class="en-only">Orientation and impetus for a large audience</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">30–90 Min.</span><span class="en-only">30–90 min</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+          <a class="fmt" href="/workshops/">
+            <span class="fmt__name">Workshop</span>
+            <span class="fmt__q"><span class="de-only">Wie können wir unsere Organisation für die Zukunft rüsten?</span><span class="en-only">How do we make our organization future-ready?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Eine Roadmap, die Ihr Team gemeinsam erarbeitet</span><span class="en-only">A roadmap your team builds together</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">½ oder 1 Tag</span><span class="en-only">½ or 1 day</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+          <a class="fmt" href="/workshops/">
+            <span class="fmt__name">Training</span>
+            <span class="fmt__q"><span class="de-only">Wie setzen wir KI selbst ein?</span><span class="en-only">How do we use AI ourselves?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Mitarbeitende, die KI im Alltag nutzen</span><span class="en-only">People who use AI in their daily work</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">½ Tag bis Bootcamp</span><span class="en-only">½ day to bootcamp</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+          <a class="fmt" href="/coaching/">
+            <span class="fmt__name">Coaching</span>
+            <span class="fmt__q"><span class="de-only">Wer ist mein Sparringspartner für die großen Entscheidungen?</span><span class="en-only">Who is my sparring partner for the big decisions?</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Ergebnis</span><span class="en-only">Outcome</span></span><span class="de-only">Umsetzung mit Sparringspartner, 1:1</span><span class="en-only">Execution with a sparring partner, 1:1</span></span>
+            <span class="fmt__row"><span class="fmt__k"><span class="de-only">Dauer</span><span class="en-only">Duration</span></span><span class="de-only">60 Min. bis mehrere Monate</span><span class="en-only">60 min to several months</span></span>
+            <span class="fmt__more"><span class="de-only">Mehr erfahren</span><span class="en-only">Learn more</span> →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="nl">
+      <div class="wrap">
+        <div class="nl__box">
+          <div class="nl__main">
+            <div class="nl__brand"><div class="eyebrow eyebrow-line eyebrow--on-blue">Newsletter</div><span class="nl__substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF6719" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg><span class="de-only">auf Substack</span><span class="en-only">on Substack</span></span></div>
+            <h2 class="display nl__title"><span class="de-only">8.000+ Follower in 130+ Ländern.</span><span class="en-only">8,000+ followers in 130+ countries.</span></h2>
+            <p class="nl__text"><span class="de-only">Jede Woche Orientierung für Marketing-Leader: wie KI, Technologie und Kundenverhalten das Marketing verändern. Fundiert, praxisnah, in 15 Minuten gelesen. Auf Englisch.</span><span class="en-only">Weekly orientation for marketing leaders: how AI, technology and customer behavior are changing marketing. Well-founded, practical, a 15-minute read.</span></p>
+            <ul class="nl__plans"><li><strong><span class="de-only">Kostenlos</span><span class="en-only">Free</span></strong> <span class="de-only">Wöchentliche Perspektiven direkt ins Postfach</span><span class="en-only">Weekly perspectives in your inbox</span></li><li><strong>Premium · 99 €<span class="de-only">/Jahr</span><span class="en-only">/year</span></strong> <span class="de-only">2 bis 3 Deep Dives pro Monat, Premium Content Library und The Marketing Leader's Toolkit</span><span class="en-only">2 to 3 deep dives per month, Premium Content Library and The Marketing Leader's Toolkit</span></li></ul>
+            <form class="nl__form" action="https://www.futureofmarketing.de/api/v1/free?nojs=true" method="post" target="_blank">
+              <label class="sr-only" for="nl-email">E-Mail</label>
+              <input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="Ihre E-Mail-Adresse" data-ph-en="Your email address">
+              <button type="submit" class="btn btn--white btn--lg"><span class="de-only">Kostenlos abonnieren</span><span class="en-only">Subscribe for free</span></button>
+            </form>
+            <p class="nl__fine"><span class="de-only">Der Newsletter läuft über Substack. Mit dem Abonnieren gelten die <a href="https://substack.com/privacy" target="_blank" rel="noopener">Datenschutzrichtlinie</a> und <a href="https://substack.com/tos" target="_blank" rel="noopener">Nutzungsbedingungen</a> von Substack.</span><span class="en-only">The newsletter runs on Substack. Subscribing means Substack's <a href="https://substack.com/privacy" target="_blank" rel="noopener">privacy policy</a> and <a href="https://substack.com/tos" target="_blank" rel="noopener">terms</a> apply.</span></p>
+            <ul class="nl__trust">
+              <li><span class="de-only">Kostenlos starten</span><span class="en-only">Start for free</span></li><li><span class="de-only">Wöchentlich</span><span class="en-only">Weekly</span></li><li><span class="de-only">Abmeldung mit einem Klick</span><span class="en-only">One-click unsubscribe</span></li>
+            </ul>
+          </div>
+          <div class="nl__posts">
+            <div class="stabs" role="tablist"><button type="button" role="tab" class="stab is-active" aria-selected="true" data-tab="latest"><span class="de-only">Neueste</span><span class="en-only">Latest</span></button><button type="button" role="tab" class="stab" aria-selected="false" data-tab="top">Top</button></div>
+            <div class="spanel" data-posts="latest"><a class="spost" href="https://www.futureofmarketing.de/p/the-new-illiteracy-how-to-keep-learning" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">The New Illiteracy: How to Keep Learning in the Age of AI</span><span class="spost__sub">Do we still need to learn when AI can do the work? Why knowledge and skills still decide who succeeds, and how to keep building them.</span><span class="spost__meta"><time datetime="2026-12-07">DEC 7</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/the-new-illiteracy-how-to-keep-learning.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">How to Build Self-Improving AI Agents for Marketing</span><span class="spost__sub">Five principles and a 30-day plan to turn your team&#x27;s everyday feedback into an AI agent that gets better every week.</span><span class="spost__meta"><svg class="spost__lock" viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg><time datetime="2026-11-24">NOV 24</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/how-to-build-self-improving-ai-agents.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/what-is-an-ai-agent" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">What Is an AI Agent, Really?</span><span class="spost__sub">What is an AI agent, and what is it made of? A new source-code study of eleven coding-agent systems gives the clearest answer yet.</span><span class="spost__meta"><svg class="spost__lock" viewBox="0 0 24 24" aria-label="Paid"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg><time datetime="2026-11-03">NOV 3</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/what-is-an-ai-agent.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/ai-video-editing-playbook" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">The AI Video Agent Playbook: Edit Videos and Add Motion Graphics with Claude Code</span><span class="spost__sub">How can marketers turn one take into a polished video and Reel with motion graphics, without any video skills?</span><span class="spost__meta"><time datetime="2026-10-20">OCT 20</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/ai-video-editing-playbook.webp" alt="" width="480" height="320" loading="lazy"></a></div>
+            <div class="spanel" data-posts="top" hidden><a class="spost" href="https://www.futureofmarketing.de/p/generative-engine-optimization" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">Generative Engine Optimization (GEO)</span><span class="spost__sub">The 5-Step GEO Playbook for the Age of AI Search</span><span class="spost__meta"><time datetime="2025-10-28">OCT 28, 2025</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/generative-engine-optimization.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/claude-cowork-for-marketing" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">20 Ways to Use AI as Your Marketing Co-Worker.</span><span class="spost__sub">A Practical Guide to Claude Cowork for Marketers.</span><span class="spost__meta"><time datetime="2026-02-22">FEB 22</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/claude-cowork-for-marketing.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/linkedin-to-substack-playbook" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">How to Use LinkedIn to Boost your Substack</span><span class="spost__sub">From 0 to 1,000 Subscribers: My 6-Step LinkedIn-to-Substack Playbook</span><span class="spost__meta"><time datetime="2026-02-19">FEB 19</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/linkedin-to-substack-playbook.webp" alt="" width="480" height="320" loading="lazy"></a><a class="spost" href="https://www.futureofmarketing.de/p/claude-design-for-marketing" target="_blank" rel="noopener"><span class="spost__body"><span class="spost__title">Claude Design for Marketing</span><span class="spost__sub">Ultimate Guide: How to Build Your Marketing Assets in Minutes</span><span class="spost__meta"><time datetime="2026-04-26">APR 26</time> · PROF. DR. ANDREAS FUCHS</span></span><img class="spost__img" src="/img/posts/claude-design-for-marketing.webp" alt="" width="480" height="320" loading="lazy"></a></div>
+            <a class="spanel__all" href="https://www.futureofmarketing.de/archive" target="_blank" rel="noopener"><span class="de-only">Alle Ausgaben ansehen</span><span class="en-only">See all issues</span> ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-sec">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow">FAQ</div>
+          <h2 class="display lead-block__title"><span class="de-only">Was Veranstalter vorher wissen wollen.</span><span class="en-only">What organizers want to know first.</span></h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary><span class="de-only">Was kostet eine Keynote oder ein Workshop?</span><span class="en-only">What does a keynote or workshop cost?</span></summary>
+            <p><span class="de-only">Am besten setzen wir uns zuerst in einem persönlichen Gespräch zusammen. Gemeinsam überlegen wir uns ein individuelles, maßgeschneidertes Format für Ihren Anlass, und dabei finden wir sicher einen guten Weg.</span><span class="en-only">Ideally, we start with a personal conversation. Together we design an individual, tailor-made format for your occasion, and we will surely find a good way forward.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Halten Sie Vorträge auch auf Englisch?</span><span class="en-only">Do you also speak in English?</span></summary>
+            <p><span class="de-only">Ja. Alle Keynotes, Workshops und Coachings gibt es auf Deutsch und auf Englisch.</span><span class="en-only">Yes. All keynotes, workshops and coaching sessions are available in German and English.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Vor Ort oder remote?</span><span class="en-only">On site or remote?</span></summary>
+            <p><span class="de-only">Beides. Keynotes und Workshops halte ich deutschlandweit vor Ort und international auf Anfrage. Coachings und Power Hours finden meist remote statt.</span><span class="en-only">Both. I deliver keynotes and workshops on site across Germany and internationally on request. Coaching and Power Hours are usually remote.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Wird der Vortrag an unser Publikum angepasst?</span><span class="en-only">Is the talk tailored to our audience?</span></summary>
+            <p><span class="de-only">Immer. Vorab klären wir in einem kurzen Gespräch Branche, Anlass, Vorwissen und Ziel. Beispiele und Schwerpunkte richten sich danach.</span><span class="en-only">Always. In a short call beforehand we clarify industry, occasion, prior knowledge and goal. Examples and focus follow from that.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Wie viel Vorlauf brauchen Sie?</span><span class="en-only">How much lead time do you need?</span></summary>
+            <p><span class="de-only">Je früher, desto besser, denn gefragte Termine sind schnell vergeben. Kurzfristige Anfragen sind trotzdem willkommen, fragen Sie einfach.</span><span class="en-only">The earlier the better, as popular dates go quickly. Short-notice requests are still welcome, just ask.</span></p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="de-only">Was ist der Unterschied zwischen Power Hour und Coaching?</span><span class="en-only">What is the difference between Power Hour and coaching?</span></summary>
+            <p><span class="de-only">Die Power Hour ist eine einzelne, fokussierte Session für eine konkrete Frage, mit schriftlichem Plan. Das Coaching begleitet Sie über Wochen oder Monate, bis eine Veränderung umgesetzt ist.</span><span class="en-only">The Power Hour is a single, focused session on one concrete question, with a written plan. Coaching accompanies you over weeks or months until a change is in place.</span></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÜBER MICH -->
+    <section id="ueber-mich" class="about">
+      <img class="about__photo" src="/img/about.webp" alt="Prof. Dr. Andreas Fuchs" width="1024" height="1024" loading="lazy">
+      <div class="about__photo-scrim"></div>
+      <div class="wrap">
+        <div class="about__inner">
+          <div class="eyebrow eyebrow-line about__eyebrow"><span class="de-only">Über mich</span><span class="en-only">About</span></div>
+          <h2 class="display about__title"><span class="de-only">Wissenschaft trifft<br>unternehmerische Praxis.</span><span class="en-only">Science meets<br>entrepreneurial practice.</span></h2>
+          <p class="about__p"><span class="de-only">Ich bin Professor für Marketing und Digitales Business an der Technischen Hochschule Würzburg-Schweinfurt und Lehrbeauftragter an der Universität Bern und der European Business School Reutlingen. Zuvor habe ich ein Startup für Prozessautomatisierung gegründet und leitende Positionen in Marketing und Vertrieb bei einem führenden deutschen Technologiekonzern bekleidet.</span><span class="en-only">I am Professor of Marketing and Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt and a lecturer at the University of Bern and the European Business School Reutlingen. Before that, I founded a process automation startup and held senior positions in marketing and sales at a leading German technology group.</span></p>
+          <p class="about__p"><span class="de-only"><strong>Diese Kombination ist selten: Professor + Unternehmer + Bestseller-Autor.</strong> Sie erlaubt mir, Wissenschaft und Praxis zu verbinden und klare Orientierung zu geben, wie sich Marketing neu erfindet: auf der Bühne genauso wie im wöchentlichen Newsletter <a href="https://www.futureofmarketing.de" target="_blank" rel="noopener" class="about__link">Future of Marketing</a>.</span><span class="en-only"><strong>That combination is rare: professor + entrepreneur + bestselling author.</strong> It lets me bridge science and practice and give clear orientation on how marketing is reinventing itself, on stage just as in the weekly newsletter <a href="https://www.futureofmarketing.de" target="_blank" rel="noopener" class="about__link">Future of Marketing</a>.</span></p>
+          <a href="https://link.springer.com/book/10.1007/978-3-658-48076-9" target="_blank" rel="noopener" class="book-card">
+            <img loading="lazy" src="/img/book-martech-ki-de.webp" alt="Buch MarTech, KI und Automatisierung">
+            <div>
+              <div class="book-card__kicker"><span class="de-only">Aktuelles Buch</span><span class="en-only">Latest book</span></div>
+              <div class="book-card__title">MarTech, KI und Automatisierung <span class="arr">↗</span></div>
+              <div class="book-card__meta"><span class="de-only">Springer Gabler · 20.000+ Downloads · deutsche Ausgabe</span><span class="en-only">Springer Gabler · 20,000+ downloads · German edition</span></div>
+            </div>
+          </a>
+          <a href="https://link.springer.com/book/9783658511654" target="_blank" rel="noopener" class="book-card">
+            <img loading="lazy" src="/img/book-martech-ai-en.webp" alt="Book MarTech, AI and Automation">
+            <div>
+              <div class="book-card__kicker"><span class="de-only">Englische Ausgabe</span><span class="en-only">English edition</span></div>
+              <div class="book-card__title">MarTech, AI and Automation <span class="arr">↗</span></div>
+              <div class="book-card__meta"><span class="de-only">Springer Gabler · 2026</span><span class="en-only">Springer Gabler · 2026</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================== KEYNOTES ================== -->
+  <div data-route="keynotes">
+    <section class="subhero subhero--keynotes">
+      <img class="subhero__photo" src="/img/live-stage-wide.webp" alt="Keynote von Prof. Dr. Andreas Fuchs auf den B2B Communication Days 2026" width="1800" height="1200">
+      <div class="subhero__scrim"></div>
+      <div class="wrap">
+        <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 01 · Keynote</span><span class="en-only">Format 01 · Keynote</span></div>
+        <h1 class="display subhero__title"><span class="de-only">Der Impuls für die große Bühne.</span><span class="en-only">The impulse for the big stage.</span></h1>
+        <p class="subhero__lead"><span class="de-only">30 bis 90 Minuten, die hängen bleiben: der Stand der Dinge bei KI und MarTech, was davon wirklich zählt und was Ihr Publikum ab Montag anders machen sollte. Jede Keynote wird auf Branche, Anlass und Publikum zugeschnitten.</span><span class="en-only">30 to 90 minutes that stick: the state of AI and MarTech, what actually matters and what your audience should do differently starting Monday. Every keynote is tailored to industry, occasion and audience.</span></p>
+        <a href="#kontakt" class="btn btn--white btn--lg" data-choose="Keynote"><span class="de-only">Keynote anfragen</span><span class="en-only">Request a keynote</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head__main">
+            <div class="eyebrow section-head__eyebrow"><span class="de-only">Keynotes</span><span class="en-only">Keynotes</span></div>
+            <h2 class="display section-title"><span class="de-only">Beispiele für Keynotes</span><span class="en-only">Keynote examples</span></h2>
+          </div>
+          <p class="section-head__aside"><span class="de-only">Fünf Keynotes, die sich bewährt haben. Jede wird auf Branche, Anlass und Publikum zugeschnitten. 30 bis 90 Minuten, auf Deutsch oder Englisch.</span><span class="en-only">Five proven keynotes, each tailored to industry, occasion and audience. 30 to 90 minutes, in German or English.</span></p>
+        </div>
+        <div class="sig-grid">
+          <article class="sig">
+            <div class="sig__kicker">Keynote 01</div>
+            <h3 class="sig__title">Rewriting the Game.</h3>
+            <p class="sig__sub"><span class="de-only">3 Shifts Reshaping B2B Marketing Communication</span><span class="en-only">3 Shifts Reshaping B2B Marketing Communication</span></p>
+            <p class="sig__text"><span class="de-only">Das Playbook ändert sich, das Spiel nicht: Kunden verstehen, Wert schaffen, sich abheben, Vertrauen gewinnen. KI verändert, wie wir das tun. Drei Shifts zeigen, worauf es für B2B-Marketer jetzt ankommt.</span><span class="en-only">The playbook changes, the game doesn't: know the customer, create value, stand out, earn trust. AI changes how we do it. Three shifts show what matters for B2B marketers now.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only"><strong>Orchestrierung ist die neue strategische Disziplin:</strong> von Schatten-Agenten zum Marketing Operating System</span><span class="en-only"><strong>Orchestration is the new strategic discipline:</strong> from shadow agents to a marketing operating system</span></li><li><span class="de-only"><strong>Jeder Marketer ist jetzt Builder:</strong> mehr selbst bauen, weniger einkaufen, live gezeigt am eigenen Content OS</span><span class="en-only"><strong>Every marketer is now a builder:</strong> more make, less buy, shown live with a real content OS</span></li><li><span class="de-only"><strong>Nur Menschen schaffen echten Unterschied:</strong> welche Aufgaben bei Menschen bleiben und warum die Marke das Einzige ist, was KI nicht kopieren kann</span><span class="en-only"><strong>Only humans create true difference:</strong> which tasks stay with people and why brand is the one thing AI can't copy</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Konferenzen, Kick-offs und Kundenevents. Eröffnete die Strategiebühne der B2B Communication Days 2026</span><span class="en-only">Conferences, kick-offs and customer events. Opened the strategy stage at B2B Communication Days 2026</span></p>
+            <a class="sig__dl" href="/downloads/rewriting-the-game-onepager-de.pdf" target="_blank" rel="noopener"><span class="de-only">One-Pager zum Vortrag (PDF)</span><span class="en-only">One-pager on the talk (PDF)</span> ↓</a><span class="sig__dl-alt"> · <a class="sig__dl" href="/downloads/rewriting-the-game-onepager-en.pdf" target="_blank" rel="noopener">English</a></span>
+          </article>
+          <article class="sig">
+            <div class="sig__kicker">Keynote 02</div>
+            <h3 class="sig__title">Agentic Marketing.</h3>
+            <p class="sig__sub"><span class="de-only">Wenn KI nicht mehr nur antwortet, sondern handelt</span><span class="en-only">When AI stops answering and starts acting</span></p>
+            <p class="sig__text"><span class="de-only">Nach Chatbots und Copilots kommt die nächste Stufe: KI-Agenten, die recherchieren, planen und ganze Workflows selbstständig ausführen. Die Keynote zeigt, was davon heute schon funktioniert, was Hype ist und wie Marketing-Teams den Einstieg schaffen.</span><span class="en-only">After chatbots and copilots comes the next stage: AI agents that research, plan and run entire workflows on their own. The keynote shows what already works today, what is hype and how marketing teams get started.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only"><strong>Vom Assistenten zum Agenten:</strong> was KI-Agenten heute im Marketing leisten, live gezeigt an echten Beispielen</span><span class="en-only"><strong>From assistant to agent:</strong> what AI agents deliver in marketing today, shown live with real examples</span></li><li><span class="de-only"><strong>Orchestrierung schlägt Einzeltool:</strong> warum das Zusammenspiel von Agenten, Daten und Menschen den Unterschied macht</span><span class="en-only"><strong>Orchestration beats the single tool:</strong> why the interplay of agents, data and people makes the difference</span></li><li><span class="de-only"><strong>Der Fahrplan für Ihr Team:</strong> die ersten drei Use Cases, klare Guardrails und wie aus Piloten Routine wird</span><span class="en-only"><strong>The roadmap for your team:</strong> the first three use cases, clear guardrails and how pilots become routine</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Marketing-, Digital- und Vertriebsteams, Fachkonferenzen</span><span class="en-only">Marketing, digital and sales teams, industry conferences</span></p>
+          </article>
+          <article class="sig">
+            <div class="sig__kicker">Keynote 03</div>
+            <h3 class="sig__title"><span class="de-only">Future-Proof-Marketing-Organisation.</span><span class="en-only">The Future-Proof Marketing Organization.</span></h3>
+            <p class="sig__sub"><span class="de-only">Teams, Prozesse und Tech-Stack für die nächste Marktphase</span><span class="en-only">Teams, processes and tech stack for the next market phase</span></p>
+            <p class="sig__text"><span class="de-only">KI verändert nicht nur Tools, sondern Rollen, Abläufe und Budgets. Die Keynote zeigt, wie Sie Ihre Marketing-Organisation so umbauen, dass sie schneller lernt, effizienter liefert und auch in der nächsten Marktphase vorne bleibt.</span><span class="en-only">AI changes not only tools but roles, workflows and budgets. The keynote shows how to rebuild your marketing organization so it learns faster, delivers more efficiently and stays ahead in the next market phase.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only"><strong>Neue Rollen, neue Skills:</strong> welche Profile das Marketing der nächsten Jahre braucht und welche Aufgaben wegfallen</span><span class="en-only"><strong>New roles, new skills:</strong> which profiles marketing will need in the coming years and which tasks disappear</span></li><li><span class="de-only"><strong>Ein System statt Silos:</strong> wie Prozesse, Daten und MarTech-Stack zu einem Marketing Operating System zusammenwachsen</span><span class="en-only"><strong>One system instead of silos:</strong> how processes, data and the MarTech stack grow into a marketing operating system</span></li><li><span class="de-only"><strong>Die richtige Reihenfolge:</strong> ein klarer Fahrplan für den Umbau, vom ersten Quick Win bis zur neuen Struktur</span><span class="en-only"><strong>The right sequence:</strong> a clear roadmap for the transformation, from the first quick win to the new structure</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Führungskreise, CMO-Runden, Management-Tagungen</span><span class="en-only">Leadership teams, CMO circles, management meetings</span></p>
+          </article>
+          <article class="sig">
+            <div class="sig__kicker">Keynote 04</div>
+            <h3 class="sig__title">From Zero to Customer Love.</h3>
+            <p class="sig__sub"><span class="de-only">Marketing in Startups vor dem Product-Market-Fit</span><span class="en-only">Marketing in early-stage startups</span></p>
+            <p class="sig__text"><span class="de-only">Wenig Geld, kleines Team, keine Marke, noch kein Vertrauen: Marketing vor dem Product-Market-Fit funktioniert anders als danach. Erst lernen und validieren, dann systematisieren und skalieren. Die Keynote zeigt, wie Startups ihre ersten Kunden gewinnen, mit Beispielen von Tinder bis RelayApp.</span><span class="en-only">Little money, a small team, no brand and no trust yet: marketing before product-market fit works differently than after it. Learn and validate first, then systematize and scale. This keynote shows how startups win their first customers, with examples from Tinder to RelayApp.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only"><strong>Get to the core:</strong> das Problem wirklich verstehen und validieren, bevor das Marketing startet</span><span class="en-only"><strong>Get to the core:</strong> truly understand and validate the problem before marketing starts</span></li><li><span class="de-only"><strong>Do things that don't scale:</strong> kleiner Startmarkt, direkter Draht zu den ersten Nutzern, Sales first und Founder-led Marketing</span><span class="en-only"><strong>Do things that don't scale:</strong> a small starting market, direct contact with first users, sales first and founder-led marketing</span></li><li><span class="de-only"><strong>Keep it simple, AI first:</strong> ein bis zwei Kanäle richtig statt zehn mittelmäßig, und KI als Hebel für ein kleines Team</span><span class="en-only"><strong>Keep it simple, AI first:</strong> one or two channels done right instead of ten done poorly, and AI as leverage for a small team</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Gründerinnen und Gründer, Startup-Teams, Inkubatoren, Investoren-Events</span><span class="en-only">Founders, startup teams, incubators, investor events</span></p>
+          </article>
+          <article class="sig">
+            <div class="sig__kicker">Keynote 05</div>
+            <h3 class="sig__title">Automate Your Business Fast.</h3>
+            <p class="sig__sub"><span class="de-only">Der Weg zum AI-first-Unternehmen</span><span class="en-only">Becoming an AI-first company</span></p>
+            <p class="sig__text"><span class="de-only">Die meisten Unternehmen nutzen nur einen Bruchteil dessen, was KI heute kann. Dabei entstehen Websites, Apps und Workflows inzwischen in Stunden statt Monaten. Die Keynote zeigt, wie Sie Prozesse schnell automatisieren, welche Werkzeuge sich bewähren und wo der Mensch unverzichtbar bleibt.</span><span class="en-only">Most companies use only a fraction of what AI can do today, while websites, apps and workflows now take hours instead of months. This keynote shows how to automate processes fast, which tools prove themselves and where people remain indispensable.</span></p>
+            <div class="sig__label"><span class="de-only">Ihr Publikum nimmt mit</span><span class="en-only">Your audience takes away</span></div>
+            <ul class="sig__list"><li><span class="de-only"><strong>Wo sich Automatisierung lohnt:</strong> die Prozesse finden, die am meisten Zeit fressen und sich am schnellsten automatisieren lassen</span><span class="en-only"><strong>Where automation pays off:</strong> finding the processes that eat the most time and are quickest to automate</span></li><li><span class="de-only"><strong>Bauen statt warten:</strong> Workflows und Tools mit KI und No-Code in wenigen Stunden, live gezeigt</span><span class="en-only"><strong>Build instead of wait:</strong> workflows and tools with AI and no-code in a few hours, shown live</span></li><li><span class="de-only"><strong>Vom Experiment zum System:</strong> Verantwortung, Qualität und ein Fahrplan für die ersten 90 Tage</span><span class="en-only"><strong>From experiment to system:</strong> ownership, quality and a roadmap for the first 90 days</span></li></ul>
+            <p class="sig__for"><strong><span class="de-only">Ideal für:</span><span class="en-only">Ideal for:</span></strong> <span class="de-only">Mittelstand, Unternehmerabende, Digital- und Startup-Events</span><span class="en-only">Mid-sized companies, business leader evenings, digital and startup events</span></p>
+          </article>
+          <article class="sig sig--custom">
+            <div class="sig__kicker"><span class="de-only">Maßgeschneidert</span><span class="en-only">Tailor-made</span></div>
+            <h3 class="sig__title"><span class="de-only">Ihre individuelle Keynote.</span><span class="en-only">Your individual keynote.</span></h3>
+            <p class="sig__sub"><span class="de-only">Ihr Thema, Ihre Branche, Ihr Publikum</span><span class="en-only">Your topic, your industry, your audience</span></p>
+            <p class="sig__text"><span class="de-only">Sie haben ein eigenes Thema oder einen besonderen Anlass? Ich entwickle eine Keynote maßgeschneidert für Ihr Unternehmen und Ihre Fragen rund um die Zukunft des Marketings: KI, MarTech, Automatisierung und neues Kundenverhalten, übersetzt in Ihre Welt.</span><span class="en-only">Do you have your own topic or a special occasion? I develop a keynote tailored to your company and your questions on the future of marketing: AI, MarTech, automation and new customer behavior, translated into your world.</span></p>
+            <a href="#kontakt" class="btn btn--blue btn--md sig__cta" data-choose="Keynote"><span class="de-only">Individuelle Keynote anfragen</span><span class="en-only">Request a custom keynote</span> <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <p class="note note--topics"><span class="de-only">Weitere Themen auf Anfrage: MarTech &amp; Marketing Automation, Generative Engine Optimization, Marketing-Datenstrategie.</span><span class="en-only">Further topics on request: MarTech &amp; marketing automation, Generative Engine Optimization, marketing data strategy.</span></p>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="speaker-kit">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow"><span class="de-only">Für Veranstalter</span><span class="en-only">For organizers</span></div>
+          <h2 class="display lead-block__title">Speaker-Kit.</h2>
+          <p class="lead-block__text"><span class="de-only">Alles für Programmheft, Website und Ankündigung. Zum Kopieren und Herunterladen.</span><span class="en-only">Everything for your program, website and announcement. Ready to copy and download.</span></p>
+        </div>
+        <div class="kit">
+          <div class="kit__bio">
+            <div class="kit__label"><span class="de-only">Kurzbio</span><span class="en-only">Short bio</span></div>
+            <p class="kit__text" id="kit-bio"><span class="de-only">Prof. Dr. Andreas Fuchs ist Professor für Marketing und Digitales Business an der Technischen Hochschule Würzburg-Schweinfurt sowie Lehrbeauftragter an der Universität Bern und der European Business School Reutlingen. Er ist führender Experte für Marketing-Technologie, Marketing-Automatisierung und Künstliche Intelligenz. Als Keynote Speaker, Bestsellerautor und Herausgeber von Future of Marketing (futureofmarketing.de), einem der bekanntesten Marketing-Newsletter auf Substack, verbindet er akademische Tiefe mit unternehmerischer Praxis. Zuvor gründete er ein Startup im Bereich Prozessautomatisierung und bekleidete leitende Positionen in Marketing und Vertrieb bei einem führenden deutschen Technologiekonzern.</span><span class="en-only">Prof. Dr. Andreas Fuchs is Professor of Marketing and Digital Business at the Technical University of Applied Sciences Würzburg-Schweinfurt and a lecturer at the University of Bern and the European Business School Reutlingen. He is a leading expert in marketing technology, marketing automation and artificial intelligence. As a keynote speaker, bestselling author and publisher of Future of Marketing (futureofmarketing.de), one of the best-known marketing newsletters on Substack, he combines academic depth with entrepreneurial practice. He previously founded a process automation startup and held senior positions in marketing and sales at a leading German technology group.</span></p>
+            <button type="button" class="btn btn--blue btn--md" data-copy="kit-bio"><span class="de-only">Bio kopieren</span><span class="en-only">Copy bio</span></button>
+            <span class="kit__copied" data-copied role="status"></span>
+          </div>
+          <div class="kit__photos">
+            <div class="kit__label"><span class="de-only">Pressefotos</span><span class="en-only">Press photos</span></div>
+            <a class="kit__photo" href="/presse/andreas-fuchs-portrait.jpg" download>
+              <img src="/img/about.webp" alt="Porträt Prof. Dr. Andreas Fuchs" loading="lazy" width="1024" height="1024">
+              <span><span class="de-only">Porträt · JPG</span><span class="en-only">Portrait · JPG</span> ↓</span>
+            </a>
+            <a class="kit__photo" href="/presse/andreas-fuchs-buehne-portrait.jpg" download>
+              <img src="/img/press-stage-thumb.webp" alt="Prof. Dr. Andreas Fuchs auf der Bühne" loading="lazy" width="600" height="600">
+              <span><span class="de-only">Bühne · JPG · Foto: Stefan Bausewein</span><span class="en-only">On stage · JPG · Photo: Stefan Bausewein</span> ↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================== WORKSHOPS ================== -->
+  <div data-route="workshops" class="is-active">
+    <section class="subhero subhero--workshops">
+      <img class="subhero__photo" src="/img/workshops.webp" alt="Workshop mit Prof. Dr. Andreas Fuchs" width="1800" height="1038" loading="lazy">
+      <div class="subhero__scrim"></div>
+      <div class="wrap">
+        <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 02 · Workshops &amp; Trainings</span><span class="en-only">Format 02 · Workshops &amp; trainings</span></div>
+        <h1 class="display subhero__title"><span class="de-only">Vom Impuls zur Roadmap. Im Team.</span><span class="en-only">From impulse to roadmap. As a team.</span></h1>
+        <p class="subhero__lead"><span class="de-only">Halb- oder ganztägig, inhouse oder remote, im kleinen Kreis an runden Tischen: Strategie-Workshops, die aus dem Impuls eine Roadmap machen, und Hands-on-Trainings, die Ihre Mitarbeitenden befähigen, KI selbst einzusetzen.</span><span class="en-only">Half- or full-day, in-house or remote, in small groups at round tables: strategy workshops that turn the impulse into a roadmap, and hands-on trainings that enable your people to use AI themselves.</span></p>
+        <a href="#kontakt" class="btn btn--white btn--lg" data-choose="Workshop"><span class="de-only">Workshop anfragen</span><span class="en-only">Request a workshop</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="split">
+          <img class="split__photo" src="/img/workshop-tables.webp" alt="Workshop an runden Tischen mit Prof. Dr. Andreas Fuchs" width="1036" height="583" loading="lazy">
+          <div>
+            <h2 class="display block-title"><span class="de-only">Strategie-Workshops.</span><span class="en-only">Strategy workshops.</span></h2>
+            <ul class="ws-list"><li><strong><span class="de-only">KI-Use-Case-Workshop</span><span class="en-only">AI use case workshop</span></strong> <span class="ws__res">→ <span class="de-only">priorisierte Use-Case-Roadmap</span><span class="en-only">prioritized use case roadmap</span></span></li><li><strong><span class="de-only">MarTech-Stack &amp; Orchestrierung</span><span class="en-only">MarTech stack &amp; orchestration</span></strong> <span class="ws__res">→ <span class="de-only">Zielbild für Stack und Prozesse</span><span class="en-only">target picture for stack and processes</span></span></li><li><strong><span class="de-only">Marketing-Datenstrategie</span><span class="en-only">Marketing data strategy</span></strong> <span class="ws__res">→ <span class="de-only">Datenmodell, Ownership, nächste Schritte</span><span class="en-only">data model, ownership, next steps</span></span></li><li><strong><span class="de-only">Agentensysteme bauen (Hands-on)</span><span class="en-only">Building agent systems (hands-on)</span></strong> <span class="ws__res">→ <span class="de-only">Ihr Team baut an einem Tag den ersten Marketing-Agenten auf eigenen Daten</span><span class="en-only">your team builds its first marketing agent on your own data in one day</span></span></li><li><strong><span class="de-only">Protect, Scale, Automate</span><span class="en-only">Protect, scale, automate</span></strong> <span class="ws__res">→ <span class="de-only">Aufgabenlandkarte: was Menschen schützen, was Agenten skalieren, was wegfällt</span><span class="en-only">task map: what humans protect, what agents scale, what goes</span></span></li><li><strong><span class="de-only">KI-Content-Engine</span><span class="en-only">AI content engine</span></strong> <span class="ws__res">→ <span class="de-only">automatisierter Workflow von der Idee bis zum fertigen Post</span><span class="en-only">automated workflow from idea to published post</span></span></li><li><strong>Generative Engine Optimization</strong> <span class="ws__res">→ <span class="de-only">Maßnahmen, damit KI-Suchen Ihre Marke finden</span><span class="en-only">actions so AI search finds your brand</span></span></li></ul>
+            <p class="note"><span class="de-only">Jeder Workshop endet mit einem greifbaren Ergebnis. Inhalte werden auf Reifegrad und Branche Ihres Teams zugeschnitten.</span><span class="en-only">Every workshop ends with a tangible outcome. Content is tailored to your team's maturity and industry.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow"><span class="de-only">Trainings &amp; Enablement</span><span class="en-only">Trainings &amp; enablement</span></div>
+          <h2 class="display lead-block__title"><span class="de-only">Ihre Mitarbeitenden lernen, KI selbst einzusetzen.</span><span class="en-only">Your people learn to use AI themselves.</span></h2>
+          <p class="lead-block__text"><span class="de-only">Ganz konkrete Schulungen statt Theorie: Ihre Teams arbeiten im Training an eigenen Aufgaben und gehen mit Ergebnissen raus, nicht mit Folien.</span><span class="en-only">Concrete training instead of theory: your teams work on their own tasks during the session and leave with results, not slides.</span></p>
+        </div>
+        <div class="card-grid">
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">KI-Potenziale erkennen</span><span class="en-only">Spotting AI potential</span></h3>
+            <p class="card__text"><span class="de-only">Wo lohnt sich KI in Ihrem Marketing wirklich? Ihre Teams lernen, Use Cases systematisch zu finden und nach Wert und Machbarkeit zu priorisieren.</span><span class="en-only">Where does AI genuinely pay off in your marketing? Your teams learn to find use cases systematically and prioritize them by value and feasibility.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">KI im Unternehmen einsetzen</span><span class="en-only">Putting AI to work</span></h3>
+            <p class="card__text"><span class="de-only">Vom Pilotprojekt in den Arbeitsalltag: Prozesse, Guardrails und Rollen, damit KI-Einsatz im Team skaliert statt in Einzelinitiativen zu versanden.</span><span class="en-only">From pilot to daily practice: processes, guardrails and roles so AI adoption scales across the team instead of fizzling out in one-off initiatives.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">KI-Agenten bauen: hands-on</span><span class="en-only">Building AI agents: hands-on</span></h3>
+            <p class="card__text"><span class="de-only">Schritt für Schritt zum ersten eigenen Agenten: Ihre Teams bauen im Training funktionierende Agenten für echte Marketing-Aufgaben.</span><span class="en-only">Step by step to your first agent: in the training, your teams build working agents for real marketing tasks.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Claude &amp; Co. im Arbeitsalltag</span><span class="en-only">Claude &amp; co. in daily work</span></h3>
+            <p class="card__text"><span class="de-only">Praktischer Einsatz moderner KI-Tools: von wirksamem Prompting bis zu wiederverwendbaren Workflows für Content, Analyse und Kampagnen.</span><span class="en-only">Practical use of modern AI tools: from effective prompting to reusable workflows for content, analysis and campaigns.</span></p>
+          </div>
+        </div>
+        <p class="note" style="margin-top:24px;"><span class="de-only">Alle Trainings auch als Serie oder Bootcamp buchbar. Niveau von Einsteiger bis Power-User.</span><span class="en-only">All trainings can also be booked as a series or bootcamp, from beginner to power user.</span></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================== COACHING ================== -->
+  <div data-route="coaching">
+    <section class="subhero subhero--coaching">
+      <img class="subhero__photo" src="/img/coaching.webp" alt="Prof. Dr. Andreas Fuchs" width="1024" height="1024" loading="lazy">
+      <div class="subhero__scrim"></div>
+      <div class="wrap">
+        <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Format 03 · Coaching</span><span class="en-only">Format 03 · Coaching</span></div>
+        <h1 class="display subhero__title"><span class="de-only">Sparring für die großen<br>Marketing-Entscheidungen.</span><span class="en-only">Sparring for the big<br>marketing decisions.</span></h1>
+        <p class="subhero__lead"><span class="de-only">Für CMOs, Marketing-Leader und Gründer, die gerade vor einer großen Weichenstellung stehen: KI-Strategie, MarTech-Stack, Organisation. Sie bekommen einen unabhängigen Sparringspartner, der Forschung und Praxis zusammenbringt und Ihnen ehrlich sagt, was funktioniert. Zwei Formate: die Power Hour für die eine konkrete Frage, das begleitende Coaching für den Umbau.</span><span class="en-only">For CMOs, marketing leaders and founders facing a major decision: AI strategy, MarTech stack, organization. You get an independent sparring partner who combines research and practice and tells you honestly what works. Two formats: the Power Hour for that one concrete question, ongoing coaching for the transformation.</span></p>
+        <div class="offer-grid">
+          <div class="offer offer--light">
+            <div class="offer__kicker">Power Hour</div>
+            <h3 class="offer__title"><span class="de-only">Eine Frage. 60 Minuten. Ein Plan.</span><span class="en-only">One question. 60 minutes. One plan.</span></h3>
+            <p class="offer__text"><span class="de-only">Die fokussierte, hochwirksame Einzelsession: Wir arbeiten direkt an Ihrer konkreten Frage: Tool-Entscheidung, Stack, Automatisierung, Organisation. Sie gehen mit einem schriftlichen Plan raus.</span><span class="en-only">The focused, high-impact single session: we work directly on your concrete question: tool decision, stack, automation, organization. You leave with a written plan.</span></p>
+            <a href="#kontakt" class="btn btn--blue btn--md" data-choose="Power Hour"><span class="de-only">Power Hour anfragen</span><span class="en-only">Request a Power Hour</span> <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="offer offer--ghost">
+            <div class="offer__kicker"><span class="de-only">Begleitendes Coaching</span><span class="en-only">Ongoing coaching</span></div>
+            <h3 class="offer__title"><span class="de-only">Über Wochen und Monate an Ihrer Seite.</span><span class="en-only">At your side for weeks and months.</span></h3>
+            <p class="offer__text"><span class="de-only">Für Vorhaben, die ein Impuls allein nicht löst: regelmäßige 1:1-Sessions, Sparring zwischen den Terminen und ein neutraler Blick von außen. So lange, bis die Veränderung steht.</span><span class="en-only">For undertakings a single impulse won't solve: regular 1:1 sessions, sparring between meetings and a neutral outside view, for as long as it takes until the change sticks.</span></p>
+            <a href="#kontakt" class="btn btn--white btn--md" data-choose="Coaching"><span class="de-only">Coaching anfragen</span><span class="en-only">Enquire about coaching</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="lead-block">
+          <div class="eyebrow lead-block__eyebrow"><span class="de-only">Begleitendes Coaching</span><span class="en-only">Ongoing coaching</span></div>
+          <h2 class="display lead-block__title"><span class="de-only">Woran wir arbeiten.</span><span class="en-only">What we work on.</span></h2>
+          <p class="lead-block__text"><span class="de-only">Typische Anlässe, mit denen Entscheider ins Coaching kommen. Ihr Thema definieren wir im kostenlosen Erstgespräch.</span><span class="en-only">Typical reasons decision-makers come to coaching. We define your topic in a free initial conversation.</span></p>
+        </div>
+        <div class="flagship">
+          <div class="flagship__kicker"><span class="de-only">Schwerpunkt</span><span class="en-only">Flagship topic</span></div>
+          <h3 class="flagship__title"><span class="de-only">Ein Marketing Operating System entwickeln und einführen</span><span class="en-only">Developing and introducing a Marketing Operating System</span></h3>
+          <p class="flagship__text"><span class="de-only">Das Betriebssystem für Ihr Marketing: von der Strategie über Governance &amp; Trust bis zur Orchestrierungsschicht über Agenten und Tools. Wir entwickeln es für Ihre Organisation und führen es gemeinsam ein, bis es trägt.</span><span class="en-only">The operating system for your marketing: from strategy through governance &amp; trust to the orchestration layer above agents and tools. We develop it for your organization and introduce it together until it holds.</span></p>
+        </div>
+        <div class="card-grid">
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Agenten-Orchestrierung</span><span class="en-only">Agent orchestration</span></h3>
+            <p class="card__text"><span class="de-only">Agenten sind Commodity. Orchestrierung ist die strategische Disziplin, die daraus Vorsprung macht. Wir klären: Was läuft, durch wen, in welcher Reihenfolge.</span><span class="en-only">Agents are commodity. Orchestration is the strategic discipline that turns them into advantage. We clarify: what runs, by whom, in what order.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Die Organisation umbauen</span><span class="en-only">Restructuring the organization</span></h3>
+            <p class="card__text"><span class="de-only">Rollen, Prozesse, Skills: Wir bauen Ihre Marketing-Organisation so um, dass sie der nächsten Marktphase standhält, von der Zielstruktur bis zur Befähigung des Teams.</span><span class="en-only">Roles, processes, skills: we rebuild your marketing organization to hold up in the next market phase, from target structure to enabling the team.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Datenstrategie</span><span class="en-only">Data strategy</span></h3>
+            <p class="card__text"><span class="de-only">Wer die Organisation umbaut, braucht das Datenfundament dazu: Datenmodell, Ownership und Qualität, damit KI und Automatisierung auf verlässlicher Basis arbeiten.</span><span class="en-only">Rebuilding the organization needs the data foundation to match: data model, ownership and quality, so AI and automation work on a reliable base.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Systemarchitektur &amp; Technologieentscheidungen</span><span class="en-only">System architecture &amp; technology decisions</span></h3>
+            <p class="card__text"><span class="de-only">Den MarTech-Stack architektonisch sauber aufstellen und bei Tool- und Plattformentscheidungen sicher wählen. Neutral, ohne Agentur- oder Anbieterinteressen.</span><span class="en-only">Getting the MarTech stack architecturally right and choosing tools and platforms with confidence. Neutral, with no agency or vendor interests.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Die KI-Roadmap umsetzen</span><span class="en-only">Executing the AI roadmap</span></h3>
+            <p class="card__text"><span class="de-only">Von der Strategie zur messbaren Umsetzung: Wir priorisieren Quartal für Quartal, räumen Blockaden aus und halten das Tempo, auch wenn das Tagesgeschäft drückt.</span><span class="en-only">From strategy to measurable execution: we prioritize quarter by quarter, clear blockers and keep up the pace, even when daily business bites.</span></p>
+          </div>
+          <div class="card">
+            <h3 class="card__title"><span class="de-only">Als Marketing-Leader wachsen</span><span class="en-only">Growing as a marketing leader</span></h3>
+            <p class="card__text"><span class="de-only">Führen im KI-Zeitalter: Prioritäten setzen, das Team mitnehmen, gegenüber Geschäftsführung und Vorstand überzeugend argumentieren.</span><span class="en-only">Leading in the AI era: setting priorities, bringing the team along, making the case convincingly to executive leadership and the board.</span></p>
+          </div>
+        </div>
+        <p class="note" style="margin-top:24px;"><span class="de-only">Rahmen: monatliche oder 14-tägige Sessions · Dauer nach Bedarf · remote oder vor Ort · zwischen den Terminen erreichbar.</span><span class="en-only">Format: monthly or biweekly sessions · duration as needed · remote or on site · reachable between sessions.</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="display section-title section-title--mb"><span class="de-only">So läuft die Power Hour.</span><span class="en-only">How the Power Hour works.</span></h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step__num">01</div>
+            <h3 class="step__title"><span class="de-only">Ihre Frage vorab</span><span class="en-only">Your question up front</span></h3>
+            <p class="step__text"><span class="de-only">Sie schicken mir vorab Ihre konkrete Fragestellung und den Kontext. So starten wir ohne Aufwärmphase.</span><span class="en-only">You send me your specific question and context in advance, so we start without a warm-up phase.</span></p>
+          </div>
+          <div class="step">
+            <div class="step__num">02</div>
+            <h3 class="step__title"><span class="de-only">60 fokussierte Minuten</span><span class="en-only">60 focused minutes</span></h3>
+            <p class="step__text"><span class="de-only">Wir arbeiten direkt an Ihrem Fall: Tool-Auswahl, Stack-Entscheidung, Organisations- oder Automatisierungsfrage.</span><span class="en-only">We work directly on your case: tool selection, stack decision, organization or automation question.</span></p>
+          </div>
+          <div class="step">
+            <div class="step__num">03</div>
+            <h3 class="step__title"><span class="de-only">Ein klarer Plan</span><span class="en-only">One clear plan</span></h3>
+            <p class="step__text"><span class="de-only">Sie gehen mit konkreten nächsten Schritten für das kommende Quartal heraus, schriftlich zusammengefasst.</span><span class="en-only">You leave with concrete next steps for the coming quarter, summarized in writing.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================== BÜCHER ================== -->
+  <div data-route="buecher">
+    <section class="subhero subhero--books">
+      <div class="wrap">
+        <div class="eyebrow eyebrow-line subhero__eyebrow"><span class="de-only">Bücher</span><span class="en-only">Books</span></div>
+        <h1 class="display subhero__title"><span class="de-only">Die Zukunft des Marketings. Zum Nachlesen.</span><span class="en-only">The future of marketing. In writing.</span></h1>
+        <p class="subhero__lead"><span class="de-only">Das Fachbuch zu MarTech, KI und Automatisierung: über 20.000 Downloads der deutschen Ausgabe, und als englische Ausgabe „MarTech, AI and Automation“ bei Springer Gabler.</span><span class="en-only">The book on MarTech, AI and automation: over 20,000 downloads of the German edition, and in English as “MarTech, AI and Automation” with Springer Gabler.</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="books-grid">
+          <div class="book-panel">
+            <img loading="lazy" src="/img/book-martech-ki-de.webp" alt="MarTech, KI und Automatisierung, Buchcover">
+            <div class="book-panel__body">
+              <div class="book-panel__kicker"><span class="de-only">Deutsche Ausgabe</span><span class="en-only">German edition</span></div>
+              <h2 class="book-panel__title">MarTech, KI und Automatisierung</h2>
+              <p class="book-panel__text"><span class="de-only">Die Zukunft des Marketings: Marketingtechnologie verstehen, anwenden und skalieren.</span><span class="en-only">The future of marketing: understanding, applying and scaling marketing technology.</span></p>
+              <div class="book-panel__meta">Springer Gabler · 20.000+ Downloads</div>
+            </div>
+            <a href="https://link.springer.com/book/10.1007/978-3-658-48076-9" target="_blank" rel="noopener" class="btn btn--blue"><span class="de-only">Bei Springer ansehen</span><span class="en-only">View on Springer</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="book-panel">
+            <img loading="lazy" src="/img/book-martech-ai-en.webp" alt="MarTech, AI and Automation, book cover">
+            <div class="book-panel__body">
+              <div class="book-panel__kicker"><span class="de-only">Englische Ausgabe</span><span class="en-only">English edition</span></div>
+              <h2 class="book-panel__title">MarTech, AI and Automation</h2>
+              <p class="book-panel__text"><span class="de-only">The Future of Marketing: die internationale Ausgabe des Standardwerks.</span><span class="en-only">The Future of Marketing: the international edition.</span></p>
+              <div class="book-panel__meta"><span class="de-only">Springer Gabler · 2026</span><span class="en-only">Springer Gabler · 2026</span></div>
+            </div>
+            <a href="https://link.springer.com/book/9783658511654" target="_blank" rel="noopener" class="btn btn--blue"><span class="de-only">Bei Springer ansehen</span><span class="en-only">View on Springer</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- ================== IMPRESSUM ================== -->
+  <div data-route="impressum">
+    <section class="legal">
+      <div class="wrap">
+        <h1>Impressum</h1>
+        <p class="legal__note en-only">This legal notice is provided in German, as required by German law.</p>
+        <h2>Angaben gemäß § 5 DDG</h2>
+        <p>Prof. Dr. Andreas Fuchs</p>
+        <h2>Kontakt</h2>
+        <p>E-Mail: <a href="mailto:andreas@futureofmarketing.de">andreas@futureofmarketing.de</a></p>
+        <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <p>Prof. Dr. Andreas Fuchs</p>
+        <h2>Bildnachweis</h2>
+        <p>Fotos von den B2B Communication Days 2026: Stefan Bausewein.</p>
+        <h2>Haftung für Links</h2>
+        <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen entferne ich derartige Links umgehend.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================== DATENSCHUTZ ================== -->
+  <div data-route="datenschutz">
+    <section class="legal">
+      <div class="wrap">
+        <h1>Datenschutz&shy;erklärung</h1>
+        <p class="legal__note en-only">This privacy policy is provided in German.</p>
+        <h2>1. Verantwortlicher</h2>
+        <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist Prof. Dr. Andreas Fuchs (siehe <a href="/impressum/">Impressum</a>), E-Mail: <a href="mailto:andreas@futureofmarketing.de">andreas@futureofmarketing.de</a>.</p>
+        <h2>2. Hosting und Server-Logfiles</h2>
+        <p>Diese Website wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit des Abrufs, abgerufene Datei und Browser-Informationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung). Eine Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework, dem GitHub angehört. Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+        <h2>3. Keine Cookies, kein Tracking</h2>
+        <p>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Tools. Die Schriftarten werden lokal von diesem Server geladen, es findet kein Abruf bei Google statt.</p>
+        <h2>4. Anfrageformular und Kontakt per E-Mail</h2>
+        <p>Wenn Sie das Anfrageformular nutzen, werden Ihre Angaben (Name, E-Mail-Adresse, gewähltes Format, Ihre Nachricht) über den Dienst Web3Forms an mich per E-Mail weitergeleitet. Web3Forms speichert die Inhalte nach eigenen Angaben nicht dauerhaft. Weitere Informationen: <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Datenschutzhinweise von Web3Forms</a>. Wenn Sie mir direkt schreiben, verarbeite ich Ihre Angaben ebenfalls nur zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen). Die Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+        <h2>5. Video</h2>
+        <p>Das Video auf der Startseite wird von diesem Server geladen. Es werden keine Daten an Videoplattformen übertragen.</p>
+        <h2>6. Newsletter-Anmeldung</h2>
+        <p>Der Newsletter „Future of Marketing“ wird über Substack (Substack Inc., San Francisco, USA) versendet. Wenn Sie sich über das Formular auf dieser Website anmelden, wird Ihre E-Mail-Adresse direkt an Substack übermittelt und dort verarbeitet (Art. 6 Abs. 1 lit. a DSGVO). Es gelten die <a href="https://substack.com/privacy" target="_blank" rel="noopener">Datenschutzrichtlinie von Substack</a>. Eine Abmeldung ist jederzeit über den Link in jeder Ausgabe möglich.</p>
+        <h2>7. Externe Links</h2>
+        <p>Diese Website verlinkt auf externe Angebote, etwa den Newsletter auf Substack, LinkedIn und Springer. Erst wenn Sie einen solchen Link anklicken, werden Daten an den jeweiligen Anbieter übertragen; dort gelten dessen Datenschutzbestimmungen.</p>
+        <h2>8. Ihre Rechte</h2>
+        <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Wenden Sie sich für Ihre Anliegen gern an die oben genannte E-Mail-Adresse.</p>
+        <p>Stand: Dezember 2026</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ KONTAKT (alle Seiten) ============ -->
+  <section id="kontakt" class="contact">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow contact__eyebrow"><span class="de-only">Kontakt</span><span class="en-only">Contact</span></div>
+        <h2 class="display contact__title"><span class="de-only">Prof. Fuchs für Ihre<br>Veranstaltung anfragen.</span><span class="en-only">Book Prof. Fuchs<br>for your event.</span></h2>
+        <p class="contact__lead"><span class="de-only">Erzählen Sie mir kurz von Ihrem Event oder Ihrem Vorhaben. Den Rest klären wir persönlich.</span><span class="en-only">Tell me briefly about your event or your plans. We'll sort out the rest personally.</span></p>
+      </div>
+      <div class="form-card">
+        <div class="form-card__top">
+          <div class="form-card__kicker"><span class="de-only">Anfrage</span><span class="en-only">Enquiry</span></div>
+          <div class="form-card__step"><span class="de-only">Schritt <span data-step-num>1</span> von 2</span><span class="en-only">Step <span data-step-num>1</span> of 2</span></div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div data-form-step="1">
+          <div class="form-card__q"><span class="de-only">Was planen Sie?</span><span class="en-only">What are you planning?</span></div>
+          <div class="opt-list">
+            <button type="button" class="opt" data-choose="Keynote">
+              <span class="opt__body"><span class="opt__title">Keynote</span><span class="opt__text"><span class="de-only">Vortrag für Konferenz oder Event</span><span class="en-only">Talk for a conference or event</span></span></span>
+              <span aria-hidden="true" class="opt__arrow">→</span>
+            </button>
+            <button type="button" class="opt" data-choose="Workshop">
+              <span class="opt__body"><span class="opt__title">Workshop</span><span class="opt__text"><span class="de-only">Halb- oder ganztägig, mit Ihrem Team</span><span class="en-only">Half- or full-day, with your team</span></span></span>
+              <span aria-hidden="true" class="opt__arrow">→</span>
+            </button>
+            <button type="button" class="opt" data-choose="Power Hour">
+              <span class="opt__body"><span class="opt__title">Power Hour</span><span class="opt__text"><span class="de-only">Fokussierte 1:1-Session, 60 Minuten</span><span class="en-only">Focused 1:1 session, 60 minutes</span></span></span>
+              <span aria-hidden="true" class="opt__arrow">→</span>
+            </button>
+            <button type="button" class="opt" data-choose="Coaching">
+              <span class="opt__body"><span class="opt__title">Coaching</span><span class="opt__text"><span class="de-only">Begleitend, über mehrere Monate</span><span class="en-only">Ongoing, over several months</span></span></span>
+              <span aria-hidden="true" class="opt__arrow">→</span>
+            </button>
+            <button type="button" class="opt opt--other" data-choose="Other">
+              <span><span class="de-only">Etwas anderes, z. B. Panel oder Moderation</span><span class="en-only">Something else, e.g. a panel or moderation</span></span>
+              <span aria-hidden="true" class="opt__arrow">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div data-form-step="2" class="is-hidden">
+          <div class="anim">
+            <div class="form-step2__q"><span class="de-only">Fast geschafft.</span><span class="en-only">Almost there.</span></div>
+            <div class="form-chip-row">
+              <span class="form-chip" data-format-label></span>
+              <button type="button" class="link-change" data-form-back><span class="de-only">ändern</span><span class="en-only">change</span></button>
+            </div>
+            <form data-inq-form>
+              <div class="field-row">
+                <label class="field field--row"><span class="de-only"><span>Ihr Name <span class="req" aria-hidden="true">*</span></span></span><span class="en-only"><span>Your name <span class="req" aria-hidden="true">*</span></span></span><input id="inq-name" type="text" autocomplete="name" required></label>
+                <label class="field field--row"><span class="de-only"><span>Ihre E-Mail <span class="req" aria-hidden="true">*</span></span></span><span class="en-only"><span>Your email <span class="req" aria-hidden="true">*</span></span></span><input id="inq-email" type="email" autocomplete="email" required></label>
+              </div>
+              <label class="field" data-field-date><span class="de-only">Datum &amp; Ort oder ein Zeitkorridor</span><span class="en-only">Date &amp; location or a time window</span><input id="inq-date" type="text"></label>
+              <label class="field is-hidden" data-field-goal><span class="de-only">Welches Ziel wollen Sie erreichen?</span><span class="en-only">What goal do you want to achieve?</span><input id="inq-goal" type="text" placeholder="z. B. Marketing Operating System einführen"></label>
+              <label class="field"><span class="de-only">Ihre Nachricht</span><span class="en-only">Your message</span><textarea id="inq-msg" rows="3"></textarea></label>
+              <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <label class="consent"><input type="checkbox" id="inq-consent" required> <span><span class="de-only">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</span><span class="en-only">I agree that my details are processed to handle this enquiry. See the <a href="/datenschutz/">privacy policy</a>.</span></span></label>
+              <p class="form-req"><span class="req">*</span> <span class="de-only">Pflichtfeld</span><span class="en-only">Required</span></p>
+              <button type="submit" class="btn btn--blue form-send"><span class="de-only">Anfrage senden</span><span class="en-only">Send enquiry</span></button>
+            </form>
+            <p class="form-status is-hidden" data-form-status role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="form-foot">
+          <span><span class="de-only">Antwort i.&nbsp;d.&nbsp;R. innerhalb von 48 Stunden · Deutsch &amp; Englisch · deutschlandweit &amp; remote</span><span class="en-only">Reply usually within 48 hours · German &amp; English · across Germany &amp; remote</span></span>
+          <span><span class="de-only">Direkt per E-Mail: </span><span class="en-only">Email directly: </span><a href="mailto:andreas@futureofmarketing.de">andreas@futureofmarketing.de</a></span>
+          <a href="https://www.linkedin.com/in/prof-andreas-fuchs/" target="_blank" rel="noopener"><span class="de-only">Oder auf LinkedIn vernetzen</span><span class="en-only">Or connect on LinkedIn</span> ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-brand">
+        <span class="footer-brand__name">Future of Marketing</span>
+        <span class="footer-brand__sub">Decoded. · Prof. Dr. Andreas Fuchs</span>
+      </div>
+      <div class="footer-links">
+        <a href="/keynotes/">Keynotes</a>
+        <a href="/workshops/">Workshops</a>
+        <a href="/coaching/">Coaching</a>
+        <a href="/#/ueber"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+        <a href="/buecher/"><span class="de-only">Bücher</span><span class="en-only">Books</span></a>
+        <a href="https://www.futureofmarketing.de/" target="_blank" rel="noopener">Newsletter</a>
+        <a href="https://www.linkedin.com/in/prof-andreas-fuchs/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="/impressum/"><span class="de-only">Impressum</span><span class="en-only">Legal notice</span></a>
+        <a href="/datenschutz/"><span class="de-only">Datenschutz</span><span class="en-only">Privacy</span></a>
+        <a href="/llms.txt">llms.txt</a>
+        <span class="copy">© <span data-year>2026</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+/* ==========================================================================
+   Future of Marketing - Prof. Dr. Andreas Fuchs
+   Hash routing · DE/EN toggle · two-step enquiry form (mailto)
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var CONTACT_EMAIL = 'andreas@futureofmarketing.de';
+  // Web3Forms-Zugangsschlüssel (kostenlos auf web3forms.com mit der Ziel-Adresse anlegen).
+  // Solange er leer ist, öffnet das Formular das E-Mail-Programm (mailto).
+  var WEB3FORMS_KEY = 'f30f8841-0d56-4504-8032-b1dc2b5a6532';
+  var ROUTES = ['home', 'keynotes', 'workshops', 'coaching', 'buecher', 'impressum', 'datenschutz'];
+  var body = document.body;
+
+  /* ---- routing ----------------------------------------------------------- */
+  var routeEls = {};
+  document.querySelectorAll('[data-route]').forEach(function (el) {
+    routeEls[el.getAttribute('data-route')] = el;
+  });
+
+  function showRoute(route) {
+    if (ROUTES.indexOf(route) === -1) route = 'home';
+    Object.keys(routeEls).forEach(function (key) {
+      routeEls[key].classList.toggle('is-active', key === route);
+    });
+  }
+
+  function scrollToAbout() {
+    var el = document.getElementById('ueber-mich');
+    if (el) {
+      window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - 70);
+    }
+  }
+
+  function pathRoute() {
+    var seg = location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0];
+    return ROUTES.indexOf(seg) > -1 ? seg : 'home';
+  }
+
+  function handleHash(isInitial) {
+    var h = location.hash;
+    // alte #/-Links auf echte Unterseiten umleiten
+    if (h.indexOf('#/') === 0) {
+      var r0 = h.slice(2);
+      if (r0 === 'sparring') r0 = 'coaching';
+      if (r0 && r0 !== 'home' && r0 !== 'ueber' && ROUTES.indexOf(r0) > -1) { location.replace('/' + r0 + '/'); return; }
+    }
+    if (pathRoute() !== 'home') { showRoute(pathRoute()); return; }
+    if (h.indexOf('#/') === 0) {
+      var route = h.slice(2) || 'home';
+      if (route === 'sparring') route = 'coaching';
+      if (route === 'ueber') {
+        showRoute('home');
+        setTimeout(scrollToAbout, isInitial ? 300 : 180);
+        return;
+      }
+      showRoute(route);
+      window.scrollTo(0, 0);
+    } else if (isInitial) {
+      // non-route hash (e.g. #kontakt) or no hash - default to home
+      showRoute('home');
+    }
+    // plain anchors like #kontakt fall through to the browser's default scroll
+  }
+
+  window.addEventListener('hashchange', function () { closeMenu(); handleHash(false); });
+
+  /* ---- mobile menu ------------------------------------------------------- */
+  var menuBtn = document.querySelector('.nav-toggle');
+  var menu = document.getElementById('mobile-menu');
+  function closeMenu() {
+    if (!menuBtn || !menu) return;
+    menu.hidden = true;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', isDe() ? 'Menü öffnen' : 'Open menu');
+  }
+  if (menuBtn && menu) {
+    menuBtn.addEventListener('click', function () {
+      var open = menu.hidden;
+      menu.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? (isDe() ? 'Menü schließen' : 'Close menu') : (isDe() ? 'Menü öffnen' : 'Open menu'));
+    });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  }
+
+  /* ---- language toggle --------------------------------------------------- */
+  function setLang(lang) {
+    body.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang);
+    renderFormatLabel();
+  }
+  document.querySelectorAll('[data-lang-set]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setLang(btn.getAttribute('data-lang-set'));
+    });
+  });
+
+  function isDe() { return body.getAttribute('data-lang') !== 'en'; }
+
+  /* ---- enquiry form ------------------------------------------------------ */
+  var step1 = document.querySelector('[data-form-step="1"]');
+  var step2 = document.querySelector('[data-form-step="2"]');
+  var stepNums = document.querySelectorAll('[data-step-num]');
+  var formatLabel = document.querySelector('[data-format-label]');
+  var fieldDate = document.querySelector('[data-field-date]');
+  var fieldGoal = document.querySelector('[data-field-goal]');
+  var inqForm = document.querySelector('[data-inq-form]');
+
+  var currentFormat = ''; // canonical key: Keynote | Workshop | Power Hour | Coaching | Other
+
+  function formatDisplay() {
+    if (currentFormat === 'Other') return isDe() ? 'Anderes Format' : 'Other format';
+    return currentFormat;
+  }
+
+  function renderFormatLabel() {
+    if (formatLabel) formatLabel.textContent = formatDisplay();
+  }
+
+  function setStep(step) {
+    var fbEl = document.querySelector('[data-form-status]');
+    if (fbEl) fbEl.classList.add('is-hidden');
+    step1.classList.toggle('is-hidden', step !== 1);
+    step2.classList.toggle('is-hidden', step !== 2);
+    stepNums.forEach(function (el) { el.textContent = String(step); });
+  }
+
+  function chooseFormat(format) {
+    currentFormat = format;
+    var showDate = format !== 'Power Hour' && format !== 'Coaching';
+    var showGoal = format === 'Coaching';
+    fieldDate.classList.toggle('is-hidden', !showDate);
+    fieldGoal.classList.toggle('is-hidden', !showGoal);
+    renderFormatLabel();
+    setStep(2);
+  }
+
+  document.querySelectorAll('[data-choose]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      chooseFormat(el.getAttribute('data-choose'));
+      // links (CTAs on sub-pages) carry href="#kontakt" and scroll on their own
+    });
+  });
+
+  var backBtn = document.querySelector('[data-form-back]');
+  if (backBtn) backBtn.addEventListener('click', function () { setStep(1); });
+
+  function val(id) {
+    var el = document.getElementById(id);
+    return el ? el.value.trim() : '';
+  }
+
+  if (inqForm) {
+    inqForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var de = isDe();
+      var name = val('inq-name'), email = val('inq-email');
+      var date = val('inq-date'), goal = val('inq-goal'), msg = val('inq-msg');
+      var format = formatDisplay();
+      var subject = (de ? 'Neue Anfrage: ' : 'New enquiry: ') + [format || 'Keynote', name, goal || date].filter(Boolean).join(' · ');
+      var lines = de
+        ? ['Name: ' + name, 'E-Mail: ' + email, 'Format: ' + format]
+            .concat(goal ? ['Ziel: ' + goal] : ['Datum & Ort: ' + date])
+            .concat(['', msg])
+        : ['Name: ' + name, 'Email: ' + email, 'Format: ' + format]
+            .concat(goal ? ['Goal: ' + goal] : ['Date & location: ' + date])
+            .concat(['', msg]);
+      var status = document.querySelector('[data-form-status]');
+      var btn = inqForm.querySelector('.form-send');
+      function show(kind, text) {
+        if (!status) return;
+        status.className = 'form-status form-status--' + kind;
+        status.textContent = '';
+        status.appendChild(document.createTextNode(text + ' '));
+        if (kind !== 'ok') {
+          var a = document.createElement('a');
+          a.href = 'mailto:' + CONTACT_EMAIL; a.textContent = CONTACT_EMAIL;
+          status.appendChild(a);
+        }
+      }
+      function mailtoFallback() {
+        show('info', de ? 'Ihr E-Mail-Programm öffnet sich mit der fertigen Anfrage. Falls nicht, schreiben Sie direkt an' : 'Your email app opens with the enquiry ready. If not, write directly to');
+        window.location.href = 'mailto:' + CONTACT_EMAIL +
+          '?subject=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(lines.join('\n'));
+      }
+      if (inqForm.querySelector('.hp').checked) return;
+      if (!WEB3FORMS_KEY) { mailtoFallback(); return; }
+      btn.disabled = true;
+      show('info', de ? 'Wird gesendet …' : 'Sending …');
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: subject,
+          from_name: 'speaking.futureofmarketing.de',
+          replyto: email,
+          name: name, email: email, format: format,
+          message: lines.join('\n')
+        })
+      }).then(function (r) { return r.json(); }).then(function (res) {
+        if (!res.success) throw new Error('send failed');
+        inqForm.reset();
+        show('ok', de ? 'Danke! Ihre Anfrage ist angekommen. Sie hören in der Regel innerhalb von 48 Stunden von mir.' : 'Thank you! Your enquiry has arrived. You will usually hear from me within 48 hours.');
+      }).catch(function () {
+        show('err', de ? 'Das hat leider nicht geklappt. Bitte schreiben Sie direkt an' : 'Sorry, that did not work. Please write directly to');
+      }).then(function () { btn.disabled = false; });
+    });
+  }
+
+  /* ---- speaker kit: copy bio -------------------------------------------- */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var src = document.getElementById(btn.getAttribute('data-copy'));
+      var out = btn.parentNode.querySelector('[data-copied]');
+      if (!src) return;
+      var span = src.querySelector(isDe() ? '.de-only' : '.en-only');
+      var text = (span || src).textContent.trim();
+      var done = function (ok) {
+        if (out) out.textContent = ok ? (isDe() ? 'Kopiert.' : 'Copied.') : (isDe() ? 'Bitte markieren und kopieren.' : 'Please select and copy.');
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      } else { done(false); }
+    });
+  });
+
+  /* ---- motion: video respects reduced motion ---------------------------- */
+  var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  document.querySelectorAll('[data-motion-video]').forEach(function (v) {
+    if (mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); }
+  });
+
+  /* ---- newsletter issues: tabs + data/posts.json (updated weekly) ------ */
+  var MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  document.querySelectorAll('.stab').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.stab').forEach(function (x) { var on = x === b; x.classList.toggle('is-active', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      document.querySelectorAll('.spanel').forEach(function (pn) { pn.hidden = pn.getAttribute('data-posts') !== b.getAttribute('data-tab'); });
+    });
+  });
+  function renderPosts(panel, list) {
+    if (!panel || !list || !list.length) return;
+    var lock = panel.querySelector('.spost__lock');
+    panel.textContent = '';
+    list.forEach(function (p) {
+      var a = document.createElement('a'); a.className = 'spost'; a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
+      var body = document.createElement('span'); body.className = 'spost__body';
+      var ti = document.createElement('span'); ti.className = 'spost__title'; ti.textContent = p.title;
+      var su = document.createElement('span'); su.className = 'spost__sub'; su.textContent = p.subtitle || '';
+      var me = document.createElement('span'); me.className = 'spost__meta';
+      if (p.paid && lock) me.appendChild(lock.cloneNode(true));
+      var d = p.date.split('-'); var t = document.createElement('time'); t.dateTime = p.date;
+      t.textContent = MON[+d[1] - 1] + ' ' + (+d[2]) + (d[0] === String(new Date().getFullYear()) ? '' : ', ' + d[0]);
+      me.appendChild(t); me.appendChild(document.createTextNode(' · PROF. DR. ANDREAS FUCHS'));
+      body.appendChild(ti); body.appendChild(su); body.appendChild(me);
+      var img = document.createElement('img'); img.className = 'spost__img'; img.src = (/^(https?:)?\//.test(p.image) ? '' : '/') + p.image; img.alt = ''; img.loading = 'lazy'; img.width = 480; img.height = 320;
+      a.appendChild(body); a.appendChild(img); panel.appendChild(a);
+    });
+  }
+  if (window.fetch && document.querySelector('.spanel')) {
+    fetch('/data/posts.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.latest) return;
+      renderPosts(document.querySelector('[data-posts="latest"]'), d.latest);
+      renderPosts(document.querySelector('[data-posts="top"]'), d.top);
+    }).catch(function () {});
+  }
+
+  /* ---- init -------------------------------------------------------------- */
+  document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
+  setStep(1);
+  handleHash(true);
+})();
+
+
+  // Platzhalter im Newsletter-Feld an die Sprache anpassen
+  (function(){var i=document.getElementById('nl-email');if(!i)return;var de=i.placeholder;function upd(){i.placeholder=document.body.getAttribute('data-lang')==='en'?i.getAttribute('data-ph-en'):de}upd();new MutationObserver(upd).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
+</script>
+</body>
+</html>
