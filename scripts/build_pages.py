@@ -21,6 +21,22 @@ PAGES = {
     'datenschutz': ('Datenschutzerklärung | Prof. Dr. Andreas Fuchs', 'Datenschutzerklärung von speaking.futureofmarketing.de.'),
 }
 
+PAGES_EN = {
+    'home': ('Prof. Dr. Andreas Fuchs | Keynote Speaker on AI and the Future of Marketing',
+             'Prof. Dr. Andreas Fuchs: keynote speaker, entrepreneur and author. Clear orientation on AI, MarTech, automation and changing customer behavior: keynotes, workshops and coaching.'),
+    'keynotes': ('Keynotes on AI, MarTech and the Future of Marketing | Prof. Dr. Andreas Fuchs',
+                 'Keynotes by Prof. Dr. Andreas Fuchs: Rewriting the Game, Agentic Marketing, the Future-Proof Marketing Organization and more. 30 to 90 minutes, in English or German.'),
+    'workshops': ('Workshops on AI in Marketing, MarTech and Automation | Prof. Dr. Andreas Fuchs',
+                  'Hands-on workshops for marketing teams: AI use cases, MarTech stack, data strategy, agent systems and Generative Engine Optimization. With Prof. Dr. Andreas Fuchs.'),
+    'coaching': ('1:1 Coaching and Sparring for Marketing Leaders | Prof. Dr. Andreas Fuchs',
+                 'Independent sparring for CMOs, marketing leaders and founders: a Power Hour for the one concrete question, ongoing coaching for the transformation. AI strategy, MarTech stack, organization.'),
+    'buecher': ('Books: MarTech, AI and Automation | Prof. Dr. Andreas Fuchs',
+                'The book "MarTech, AI and Automation" (Springer Gabler) and the German edition "MarTech, KI und Automatisierung" with more than 20,000 downloads.'),
+    'impressum': ('Legal notice | Prof. Dr. Andreas Fuchs', 'Legal notice of speaking.futureofmarketing.de.'),
+    'datenschutz': ('Privacy policy | Prof. Dr. Andreas Fuchs', 'Privacy policy of speaking.futureofmarketing.de.'),
+}
+INDEXED = ('home', 'keynotes', 'workshops', 'coaching', 'buecher')
+
 src = (ROOT / 'site.html').read_text(encoding='utf-8')
 ROUTES = ['home'] + list(PAGES)
 
@@ -43,7 +59,45 @@ def keep_only(html, keep):
     return html
 
 
-(ROOT / 'index.html').write_text(keep_only(src, 'home'), encoding='utf-8')
+def path(route, en):
+    return ('/en' if en else '') + ('/' if route == 'home' else f'/{route}/')
+
+
+def hreflang(html, route):
+    if route not in INDEXED:
+        return html
+    links = (f'<link rel="alternate" hreflang="de" href="{BASE}{path(route, False)}">\n'
+             f'<link rel="alternate" hreflang="en" href="{BASE}{path(route, True)}">\n'
+             f'<link rel="alternate" hreflang="x-default" href="{BASE}{path(route, False)}">\n')
+    return html.replace('<link rel="canonical"', links + '<link rel="canonical"', 1)
+
+
+def to_en(html, route):
+    title, desc = PAGES_EN[route]
+    url = BASE + path(route, True)
+    html = html.replace('<html lang="de">', '<html lang="en">', 1).replace('<body data-lang="de">', '<body data-lang="en">', 1)
+    html = re.sub(r'<title>.*?</title>', lambda m: f'<title>{title}</title>', html, count=1)
+    html = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + desc, html, count=1)
+    html = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, html, count=1)
+    html = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + desc, html, count=1)
+    html = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, html, count=1)
+    html = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, html, count=1)
+    html = html.replace('<meta property="og:locale" content="de_DE">\n<meta property="og:locale:alternate" content="en_US">',
+                        '<meta property="og:locale" content="en_US">\n<meta property="og:locale:alternate" content="de_DE">', 1)
+    html = re.sub(r'href="/(#[^"]*)?"', lambda m: f'href="/en/{m.group(1) or ""}"', html)
+    html = re.sub(r'href="/(keynotes|workshops|coaching|buecher|impressum|datenschutz)/"', r'href="/en/\1/"', html)
+    return html
+
+
+def write(rel, html):
+    out = ROOT / rel / 'index.html' if rel else ROOT / 'index.html'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(html, encoding='utf-8')
+
+
+home = keep_only(src, 'home')
+write('', hreflang(home, 'home'))
+write('en', hreflang(to_en(home, 'home'), 'home'))
 for route, (title, desc) in PAGES.items():
     url = f'{BASE}/{route}/'
     s = src
@@ -58,12 +112,11 @@ for route, (title, desc) in PAGES.items():
     if route in ('impressum', 'datenschutz'):
         s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, follow">', s, count=1)
     s = keep_only(s, route)
-    out = ROOT / route / 'index.html'
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(s, encoding='utf-8')
+    write(route, hreflang(s, route))
+    write(f'en/{route}', hreflang(to_en(s, route), route))
 
-urls = [f'{BASE}/'] + [f'{BASE}/{r}/' for r in ('keynotes', 'workshops', 'coaching', 'buecher')]
+urls = [BASE + path(r, en) for en in (False, True) for r in INDEXED]
 (ROOT / 'sitemap.xml').write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
-print('ok', len(PAGES), 'Seiten')
+print('ok', 2 * (len(PAGES) + 1), 'Seiten (DE + EN)')

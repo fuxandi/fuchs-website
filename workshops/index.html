@@ -2,6 +2,9 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<link rel="alternate" hreflang="de" href="https://speaking.futureofmarketing.de/workshops/">
+<link rel="alternate" hreflang="en" href="https://speaking.futureofmarketing.de/en/workshops/">
+<link rel="alternate" hreflang="x-default" href="https://speaking.futureofmarketing.de/workshops/">
 <link rel="canonical" href="https://speaking.futureofmarketing.de/workshops/">
 <meta name="google-site-verification" content="5I2r203e3TZ-1wTHiQXOxt1abjKUnzDALdEObtVk-fM">
 <meta property="og:url" content="https://speaking.futureofmarketing.de/workshops/">
@@ -1792,8 +1795,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     }
   }
 
+  var EN_PATH = /^\/en(\/|$)/.test(location.pathname), PREFIX = EN_PATH ? '/en' : '';
+  function langUrl(l) {
+    var p = location.pathname.replace(/^\/en(\/|$)/, '/');
+    return (l === 'en' ? '/en' + p : p) + location.hash;
+  }
   function pathRoute() {
-    var seg = location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0];
+    var seg = location.pathname.replace(/^\/(en\/?)?|\/+$/g, '').split('/')[0];
     return ROUTES.indexOf(seg) > -1 ? seg : 'home';
   }
 
@@ -1803,7 +1811,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     if (h.indexOf('#/') === 0) {
       var r0 = h.slice(2);
       if (r0 === 'sparring') r0 = 'coaching';
-      if (r0 && r0 !== 'home' && r0 !== 'ueber' && ROUTES.indexOf(r0) > -1) { location.replace('/' + r0 + '/'); return; }
+      if (r0 && r0 !== 'home' && r0 !== 'ueber' && ROUTES.indexOf(r0) > -1) { location.replace(PREFIX + '/' + r0 + '/'); return; }
     }
     if (pathRoute() !== 'home') { showRoute(pathRoute()); return; }
     if (h.indexOf('#/') === 0) {
@@ -1854,15 +1862,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   document.querySelectorAll('[data-lang-set]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var l = btn.getAttribute('data-lang-set');
-      setLang(l);
       try { localStorage.setItem('lang', l); } catch (e) {}
+      if ((l === 'en') !== EN_PATH) { location.href = langUrl(l); return; }
+      setLang(l);
     });
   });
   // Sprache: ?lang=en in der Adresse, sonst zuletzt gewählte Sprache
   (function () {
     var m = location.search.match(/[?&]lang=(de|en)/), l = m ? m[1] : null;
     try { if (l) localStorage.setItem('lang', l); else l = localStorage.getItem('lang'); } catch (e) {}
-    if (l === 'en' || l === 'de') setLang(l);
+    if ((l === 'en' || l === 'de') && (l === 'en') !== EN_PATH) { location.replace(langUrl(l)); return; }
+    setLang(EN_PATH ? 'en' : 'de');
   })();
 
   function isDe() { return body.getAttribute('data-lang') !== 'en'; }
