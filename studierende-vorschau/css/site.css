@@ -547,3 +547,5 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .cal-embed--preview, .cal-embed--preview { min-height: 260px; }
 .cal-embed__fallback a.btn { margin-top: 18px; }
 .cal-embed.cal-embed--preview { min-height: 260px !important; height: auto; }
+.footer-li { display: inline-flex; align-items: center; gap: 8px; }
+.footer-li svg { flex: none; color: #fff; background: #0A66C2; border-radius: 4px; padding: 3px; width: 26px; height: 26px; }
