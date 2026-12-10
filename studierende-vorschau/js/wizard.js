@@ -20,7 +20,7 @@
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür direkt einen Termin.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot directly.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
       { sep: t('Informieren', 'Learn more') },
-      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), 
+      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Plätze frei', 'Places free'), bs: t('SoSe 2027', 'Summer 2027'), 
         q: t('Was möchten Sie wissen?', 'What would you like to know?'),
         opts: [
           { l: t('Wie melde ich mich an?', 'How do I register?'), a: t('Keine formelle Bewerbung: Sie füllen ein Formular aus, eine erste Themenidee genügt. Einmal pro Semester gibt es eine Frist, alle bekommen am selben Tag Rückmeldung.', 'No formal application: you fill in a form; a first topic idea is enough. There is one deadline per semester and everyone hears back on the same day.'), acts: [[t('Zur Anmeldung', 'Registration'), 'abschlussarbeiten/index.html#anmeldung']] },
@@ -36,7 +36,7 @@
           { l: t('Wie melde ich mich an?', 'How do I sign up?'), a: t('Spätestens im fünften Semester wählen Sie zwei von 19 Schwerpunkten, über die offizielle Schwerpunktwahl der Fakultät. Eine Bewerbung bei mir ist nicht nötig; Termine und Fristen kündigt der Fakultätsservice an.', 'By your fifth semester you choose two of 19 majors via the faculty\'s official major selection. No need to apply to me; the faculty office announces dates and deadlines.'), acts: [[t('Mehr zu den Schwerpunkten', 'More on the majors'), 'schwerpunkt/index.html']] },
           { l: t('Ich bin unsicher', 'I am not sure'), a: t('Beide führen ins moderne Marketing; der englische Major bringt zusätzlich Vertrieb und internationale Kommilitonen. Der Vergleich auf der Seite hilft bei der Entscheidung.', 'Both lead into modern marketing; the English major adds sales and international classmates. The comparison on the page helps you decide.'), acts: [[t('Zum Vergleich', 'Comparison'), 'schwerpunkt/index.html']] }
         ] },
-      { l: t('Newsletter Future of Marketing', 'Newsletter Future of Marketing'), b: t('Premium gratis für Studierende', 'Premium free for students'), go: 'newsletter/index.html' },
+      { l: t('Newsletter Future of Marketing', 'Newsletter Future of Marketing'), go: 'newsletter/index.html' },
       { l: t('Vita Prof. Dr. Andreas Fuchs', 'CV Prof. Dr. Andreas Fuchs'), go: 'ueber-mich/index.html' }
     ]
   };
@@ -59,7 +59,7 @@
           + `</div><button type="button" class="link-change wz-restart">${L(t('Anderes Anliegen', 'Other request'))}</button>`;
       } else {
         html += `<div class="form-card__q">${L(node.q)}</div><div class="opt-list">`
-          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}${o.b ? ` <span class="opt__badge">${L(o.b)}</span>` : ''}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span><span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
+          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span>${o.b ? `<span class="opt__tag"><i></i><b>${L(o.b)}</b><small>${L(o.bs)}</small></span>` : ''}<span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
           + '</div>';
       }
       card.innerHTML = html;
