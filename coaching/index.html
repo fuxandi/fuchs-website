@@ -1022,7 +1022,11 @@ img { max-width: 100%; }
 
 
 /* ---- Hero-Video --------------------------------------------------------- */
-.hero__video { object-fit: cover; }
+.hero__video { object-fit: cover; pointer-events: none; }
+.hero__video::-webkit-media-controls,
+.hero__video::-webkit-media-controls-panel,
+.hero__video::-webkit-media-controls-overlay-play-button,
+.hero__video::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; opacity: 0; }
 
 /* ---- Newsletter --------------------------------------------------------- */
 .nl { background: #fff; }
@@ -2019,7 +2023,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   /* ---- motion: video respects reduced motion ---------------------------- */
   var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   document.querySelectorAll('[data-motion-video]').forEach(function (v) {
-    if (mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); }
+    v.controls = false; v.muted = true; v.setAttribute('disablepictureinpicture', '');
+    var still = null;
+    var showStill = function () {
+      if (still) return;
+      still = document.createElement('img'); still.className = v.className.replace('hero__video', '').trim(); still.alt = '';
+      still.src = v.getAttribute('poster'); still.style.objectFit = 'cover';
+      v.parentNode.insertBefore(still, v); v.style.visibility = 'hidden';
+    };
+    var hideStill = function () { if (still) { still.remove(); still = null; } v.style.visibility = ''; };
+    if (mq && mq.matches) { v.removeAttribute('autoplay'); v.pause(); showStill(); return; }
+    var tryPlay = function () { var p = v.play(); if (p && p.then) p.then(hideStill, showStill); };
+    tryPlay();
+    var kick = function () { tryPlay(); document.removeEventListener('touchstart', kick); document.removeEventListener('scroll', kick); };
+    document.addEventListener('touchstart', kick, { passive: true });
+    document.addEventListener('scroll', kick, { passive: true });
   });
 
   /* ---- newsletter issues: tabs + data/posts.json (updated weekly) ------ */
