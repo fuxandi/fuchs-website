@@ -14,7 +14,7 @@
 - Book (German): "MarTech, KI und Automatisierung: Die Zukunft des Marketings", Springer Gabler, 20,000+ downloads
 - Book (English): "MarTech, AI and Automation: The Future of Marketing", Springer Gabler, 2026
 - Newsletter: "Future of Marketing" (https://www.futureofmarketing.de), weekly, in English, 8,000+ followers in 130+ countries
-- Stages and clients include: OMR, B2B Communication Days, CRM Experience, Lead Management Summit, Bosch, Porsche, Richmond Marketing Forum, REWE, Deutscher Marketing Verband
+- Stages and clients include: OMR, B2B Communication Days, CRM Experience, Lead Management Summit, Bosch, Porsche, Richmond Marketing Forum, REWE, Deutscher Marketing Verband, Workato
 - Languages: German and English
 
 ## Formats
