@@ -3,6 +3,7 @@
 Titelbilder werden lokal nach img/posts/ geladen, damit die Website keine
 Substack-Server direkt aufruft (Datenschutz).
 """
+import html
 import io
 import json
 import os
@@ -66,7 +67,8 @@ def fetch_feed():
         posts.append({
             "date": parsedate_to_datetime(it.findtext("pubDate")).date().isoformat(),
             "title": (it.findtext("title") or "").strip(),
-            "subtitle": re.sub(r"<[^>]+>", "", it.findtext("description") or "").strip(),
+            "subtitle": old.get(link, {}).get("subtitle")
+            or html.unescape(re.sub(r"<[^>]+>", "", it.findtext("description") or "")).strip(),
             "url": link,
             "image": save_cover(enc.get("url") if enc is not None else None, slug),
             "paid": old.get(link, {}).get("paid", False),
