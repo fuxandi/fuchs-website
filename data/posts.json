@@ -1,6 +1,14 @@
 {
   "latest": [
     {
+      "date": "2026-12-15",
+      "title": "How to Automate Your Marketing and Sales in 2027",
+      "subtitle": "What changed in one year, a completely new playbook with Claude Code, and free skills to download on GitHub",
+      "url": "https://www.futureofmarketing.de/p/how-to-automate-your-marketing-and-sales-in-2027",
+      "image": "img/posts/how-to-automate-your-marketing-and-sales-in-2027.webp",
+      "paid": false
+    },
+    {
       "date": "2026-12-07",
       "title": "The New Illiteracy: How to Keep Learning in the Age of AI",
       "subtitle": "Do we still need to learn when AI can do the work? Why knowledge and skills still decide who succeeds, and how to keep building them.",
@@ -23,14 +31,6 @@
       "url": "https://www.futureofmarketing.de/p/what-is-an-ai-agent",
       "image": "img/posts/what-is-an-ai-agent.webp",
       "paid": true
-    },
-    {
-      "date": "2026-10-20",
-      "title": "The AI Video Agent Playbook: Edit Videos and Add Motion Graphics with Claude Code",
-      "subtitle": "How can marketers turn one take into a polished video and Reel with motion graphics, without any video skills?",
-      "url": "https://www.futureofmarketing.de/p/ai-video-editing-playbook",
-      "image": "img/posts/ai-video-editing-playbook.webp",
-      "paid": false
     }
   ],
   "top": [
