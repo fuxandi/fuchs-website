@@ -1,6 +1,14 @@
 {
   "latest": [
     {
+      "date": "2026-12-22",
+      "title": "What 2026 Taught Us About the Future of Marketing",
+      "subtitle": "Lessons learned in 2026, the five topics that defined the year, and what 5,500+ readers taught me",
+      "url": "https://www.futureofmarketing.de/p/what-2026-taught-us-about-the-future-of-marketing",
+      "image": "img/posts/what-2026-taught-us-about-the-future-of-marketing.webp",
+      "paid": false
+    },
+    {
       "date": "2026-12-15",
       "title": "How to Automate Your Marketing and Sales in 2027",
       "subtitle": "What changed in one year, a completely new playbook with Claude Code, and free skills to download on GitHub",
@@ -22,14 +30,6 @@
       "subtitle": "Five principles and a 30-day plan to turn your team's everyday feedback into an AI agent that gets better every week.",
       "url": "https://www.futureofmarketing.de/p/how-to-build-self-improving-ai-agents",
       "image": "img/posts/how-to-build-self-improving-ai-agents.webp",
-      "paid": true
-    },
-    {
-      "date": "2026-11-03",
-      "title": "What Is an AI Agent, Really?",
-      "subtitle": "What is an AI agent, and what is it made of? A new source-code study of eleven coding-agent systems gives the clearest answer yet.",
-      "url": "https://www.futureofmarketing.de/p/what-is-an-ai-agent",
-      "image": "img/posts/what-is-an-ai-agent.webp",
       "paid": true
     }
   ],
